@@ -62,33 +62,55 @@ Dann im Browser `http://localhost:8080` aufrufen.
 
 ---
 
-## Bei GitHub veröffentlichen
+## Die Seite ist bereits online
 
-Einmalig:
+| | |
+|---|---|
+| Adresse | https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/ |
+| Repository | https://github.com/arnoldjedichaj-ctrl/aj-aerospace-consulting |
+| Sichtbarkeit | öffentlich (Voraussetzung für kostenloses GitHub Pages) |
+| HTTPS | aktiv und erzwungen |
 
-1. Konto auf [github.com](https://github.com) anlegen, falls noch keins vorhanden.
-2. Neues Repository anlegen, Name zum Beispiel `aj-aerospace-consulting`,
-   Sichtbarkeit **Public**. GitHub Pages ist für private Repositories
-   kostenpflichtig, für öffentliche kostenlos.
-3. Diesen Ordner hochladen. Entweder per Drag and Drop im Browser über
-   *Add file, Upload files*, oder per Kommandozeile:
+**Noch nicht bei Google auffindbar.** Das ist Absicht, solange im Impressum
+Platzhalter stehen. Wie Sie das umstellen, steht unten unter *Livegang*.
+
+### Änderungen hochladen
+
+Datei ändern, speichern, dann im Ordner der Website:
 
 ```bash
-git init
-git add .
-git commit -m "Website"
-git branch -M main
-git remote add origin https://github.com/IHR-BENUTZERNAME/aj-aerospace-consulting.git
-git push -u origin main
+git add -A
 ```
 
-4. Im Repository auf **Settings**, links **Pages**, unter *Source* den Branch
-   `main` und den Ordner `/ (root)` wählen, dann **Save**.
-5. Nach ein bis zwei Minuten ist die Seite erreichbar unter
-   `https://IHR-BENUTZERNAME.github.io/aj-aerospace-consulting/`
+```bash
+git commit -m "Kurze Beschreibung der Änderung"
+```
 
-Ab jetzt gilt: Datei ändern, hochladen beziehungsweise `git push`, und die
-Seite aktualisiert sich innerhalb einer Minute von selbst.
+```bash
+git push
+```
+
+Nach etwa einer Minute ist die Änderung online. Wenn es länger dauert,
+liegt es am Zwischenspeicher: die Seite mit Strg+F5 neu laden.
+
+### Livegang, wenn alle Platzhalter gefüllt sind
+
+Vier Schritte, die Anleitung steht auch nochmal in `robots.txt`:
+
+1. In `index.html`, `impressum.html` und `datenschutz.html` jeweils die Zeile
+   mit `name="robots"` auf `content="index, follow"` ändern oder in
+   `index.html` ganz löschen.
+2. In `robots.txt` die zwei Zeilen unter *AKTUELL AKTIV* löschen und die
+   Zeilen unter *FÜR DEN LIVEGANG* einkommentieren.
+3. `IHRE-DOMAIN.de` durch Ihre echte Domain ersetzen, in `index.html`,
+   `robots.txt` und `sitemap.xml`.
+4. Hochladen wie oben beschrieben.
+
+Wichtig zu wissen: Solange die Seite unter der github.io-Adresse mit
+Unterpfad läuft, liest Google die `robots.txt` gar nicht. Suchmaschinen
+lesen sie nur an der Wurzel einer Domain. Wirksam sind deshalb allein die
+drei `noindex`-Angaben in den HTML-Dateien. Die `robots.txt` greift erst,
+sobald eine eigene Domain verbunden ist.
 
 ---
 
