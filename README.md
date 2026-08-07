@@ -13,13 +13,17 @@ Suchen Sie in Ihrem Editor nach `TODO`, dann finden Sie jede einzelne.
 
 | # | Aufgabe | Datei |
 |---|---------|-------|
-| 1 | Echte E-Mail, Telefonnummer, LinkedIn-Adresse eintragen | `assets/js/i18n.js` und `index.html` |
+| 1 | E-Mail-Adresse und LinkedIn-Adresse eintragen | `assets/js/i18n.js` und `index.html` |
 | 2 | Ladungsfähige Anschrift ins Impressum | `impressum.html`, `datenschutz.html` |
 | 3 | Umsatzsteuer-Variante auswählen, die andere löschen | `impressum.html` |
-| 4 | Porträtfoto einsetzen | `assets/img/`, siehe `LIESMICH.txt` dort |
+| 4 | Porträtfoto einsetzen, danach die drei weiteren Bilder | `assets/img/`, siehe `LIESMICH.txt` dort |
 | 5 | Kontaktformular scharf schalten | siehe unten |
 | 6 | Domain kaufen und verbinden | siehe unten |
 | 7 | `IHRE-DOMAIN.de` überall ersetzen | `index.html`, `robots.txt`, `sitemap.xml` |
+
+Die Telefonnummer aus Ihrem Lebenslauf ist bereits eingetragen
+(`+49 179 7007772`, in `i18n.js` und im `tel:`-Link in `index.html`).
+Wenn Sie eine getrennte Geschäftsnummer möchten, ändern Sie sie dort.
 
 ---
 
