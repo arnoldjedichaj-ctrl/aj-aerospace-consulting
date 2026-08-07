@@ -5,18 +5,33 @@
 # Seite NICHT bei Google auftauchen. Ein erreichbares, unvollstaendiges
 # Impressum ist in Deutschland abmahnfaehig.
 #
-# WENN ALLE PLATZHALTER GEFUELLT SIND:
-#   1. Die naechsten zwei Zeilen loeschen
-#   2. Die vier Zeilen darunter einkommentieren, also das # davor entfernen
-#   3. In index.html die Zeile mit  name="robots"  loeschen
+# WICHTIG ZU WISSEN:
+# Solange die Seite unter der Adresse
+#     arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/
+# laeuft, liest Google diese Datei GAR NICHT. Suchmaschinen lesen robots.txt
+# ausschliesslich an der Wurzel einer Domain, also unter
+#     arnoldjedichaj-ctrl.github.io/robots.txt
+# und dorthin kommt diese Datei nicht.
+#
+# Der wirksame Schutz sind daher die drei noindex-Angaben in
+#     index.html, impressum.html, datenschutz.html
+# Diese Datei wirkt erst, sobald eine eigene Domain verbunden ist.
+#
+# ZUM LIVEGANG SIND ALSO VIER SCHRITTE NOETIG:
+#   1. In index.html, impressum.html und datenschutz.html jeweils die Zeile
+#      mit  name="robots"  auf  content="index, follow"  aendern
+#      oder in index.html ganz entfernen
+#   2. Die zwei Zeilen unter "AKTUELL AKTIV" loeschen
+#   3. Die vier Zeilen unter "FUER DEN LIVEGANG" einkommentieren
+#   4. IHRE-DOMAIN.de durch die echte Domain ersetzen, auch in sitemap.xml
 # =========================================================================
 
+# --- AKTUELL AKTIV ---
 User-agent: *
 Disallow: /
 
-# --- Ab hier fuer den Livegang einkommentieren ---
+# --- FUER DEN LIVEGANG einkommentieren ---
 # User-agent: *
 # Allow: /
 #
-# TODO: IHRE-DOMAIN.de durch die echte Domain ersetzen.
 # Sitemap: https://IHRE-DOMAIN.de/sitemap.xml
