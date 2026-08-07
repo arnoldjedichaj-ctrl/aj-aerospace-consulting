@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: IHRE-DOMAIN.de durch die echte Domain ersetzen, sobald sie registriert ist.
+Sitemap: https://IHRE-DOMAIN.de/sitemap.xml

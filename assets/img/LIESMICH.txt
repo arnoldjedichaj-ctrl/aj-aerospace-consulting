@@ -1,0 +1,57 @@
+BILDER FUER DIE WEBSITE
+=======================
+
+Die Seite braucht zwei Bilder von Ihnen. Ohne sie funktioniert alles,
+sie wirkt aber deutlich unpersoenlicher.
+
+
+1. portrait.jpg  (WICHTIG, das ist das wichtigste Bild der Seite)
+------------------------------------------------------------------
+   Format:   Hochformat 4:5, mindestens 800 x 1000 Pixel
+   Dateiname: portrait.jpg  (genau so, klein geschrieben)
+
+   Worauf es ankommt:
+   - Ruhiger, moeglichst einfarbiger Hintergrund. Kein Buero-Chaos.
+   - Oberkoerper, Blick in die Kamera, freundlich aber sachlich.
+   - Hemd oder Sakko. Kein Anzug mit Krawatte noetig, die Branche ist
+     technisch, nicht Investmentbanking.
+   - Tageslicht von vorne oder von der Seite, kein Blitz.
+   - Kein Handy-Selfie. Ein Fotograf kostet fuer ein Business-Portrait
+     etwa 150 bis 300 Euro und ist die beste Investition an dieser Seite.
+
+   Einbauen:
+   In index.html den Block mit der Ueberschrift "TODO Bild 1 von 2"
+   suchen, die drei auskommentierten Zeilen mit dem <img>-Tag
+   einkommentieren und den Block <div class="portrait-empty"> loeschen.
+
+
+2. og.jpg  (optional, aber empfohlen)
+--------------------------------------
+   Format:   1200 x 630 Pixel, Querformat
+   Dateiname: og.jpg
+
+   Das ist das Vorschaubild, das erscheint, wenn jemand den Link zu
+   Ihrer Seite auf LinkedIn oder in WhatsApp teilt. Ohne dieses Bild
+   zeigt LinkedIn nur einen grauen Kasten.
+
+   Inhalt: Ihr Portrait links, rechts daneben "AJ Aerospace Consulting"
+   auf anthrazitfarbenem Grund. Oder ein sachliches Branchenbild.
+
+   Einbauen:
+   In index.html im <head> die zwei auskommentierten Zeilen mit
+   og:image einkommentieren.
+
+
+Rechtliches zu Bildern
+----------------------
+Verwenden Sie keine Bilder aus einer Bildersuche. Abmahnungen wegen
+fehlender Bildrechte sind der haeufigste teure Fehler bei neuen
+Firmenwebsites.
+
+Sichere Quellen:
+- Eigene Fotos
+- Fotograf, mit schriftlicher Nutzungsrechte-Einraeumung fuer die Website
+- Unsplash.com oder Pexels.com, kostenlos und kommerziell nutzbar
+
+Fotos von Flugzeugen oder Fertigungshallen Ihres Arbeitgebers duerfen
+Sie NICHT verwenden. Weder rechtlich noch politisch eine gute Idee.

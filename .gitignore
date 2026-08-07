@@ -1,0 +1,14 @@
+# Betriebssystem
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editoren
+.vscode/
+.idea/
+*.swp
+
+# Entwürfe und Originaldateien, die nicht ins Netz sollen
+/entwuerfe/
+*.psd
+*.ai
