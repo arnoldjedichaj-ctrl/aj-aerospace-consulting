@@ -27,8 +27,8 @@ window.SITE_I18N = {
     en: 'I know the part, not just the parts list.'
   },
   'hero.lead': {
-    de: '31 Jahre Airbus, vom Fluggerätebauer bis ins Änderungsmanagement. Beratung für Verlagerungen, Änderungen und die Systeme dahinter.',
-    en: '31 years at Airbus, from aircraft fitter to change management. Consulting for transfers, engineering changes and the systems behind them.'
+    de: '31 Jahre Airbus, vom Fluggerätebauer bis in den Einkauf. Beratung für Verlagerungen, Anläufe, Änderungen und die Systeme dahinter.',
+    en: '31 years at Airbus, from aircraft fitter to procurement. Consulting for transfers, ramp-ups, changes and the systems behind them.'
   },
   'hero.cta.primary':   { de: 'Kontakt',    en: 'Contact' },
   'hero.cta.secondary': { de: 'Leistungen', en: 'Services' },
@@ -79,81 +79,81 @@ window.SITE_I18N = {
   },
 
   'services.1.title': {
-    de: 'Transfer of Work und Verlagerungen',
-    en: 'Transfer of work and relocations'
+    de: 'Make or Buy und Transfer of Work',
+    en: 'Make or buy and transfer of work'
   },
   'services.1.body': {
-    de: 'Arbeitsumfänge an einen anderen Standort oder Lieferanten verlagern, ohne dass Qualität und Takt einbrechen. Ich habe das für das A350-Floorgrid selbst durchgeführt, von der Prozessaufnahme über die Qualifizierung bis zur Erstteilfreigabe. Der Aufwand steckt selten in der Technik, sondern im Wissen, das nicht in den Unterlagen steht.',
-    en: 'Moving work packages to another site or supplier without losing quality or takt. I ran this myself for the A350 floorgrid, from process capture through qualification to first article release. The effort rarely sits in the technology, it sits in the knowledge that is not in the documentation.'
+    de: 'Zwei Seiten derselben Entscheidung: erst die Frage, ob ein Umfang selbst gefertigt oder eingekauft wird, dann die Verlagerung ohne Einbruch bei Qualität und Takt. Ich bewerte Make-or-Buy heute im Einkauf und habe die Verlagerung des A350-Floorgrids vorher selbst durchgeführt, von der Prozessaufnahme bis zur Erstteilfreigabe. Der Aufwand steckt selten in der Technik, sondern im Wissen, das nicht in den Unterlagen steht.',
+    en: 'Two sides of the same decision: first whether a work package is made in house or bought, then relocating it without losing quality or takt. I assess make-or-buy in procurement today, and I ran the A350 floorgrid relocation myself beforehand, from process capture to first article release. The effort rarely sits in the technology, it sits in the knowledge that is not in the documentation.'
   },
   'services.1.tags': {
-    de: 'Prozessaufnahme|Qualifizierung|Erstteilfreigabe|Standortanlauf',
-    en: 'Process capture|Qualification|First article release|Site ramp-up'
+    de: 'Make or Buy|Prozessaufnahme|Qualifizierung|Erstteilfreigabe',
+    en: 'Make or buy|Process capture|Qualification|First article release'
   },
 
   'services.2.title': {
+    de: 'Anlauf neuer Bauteile',
+    en: 'New part introduction'
+  },
+  'services.2.body': {
+    de: 'Von der ersten Zeichnung bis zum stabilen Serienteil beim Lieferanten. Termine, Reifegrad, Werkzeuge und Freigaben laufen selten von allein zusammen. Ich führe die Beteiligten aus Konstruktion, Fertigung, Qualität und Einkauf an einem Plan entlang und sage früh, welcher Termin nicht halten wird.',
+    en: 'From the first drawing to a stable series part at the supplier. Schedules, maturity, tooling and approvals rarely converge on their own. I steer engineering, production, quality and procurement along one plan, and flag early which date will not hold.'
+  },
+  'services.2.tags': {
+    de: 'NPI|Reifegradverfolgung|Werkzeuge und Vorrichtungen|Serienfreigabe',
+    en: 'NPI|Maturity tracking|Tooling and jigs|Series release'
+  },
+
+  'services.3.title': {
     de: 'Änderungsmanagement in der Lieferkette',
     en: 'Engineering change management in the supply chain'
   },
-  'services.2.body': {
+  'services.3.body': {
     de: 'Konstruktionsänderungen sauber bis zum Lieferanten durchsteuern: Konfigurationsstand, Einsatzpunkt, Termin und Preis bleiben zusammen. Ich bewerte Change Requests und Change Proposals seit Jahren aus beiden Richtungen, technisch und kommerziell.',
     en: 'Steering design changes cleanly through to the supplier: configuration status, effectivity, schedule and price stay connected. I have assessed change requests and change proposals for years from both sides, technical and commercial.'
   },
-  'services.2.tags': {
+  'services.3.tags': {
     de: 'CR und CP|Konfigurationsstand|Einsatzpunkt|Cut-in',
     en: 'CR and CP|Configuration status|Effectivity|Cut-in'
   },
 
-  'services.3.title': {
+  'services.4.title': {
     de: 'PLM und Konfigurationsmanagement',
     en: 'PLM and configuration management'
   },
-  'services.3.body': {
+  'services.4.body': {
     de: 'Stücklisten, Konfigurationsstände und Arbeitspläne über den Lebenszyklus konsistent halten. Ich kenne PLM aus der täglichen Anwendung in der Serienfertigung, nicht aus der Einführungspräsentation.',
     en: 'Keeping bills of material, configuration status and routings consistent across the lifecycle. I know PLM from daily use in series production, not from the rollout presentation.'
   },
-  'services.3.tags': {
+  'services.4.tags': {
     de: 'Stücklisten|Arbeitsplanung|Konfiguration|Dokumentenlenkung',
     en: 'Bills of material|Routing|Configuration|Document control'
   },
 
-  'services.4.title': {
+  'services.5.title': {
     de: 'SAP S/4HANA in der Fertigung',
     en: 'SAP S/4HANA in manufacturing'
   },
-  'services.4.body': {
+  'services.5.body': {
     de: 'Migration und Prozessanpassung aus Sicht derer, die anschließend damit arbeiten müssen. Ich übersetze zwischen Fachbereich und Systemseite und sage früh, welcher Prozessschritt in der Halle so nicht funktionieren wird.',
     en: 'Migration and process design from the perspective of the people who have to work with it afterwards. I translate between the business side and the system side, and flag early which process step will not survive contact with the shop floor.'
   },
-  'services.4.tags': {
+  'services.5.tags': {
     de: 'Migration|Stammdaten|Fertigungsaufträge|Nichtkonformitäten',
     en: 'Migration|Master data|Production orders|Non-conformities'
   },
 
-  'services.5.title': {
+  'services.6.title': {
     de: 'Skywise und Fertigungsdaten',
     en: 'Skywise and manufacturing data'
   },
-  'services.5.body': {
+  'services.6.body': {
     de: 'Daten aus Fertigung und Lieferkette so aufbereiten, dass Entscheidungen darauf stehen können. Der Nutzen entsteht nicht in der Plattform, sondern in der Frage, die man ihr stellt. Genau dabei helfe ich: die richtige Frage aus dem Prozess heraus zu formulieren.',
     en: 'Preparing manufacturing and supply chain data so decisions can rest on it. The value is not created by the platform but by the question you ask it. That is where I help: framing the right question from inside the process.'
   },
-  'services.5.tags': {
+  'services.6.tags': {
     de: 'Datenqualität|Kennzahlen|Prozessanalyse',
     en: 'Data quality|Metrics|Process analysis'
-  },
-
-  'services.6.title': {
-    de: 'Interim-Unterstützung und Wissenstransfer',
-    en: 'Interim support and knowledge transfer'
-  },
-  'services.6.body': {
-    de: 'Vakanzen überbrücken, ohne dass Programme stillstehen. Und danach das Wissen dalassen: dokumentierte Abläufe, eingearbeitete Kollegen, Schulung im Team statt Foliensatz. Ich weiß, wie viel Erfahrung ein Haus verliert, wenn eine Person geht, die dreißig Jahre dabei war.',
-    en: 'Bridging vacancies without stalling programmes. And leaving the knowledge behind: documented procedures, trained colleagues, coaching in the team rather than a slide deck. I know how much experience an organisation loses when someone with thirty years leaves.'
-  },
-  'services.6.tags': {
-    de: 'Vakanzüberbrückung|Prozessdokumentation|Einarbeitung|Schulung',
-    en: 'Vacancy cover|Process documentation|Onboarding|Training'
   },
 
   /* --- Vorgehen -------------------------------------------------------- */
@@ -188,8 +188,8 @@ window.SITE_I18N = {
     en: 'My name is Arnold Jedich. I started in 1994 as an apprentice aircraft fitter and have skipped nothing in aerospace since. I spent seven years at the workbench: floor cross beams for the A320 family and the A340, later shell assembly and longitudinal joints in section 19.'
   },
   'profile.p2': {
-    de: 'Danach ging es in die Arbeitsvorbereitung, in die Steuerung, ins Manufacturing Engineering und schließlich ins Änderungsmanagement für den Einkauf. Dazwischen lagen Einsätze in Hamburg, Toulouse, Saint-Nazaire und Bordeaux, unter anderem als Standortverantwortlicher und in der Vertretung der Standortleitung.',
-    en: 'From there into production planning, into scheduling, into manufacturing engineering and finally into change management for procurement. In between came assignments in Hamburg, Toulouse, Saint-Nazaire and Bordeaux, among them site responsibility and deputising for site management.'
+    de: 'Danach ging es in die Arbeitsvorbereitung, in die Steuerung und ins Manufacturing Engineering. Seit 2018 bin ich im Einkauf und verantworte dort Projektmanagement, den Anlauf neuer Bauteile, das Änderungsmanagement und Make-or-Buy-Entscheidungen. Dazwischen lagen Einsätze in Hamburg, Toulouse, Saint-Nazaire und Bordeaux, unter anderem als Standortverantwortlicher und in der Vertretung der Standortleitung.',
+    en: 'From there into production planning, into scheduling and into manufacturing engineering. Since 2018 I have been in procurement, responsible for project management, new part introduction, change management and make-or-buy decisions. In between came assignments in Hamburg, Toulouse, Saint-Nazaire and Bordeaux, among them site responsibility and deputising for site management.'
   },
   'profile.p3': {
     de: 'Diese Reihenfolge ist der Punkt. Wer eine Änderung bewertet, ohne das Bauteil je in der Hand gehabt zu haben, übersieht regelmäßig, was sie in der Halle auslöst. Ich habe beide Seiten gemacht, in dieser Reihenfolge, und genau das biete ich an.',
@@ -221,20 +221,25 @@ window.SITE_I18N = {
     en: 'Production planning for A380 floor cross beams, later A350. Eight months site lead in Saint-Nazaire, seven months deputising for site management in Toulouse and Hamburg.'
   },
 
-  'profile.tl.4.when':  { de: 'seit 2013', en: 'since 2013' },
+  'profile.tl.4.when':  { de: '2013 bis 2018', en: '2013 to 2018' },
   'profile.tl.4.title': { de: 'Manufacturing Engineering, A350', en: 'Manufacturing engineering, A350' },
   'profile.tl.4.body': {
     de: 'Projekt A350 Floorgrid, Transfer of Work. Konstruktionsberatung, Steuerung der Maschinenkonfigurationen, Bewertung von Change Requests und Change Proposals.',
     en: 'A350 floorgrid project, transfer of work. Design consulting, machine configuration control, assessment of change requests and change proposals.'
   },
 
-  /* TODO: Jahr ergaenzen, seit wann Sie im Einkauf sind, falls Sie es
-     nennen moechten. "heute" funktioniert aber auch so. */
-  'profile.tl.5.when':  { de: 'heute', en: 'today' },
-  'profile.tl.5.title': { de: 'Änderungsmanagement Einkauf, daneben eigene Beratung', en: 'Change management in procurement, plus own consulting' },
+  'profile.tl.5.when':  { de: 'seit 2018', en: 'since 2018' },
+  'profile.tl.5.title': { de: 'Einkauf', en: 'Procurement' },
   'profile.tl.5.body': {
-    de: 'Änderungen kommerziell und terminlich in der Lieferkette verankern. Dieselbe Arbeit biete ich seit 2026 projektbezogen an.',
-    en: 'Anchoring changes commercially and contractually in the supply chain. Since 2026 I offer the same work on a project basis.'
+    de: 'Projektmanagement, Anlauf neuer Bauteile, Änderungsmanagement und Make-or-Buy-Entscheidungen. Dieselbe Arbeit wie vorher, jetzt von der kommerziellen Seite aus.',
+    en: 'Project management, new part introduction, change management and make-or-buy decisions. The same work as before, now from the commercial side.'
+  },
+
+  'profile.tl.6.when':  { de: 'seit 2026', en: 'since 2026' },
+  'profile.tl.6.title': { de: 'Selbständige Beratung', en: 'Independent consulting' },
+  'profile.tl.6.body': {
+    de: 'Dieselben Themen, projektbezogen. Für Hersteller, Zulieferer und Programme, die diese Erfahrung punktuell brauchen.',
+    en: 'The same topics, project by project. For manufacturers, suppliers and programmes that need this experience selectively.'
   },
 
   /* --- Systeme und Werkzeuge ------------------------------------------- */
@@ -262,8 +267,8 @@ window.SITE_I18N = {
   /* --- Zusammenarbeit -------------------------------------------------- */
   'terms.title': { de: 'Rahmen der Zusammenarbeit', en: 'Terms of engagement' },
   'terms.lead': {
-    de: 'Damit die ersten beiden Fragen schon beantwortet sind, bevor Sie zum Hörer greifen.',
-    en: 'So the first two questions are answered before you pick up the phone.'
+    de: 'Damit die ersten beiden Fragen schon beantwortet sind, bevor Sie zum Hörer greifen. Ich überbrücke auch Vakanzen und lasse das Wissen danach da: dokumentierte Abläufe, eingearbeitete Kollegen, Schulung im Team statt Foliensatz. Ich weiß, wie viel Erfahrung ein Haus verliert, wenn jemand geht, der dreißig Jahre dabei war.',
+    en: 'So the first two questions are answered before you pick up the phone. I also cover vacancies and leave the knowledge behind: documented procedures, trained colleagues, coaching in the team rather than a slide deck. I know how much experience an organisation loses when someone with thirty years leaves.'
   },
   'terms.1.title': { de: 'Einsatzformen', en: 'Engagement models' },
   'terms.1.items': {
@@ -334,11 +339,11 @@ window.SITE_I18N = {
 
   /* --- Meta (Titel und Beschreibung je Sprache) ------------------------ */
   'meta.title': {
-    de: 'AJ Aerospace Consulting | Transfer of Work, Änderungsmanagement und PLM in der Luftfahrt',
-    en: 'AJ Aerospace Consulting | Transfer of work, change management and PLM in aerospace'
+    de: 'AJ Aerospace Consulting | Make or Buy, NPI und Änderungsmanagement in der Luftfahrt',
+    en: 'AJ Aerospace Consulting | Make or buy, NPI and change management in aerospace'
   },
   'meta.description': {
-    de: 'Freiberufliche Beratung für Transfer of Work, Änderungsmanagement, PLM, SAP S/4HANA und Fertigungsdaten in der Luftfahrtindustrie. 31 Jahre Airbus, ein Ansprechpartner.',
-    en: 'Independent consulting for transfer of work, engineering change management, PLM, SAP S/4HANA and manufacturing data in aerospace. 31 years at Airbus, one point of contact.'
+    de: 'Freiberufliche Beratung für Make or Buy, Transfer of Work, Anlauf neuer Bauteile, Änderungsmanagement, PLM und SAP S/4HANA in der Luftfahrtindustrie. 31 Jahre Airbus, ein Ansprechpartner.',
+    en: 'Independent consulting for make or buy, transfer of work, new part introduction, change management, PLM and SAP S/4HANA in aerospace. 31 years at Airbus, one point of contact.'
   }
 };
