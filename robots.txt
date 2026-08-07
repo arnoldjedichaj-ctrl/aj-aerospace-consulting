@@ -1,5 +1,22 @@
-User-agent: *
-Allow: /
+# =========================================================================
+# ACHTUNG, VOR DEM LIVEGANG AENDERN
+#
+# Solange im Impressum noch Platzhalter stehen (Musterstrasse 00), soll die
+# Seite NICHT bei Google auftauchen. Ein erreichbares, unvollstaendiges
+# Impressum ist in Deutschland abmahnfaehig.
+#
+# WENN ALLE PLATZHALTER GEFUELLT SIND:
+#   1. Die naechsten zwei Zeilen loeschen
+#   2. Die vier Zeilen darunter einkommentieren, also das # davor entfernen
+#   3. In index.html die Zeile mit  name="robots"  loeschen
+# =========================================================================
 
-# TODO: IHRE-DOMAIN.de durch die echte Domain ersetzen, sobald sie registriert ist.
-Sitemap: https://IHRE-DOMAIN.de/sitemap.xml
+User-agent: *
+Disallow: /
+
+# --- Ab hier fuer den Livegang einkommentieren ---
+# User-agent: *
+# Allow: /
+#
+# TODO: IHRE-DOMAIN.de durch die echte Domain ersetzen.
+# Sitemap: https://IHRE-DOMAIN.de/sitemap.xml
