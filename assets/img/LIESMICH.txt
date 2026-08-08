@@ -1,119 +1,115 @@
-BILDER FUER DIE WEBSITE
-=======================
+BILDER DER WEBSITE
+==================
 
-Es gibt vier Bildplaetze. Alle funktionieren auch ohne Foto, dann steht
-dort ein ruhiges Feld mit dem Hinweis, was hingehoert.
-
-Im HTML sind alle mit "TODO Bild" markiert.
+Es fehlt nur noch EIN Bild: Ihr Portraet. Alle anderen sind eingebaut.
 
 
 -------------------------------------------------------------------
-DIE VIER PLAETZE
+NOCH ZU LIEFERN
 -------------------------------------------------------------------
 
-1. portrait.jpg   Hochformat 4:5, ab 800 x 1000 px     WICHTIGSTES BILD
-                  Startseite oben rechts
+portrait.jpg     Hochformat 4:5, mindestens 800 x 1000 Pixel
+                 Platz: Startseite oben rechts
 
-   - Ruhiger, moeglichst einfarbiger Hintergrund
-   - Oberkoerper, Blick in die Kamera, freundlich aber sachlich
-   - Hemd oder Sakko, Krawatte nicht noetig
-   - Tageslicht, kein Blitz, kein Handy-Selfie
-   - Ein Fotograf kostet 150 bis 300 Euro und lohnt sich hier am meisten
+   Worauf es ankommt:
+   - Ruhiger, moeglichst einfarbiger Hintergrund. Kein Buero-Chaos.
+   - Oberkoerper, Blick in die Kamera, freundlich aber sachlich.
+   - Hemd oder Sakko, Krawatte nicht noetig.
+   - Tageslicht von vorne oder von der Seite, kein Blitz.
+   - Kein Handy-Selfie. Ein Fotograf kostet fuer ein Business-Portrait
+     etwa 150 bis 300 Euro und ist die beste Investition an dieser Seite.
 
+   So bauen Sie es ein:
+   1. Datei als assets/img/portrait.jpg speichern
+   2. index.html oeffnen, nach "TODO Bild 1" suchen
+   3. Beim <img>-Tag die Zeichen  <!--  davor und  -->  dahinter loeschen
+   4. Den Block <div class="media-empty"> ... </div> komplett loeschen
+   5. Speichern und hochladen
 
-2. band.jpg       Querformat 21:9, ab 2000 x 860 px
-                  Volle Breite zwischen Leistungen und Vorgehen
-
-   Motiv mittig anlegen, oben und unten wird stark beschnitten.
-
-
-3. arbeit.jpg     Querformat 3:2, ab 1200 x 800 px
-                  Im Abschnitt "Zur Person", unter dem Zitat
-
-   Am besten Sie in einer echten Arbeitssituation. Laesst sich beim
-   selben Fototermin wie Bild 1 miterledigen.
-
-
-4. detail.jpg     Quadratisch, ab 900 x 900 px         OPTIONAL
-                  Im Kontaktbereich
-
-   Faellt am wenigsten auf, wenn es fehlt.
-
-
-5. og.png         1200 x 630 px, ist bereits fertig
-                  Vorschaubild beim Teilen auf LinkedIn oder WhatsApp
+   Vorher auf unter 300 KB verkleinern, kostenlos ueber squoosh.app
 
 
 -------------------------------------------------------------------
-SO BAUEN SIE EIN BILD EIN
--------------------------------------------------------------------
-Beispiel Portrait:
-
-1. Datei als assets/img/portrait.jpg speichern
-2. index.html oeffnen, nach "TODO Bild 1" suchen
-3. Beim <img>-Tag die Zeichen  <!--  davor und  -->  dahinter loeschen
-4. Den Block <div class="media-empty"> ... </div> komplett loeschen
-5. Speichern und hochladen
-
-Bilder vorher verkleinern. Ein Foto aus der Kamera hat schnell 8 MB und
-laedt auf dem Handy quaelend langsam. Zielgroesse unter 300 KB.
-Kostenlos ueber squoosh.app oder tinypng.com
-
-
--------------------------------------------------------------------
-WOHER DIE BILDER NEHMEN
+EINGEBAUTE BILDER, ALLE VON UNSPLASH
 -------------------------------------------------------------------
 
-KOSTENLOS, auch geschaeftlich nutzbar, keine Namensnennung noetig:
+band.jpg          2100 x 900 (21:9), 219 KB
+                  Flugzeug in einer Werfthalle, Schwarz-Weiss
+                  Platz: volle Breite zwischen Leistungen und Vorgehen
+                  Quelle: unsplash.com/photos/6CIIuaV-d58
 
-  unsplash.com    beste Qualitaet, gute Industrie- und Technikmotive
-  pexels.com      grosze Auswahl, auch Business-Motive
-  pixabay.com     mehr Masse als Klasse, aber brauchbar
+arbeit.jpg        1400 x 933 (3:2), 152 KB
+                  Gefraeste Aluminiumteile auf technischer Zeichnung
+                  Platz: im Abschnitt "Zur Person", unter dem Zitat
+                  Quelle: unsplash.com/photos/SRqJ3eli-4I
 
-  Suchbegriffe, die funktionieren:
-  aerospace manufacturing, aircraft assembly, factory floor,
-  engineering blueprint, industrial machining, cnc machine,
-  technical drawing, supply chain, warehouse logistics
+triebwerk.jpg     2100 x 700 (3:1), 136 KB
+                  Triebwerksgondel mit gezackter Austrittskante
+                  Platz: schmales Band vor "Rahmen der Zusammenarbeit"
+                  Quelle: unsplash.com/photos/3KGpCLI1Rg4
+                  HINWEIS: Bewusst enger beschnitten als das Original.
+                  Am rechten Rand war ein Herstellerlogo zu sehen. Fremde
+                  Markenzeichen auf einer Beraterseite koennen eine
+                  Geschaeftsbeziehung nahelegen, die nicht besteht.
+
+detail.jpg        1000 x 1000 (1:1), 158 KB
+                  Fraesbearbeitung mit Kuehlmittel
+                  Platz: im Kontaktbereich unter den Kontaktdaten
+                  Quelle: unsplash.com/photos/sxtClAGwRck
+
+favicon.svg       Symbol in der Browser-Registerkarte
+og.png            1200 x 630, Vorschaubild beim Teilen
 
 
-KOSTENPFLICHTIG, wenn Sie den typischen Business-Stil mit
-schwebenden Symbolen und Zahnraedern wollen:
+Lizenz
+------
+Alle vier Fotos stehen unter der Unsplash-Lizenz: kostenlos, auch
+geschaeftlich, ohne Pflicht zur Namensnennung.
 
-  stock.adobe.com      etwa 10 bis 15 Euro je Einzelbild
-  depositphotos.com    guenstiger, oft im Paket
-  shutterstock.com     teurer, groesztes Angebot
-  istockphoto.com      Mittelklasse
+EMPFEHLUNG: Rufen Sie die vier Quellseiten oben einmal auf und legen
+Sie je einen Screenshot in einem Ordner "Bildrechte" ab. Das kostet
+zehn Minuten und ist Ihr Nachweis, falls jemand fragt. Fotografen
+koennen Bilder von Unsplash zurueckziehen, dann ist die Seite spaeter
+nicht mehr erreichbar.
 
-  Wichtig: Rechnung und Lizenz aufbewahren. Bei einer Abmahnung
-  muessen Sie den Erwerb nachweisen koennen.
 
+Die beiden Breitbilder
+----------------------
+band.jpg und triebwerk.jpg laufen ueber die volle Fensterbreite und
+verblassen an allen vier Kanten in den Seitenhintergrund. Das ist keine
+Bildbearbeitung, sondern eine CSS-Maske. Deshalb funktioniert der
+Uebergang in heller wie in dunkler Darstellung.
+
+Zu finden in assets/css/site.css unter ".media--fade". Wenn Sie den
+Effekt nicht moegen, entfernen Sie im HTML einfach die Klasse
+"media--fade" am <figure>-Element.
+
+
+-------------------------------------------------------------------
+WENN SIE BILDER AUSTAUSCHEN WOLLEN
+-------------------------------------------------------------------
+Neue Datei mit demselben Namen und denselben Massen speichern, fertig.
+Die Masse stehen oben. Halten Sie sich daran, sonst wird das Bild
+beschnitten oder verzerrt.
+
+Gute kostenlose Quellen: unsplash.com, pexels.com, pixabay.com
+
+Suchbegriffe, die dort wirklich funktionieren, weil Fotografen echte
+Werkstattbilder hochladen statt inszenierter Konzeptbilder:
+  cnc machining, machine shop, metal fabrication, aluminium profile,
+  technical drawing, industrial parts, aircraft hangar, sheet metal
+
+Was dort NICHT funktioniert: supply chain, digitalisierung, engineering.
+Diese Begriffe liefern fast nur die generischen Bueromotive mit
+schwebenden Symbolen, und die guten davon kosten Geld.
 
 NIEMALS VERWENDEN:
   - Bilder aus der Google-Bildersuche
-  - Bilder von fremden Websites
-  - Bilder, deren Herkunft Sie nicht mehr wissen
-  - Fotos von Flugzeugen, Bauteilen oder Hallen Ihres Arbeitgebers
+  - Screenshots von Stockfoto-Seiten, auch nicht KI-ueberarbeitet.
+    Die Bearbeitung entfernt das Urheberrecht nicht, sie laesst den
+    Verstoss nur vorsaetzlich aussehen.
+  - Fotos von Flugzeugen oder Hallen Ihres Arbeitgebers
+  - Bilder mit gut lesbaren fremden Firmenlogos
 
-Abmahnungen wegen fehlender Bildrechte sind der haeufigste teure
-Fehler bei neuen Firmenwebsites. Die Forderungen liegen ueblicherweise
-zwischen 500 und 2000 Euro je Bild.
-
-Sind auf einem Bild andere Personen erkennbar, brauchen Sie deren
-schriftliche Einwilligung.
-
-
--------------------------------------------------------------------
-EIN HINWEIS ZUR BILDAUSWAHL
--------------------------------------------------------------------
-Der Stil "Person im Anzug tippt auf schwebende Symbole" ist das mit
-Abstand haeufigste Motiv auf Beratungsseiten. Genau deshalb wirkt er
-auf erfahrene Einkaeufer schnell beliebig, sie haben ihn hundertfach
-gesehen.
-
-Zu Ihrer Positionierung passt etwas anderes besser: Ihr Satz lautet
-"Ich kenne das Bauteil, nicht nur die Stueckliste". Ein echtes Foto
-aus einer Fertigung, eine Montagevorrichtung, ein Werkzeug in
-Naheinstellung, das stuetzt diese Aussage. Ein generisches
-Zahnradbild schwaecht sie eher ab.
-
-Das ist eine Empfehlung, keine Vorschrift. Es ist Ihre Seite.
+Abmahnungen wegen Bildrechten kosten ueblicherweise 500 bis 2000 Euro
+je Bild.

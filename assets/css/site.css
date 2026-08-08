@@ -497,9 +497,37 @@ p { margin: 0; }
 .step h3 { font-size: 1.25rem; }
 .step p { margin-top: 0.75rem; color: var(--fg-2); font-size: 0.9688rem; }
 
-/* --- Breitbild als Zaesur ------------------------------------------------ */
+/* --- Breitbild als Zaesur ------------------------------------------------
+   Laeuft ueber die volle Fensterbreite und verblasst an allen vier Kanten
+   in den Seitenhintergrund, statt hart abzuschneiden. Umgesetzt ueber eine
+   Maske, nicht ueber eine daruebergelegte Farbflaeche: so funktioniert der
+   Uebergang in heller und dunkler Darstellung gleichermaszen.            */
 .band { padding-block: 0; }
-.band .media { --ratio: 21 / 9; border-radius: 0; border-inline: 0; }
+.band .media {
+  --ratio: 21 / 9;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.band--schmal .media { --ratio: 3 / 1; }
+
+.media--fade {
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%),
+    linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image:
+    linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%),
+    linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+/* Ohne Maskenunterstuetzung bleibt das Bild sichtbar, nur ohne weiche Kanten. */
+@supports not (mask-composite: intersect) {
+  .media--fade {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%);
+  }
+}
 @media (max-width: 720px) {
   .band .media { --ratio: 16 / 10; }
 }

@@ -39,17 +39,22 @@ window.SITE_I18N = {
   'img.portrait.hint':  { de: 'Porträtfoto', en: 'Portrait photo' },
   'img.portrait.spec':  { de: 'Hochformat 4:5, ab 800 × 1000 px', en: 'Portrait 4:5, from 800 × 1000 px' },
 
-  'img.band.alt':     { de: 'Fertigungsumfeld in der Luftfahrtindustrie', en: 'Aerospace manufacturing environment' },
-  'img.band.hint':    { de: 'Breitbild, technisches Motiv', en: 'Wide shot, technical subject' },
-  'img.band.spec':    { de: 'Querformat 21:9, ab 2000 × 860 px', en: 'Landscape 21:9, from 2000 × 860 px' },
-
-  'img.work.alt':     { de: 'Arnold Jedich bei der Arbeit', en: 'Arnold Jedich at work' },
-  'img.work.hint':    { de: 'Arbeitssituation', en: 'Working shot' },
-  'img.work.spec':    { de: 'Querformat 3:2, ab 1200 × 800 px', en: 'Landscape 3:2, from 1200 × 800 px' },
-
-  'img.contact.alt':  { de: 'Arbeitsplatz', en: 'Workplace' },
-  'img.contact.hint': { de: 'Detailaufnahme', en: 'Detail shot' },
-  'img.contact.spec': { de: 'Quadratisch, ab 900 × 900 px', en: 'Square, from 900 × 900 px' },
+  'img.band.alt': {
+    de: 'Flugzeug in einer Werfthalle, Frontansicht',
+    en: 'Aircraft in a maintenance hangar, front view'
+  },
+  'img.work.alt': {
+    de: 'Gefräste Aluminiumteile auf einer technischen Zeichnung mit Bemaßung',
+    en: 'Machined aluminium parts resting on a dimensioned technical drawing'
+  },
+  'img.engine.alt': {
+    de: 'Triebwerksgondel mit gezackter Austrittskante, Nahaufnahme',
+    en: 'Engine nacelle with serrated trailing edge, close-up'
+  },
+  'img.contact.alt': {
+    de: 'Fräsbearbeitung eines Aluminiumteils mit Kühlmittel',
+    en: 'Milling an aluminium part with coolant'
+  },
 
   /* --- Kennzahlen ------------------------------------------------------ */
   'facts.1.value': { de: '31',  en: '31' },
