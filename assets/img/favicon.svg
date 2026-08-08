@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"
+     role="img" aria-label="AJ Aerospace Consulting">
   <style>
     .plate { fill: #14181d; }
-    .wedge { fill: #6ba3d6; }
+    .cut   { fill: #6ba3d6; }
+    .rule  { stroke: #6ba3d6; stroke-width: 1.6; fill: none; stroke-linecap: square; }
     @media (prefers-color-scheme: light) {
       .plate { fill: #14181d; }
-      .wedge { fill: #4d90c8; }
+      .cut   { fill: #4d90c8; }
+      .rule  { stroke: #4d90c8; }
     }
   </style>
+
+  <!-- Grundplatte mit abgeschraegter Ecke, wie eine angeschnittene Bauteilkante -->
   <path class="plate" d="M0 0h23l9 9v23H0Z"/>
-  <path class="wedge" d="M0 32V13l19 19Z"/>
+
+  <!-- Schnittflaeche unten links -->
+  <path class="cut" d="M0 32V13l19 19Z"/>
+
+  <!-- Bemaszungsstrich an der Fase, bleibt auch bei 16 px erkennbar -->
+  <path class="rule" d="M24 3.5 28.5 8"/>
 </svg>

@@ -304,6 +304,13 @@ p { margin: 0; }
   border: 1px solid var(--line);
 }
 .media img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Technische Zeichnungen duerfen nicht beschnitten werden, sonst fehlen
+   Bemaszung und Beschriftung. Sie bringen ihren Hintergrund selbst mit und
+   folgen der hellen oder dunklen Darstellung ueber eine Medienabfrage im
+   SVG selbst. */
+.media--drawing { background: transparent; }
+.media--drawing img { object-fit: contain; }
 .media-empty {
   position: absolute;
   inset: 0;
@@ -437,7 +444,10 @@ p { margin: 0; }
 .band { padding-block: 0; }
 .band .media { --ratio: 21 / 9; border-radius: 0; border-inline: 0; }
 @media (max-width: 720px) {
+  /* Bei 375 px waere eine 21:9-Zeichnung vollstaendig unlesbar. Deshalb hier
+     ein Ausschnitt statt der ganzen Breite. */
   .band .media { --ratio: 16 / 10; }
+  .band .media--drawing img { object-fit: cover; }
 }
 
 /* --- Profil: Text + vertikaler Werdegang --------------------------------- */

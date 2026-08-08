@@ -38,17 +38,18 @@ window.SITE_I18N = {
   'img.portrait.hint':  { de: 'Porträtfoto', en: 'Portrait photo' },
   'img.portrait.spec':  { de: 'Hochformat 4:5, ab 800 × 1000 px', en: 'Portrait 4:5, from 800 × 1000 px' },
 
-  'img.band.alt':       { de: 'Fertigungsumfeld in der Luftfahrtindustrie', en: 'Aerospace manufacturing environment' },
-  'img.band.hint':      { de: 'Breitbild Fertigungsumfeld', en: 'Wide shot, manufacturing' },
-  'img.band.spec':      { de: 'Querformat 21:9, ab 2000 × 860 px', en: 'Landscape 21:9, from 2000 × 860 px' },
-
-  'img.work.alt':       { de: 'Arnold Jedich bei der Arbeit', en: 'Arnold Jedich at work' },
-  'img.work.hint':      { de: 'Arbeitssituation', en: 'Working shot' },
-  'img.work.spec':      { de: 'Querformat 3:2, ab 1200 × 800 px', en: 'Landscape 3:2, from 1200 × 800 px' },
-
-  'img.contact.alt':    { de: 'Arbeitsplatz', en: 'Workplace' },
-  'img.contact.hint':   { de: 'Detailaufnahme, ruhig', en: 'Detail shot, calm' },
-  'img.contact.spec':   { de: 'Quadratisch, ab 900 × 900 px', en: 'Square, from 900 × 900 px' },
+  'img.band.alt': {
+    de: 'Technische Draufsicht eines Fußbodenquerträger-Rasters mit Bemaßung und markiertem Einsatzpunkt',
+    en: 'Technical plan view of a floor cross beam grid with dimensions and a marked cut-in point'
+  },
+  'img.work.alt': {
+    de: 'Ablaufdiagramm einer Änderung von der Konstruktion über Programm und Einkauf bis zum Lieferanten',
+    en: 'Flow diagram of an engineering change from design through programme and procurement to the supplier'
+  },
+  'img.contact.alt': {
+    de: 'Konfigurationsmatrix, welcher Bauteilstand ab welcher Seriennummer verbaut wird',
+    en: 'Configuration matrix showing which part standard applies from which serial number'
+  },
 
   /* --- Kennzahlen ------------------------------------------------------ */
   'facts.1.value': { de: '31',  en: '31' },

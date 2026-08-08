@@ -11,7 +11,8 @@
      heraus, weil ein unvollstaendiges Impressum abmahnfaehig ist.
      Ebenso die robots.txt umstellen, die Anleitung steht dort drin. -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="canonical" href="https://IHRE-DOMAIN.de/">
+<!-- TODO: Bei eigener Domain hier und bei og:url und og:image die Adresse tauschen. -->
+<link rel="canonical" href="https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#14181d">
 
@@ -21,10 +22,11 @@
 <meta property="og:site_name" content="AJ Aerospace Consulting">
 <meta property="og:title" content="AJ Aerospace Consulting">
 <meta property="og:description" content="Make or Buy, Anlauf neuer Bauteile, Änderungsmanagement und PLM in der Luftfahrtindustrie. 31 Jahre Airbus, ein Ansprechpartner.">
-<meta property="og:url" content="https://IHRE-DOMAIN.de/">
-<!-- TODO Bild 4 von 4: Teilen-Bild, 1200x630 px, als assets/img/og.jpg ablegen,
-     dann die naechste Zeile einkommentieren.
-<meta property="og:image" content="https://IHRE-DOMAIN.de/assets/img/og.jpg"> -->
+<meta property="og:url" content="https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/">
+<meta property="og:image" content="https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AJ Aerospace Consulting. Ich kenne das Bauteil, nicht nur die Stückliste.">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -210,18 +212,12 @@
   </section>
 
   <!-- Breitbild als Zaesur zwischen Leistungen und Vorgehen.
-       TODO Bild 2 von 4: Fertigungsumfeld, Querformat 21:9, ab 2000x860 px.
-       Als assets/img/band.jpg ablegen, <img> einkommentieren, media-empty loeschen. -->
-  <section class="section band" aria-hidden="true">
-    <figure class="media">
-      <!--
-      <img src="assets/img/band.jpg" width="2000" height="860" loading="lazy"
-           data-i18n-attr="alt:img.band.alt" alt="Fertigungsumfeld in der Luftfahrtindustrie">
-      -->
-      <div class="media-empty">
-        <strong data-i18n="img.band.hint">Breitbild Fertigungsumfeld</strong>
-        <span data-i18n="img.band.spec">Querformat 21:9, ab 2000 × 860 px</span>
-      </div>
+       Technische Zeichnung, passt sich heller und dunkler Darstellung selbst an. -->
+  <section class="section band">
+    <figure class="media media--drawing">
+      <img src="assets/img/band.svg" width="2100" height="900" loading="lazy"
+           data-i18n-attr="alt:img.band.alt"
+           alt="Technische Draufsicht eines Fußbodenquerträger-Rasters mit Bemaßung und markiertem Einsatzpunkt">
     </figure>
   </section>
 
@@ -261,17 +257,10 @@
           <p data-i18n="profile.p3">Diese Reihenfolge ist der Punkt. Wer eine Änderung bewertet, ohne das Bauteil je in der Hand gehabt zu haben, übersieht regelmäßig, was sie in der Halle auslöst. Ich habe beide Seiten gemacht, in dieser Reihenfolge, und genau das biete ich an.</p>
           <blockquote class="profile-quote" data-i18n="profile.quote">„Eine Änderung ist erst dann durch, wenn der Lieferant sie bauen kann, der Termin steht und der Preis vereinbart ist. Alles davor ist Absicht."</blockquote>
 
-          <!-- TODO Bild 3 von 4: Arbeitssituation, Querformat 3:2, ab 1200x800 px.
-               Als assets/img/arbeit.jpg ablegen. -->
-          <figure class="media">
-            <!--
-            <img src="assets/img/arbeit.jpg" width="1200" height="800" loading="lazy"
-                 data-i18n-attr="alt:img.work.alt" alt="Arnold Jedich bei der Arbeit">
-            -->
-            <div class="media-empty">
-              <strong data-i18n="img.work.hint">Arbeitssituation</strong>
-              <span data-i18n="img.work.spec">Querformat 3:2, ab 1200 × 800 px</span>
-            </div>
+          <figure class="media media--drawing">
+            <img src="assets/img/prozess.svg" width="1200" height="800" loading="lazy"
+                 data-i18n-attr="alt:img.work.alt"
+                 alt="Ablaufdiagramm einer Änderung von der Konstruktion über Programm und Einkauf bis zum Lieferanten">
           </figure>
         </div>
 
@@ -423,17 +412,10 @@
             </li>
           </ul>
 
-          <!-- TODO Bild 4 von 4 auf der Seite: ruhige Detailaufnahme, quadratisch,
-               ab 900x900 px. Als assets/img/detail.jpg ablegen. Optional. -->
-          <figure class="media">
-            <!--
-            <img src="assets/img/detail.jpg" width="900" height="900" loading="lazy"
-                 data-i18n-attr="alt:img.contact.alt" alt="Arbeitsplatz">
-            -->
-            <div class="media-empty">
-              <strong data-i18n="img.contact.hint">Detailaufnahme, ruhig</strong>
-              <span data-i18n="img.contact.spec">Quadratisch, ab 900 × 900 px</span>
-            </div>
+          <figure class="media media--drawing">
+            <img src="assets/img/matrix.svg" width="900" height="900" loading="lazy"
+                 data-i18n-attr="alt:img.contact.alt"
+                 alt="Konfigurationsmatrix, welcher Bauteilstand ab welcher Seriennummer verbaut wird">
           </figure>
         </div>
 

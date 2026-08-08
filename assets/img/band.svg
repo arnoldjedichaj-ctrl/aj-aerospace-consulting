@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 900" width="2100" height="900"
+     role="img" aria-labelledby="bandTitel">
+  <title id="bandTitel">Technische Draufsicht eines Fußbodenquerträger-Rasters mit Bemaßung und markiertem Einsatzpunkt</title>
+
+  <!-- Wird ueber die volle Breite dargestellt, aber auf etwa 45 Prozent
+       verkleinert. Schriftgroeszen entsprechend hoch gewaehlt. -->
+
+  <style>
+    :root, svg {
+      --bg:      #f7f8fa;
+      --grid:    rgba(20,24,29,.06);
+      --line:    #4e5a66;
+      --faint:   rgba(20,24,29,.3);
+      --accent:  #1f5f96;
+      --text:    #5f6b77;
+      --ink:     #14181d;
+      --panel:   rgba(20,24,29,.04);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root, svg {
+        --bg:     #1a1f26;
+        --grid:   rgba(255,255,255,.055);
+        --line:   #a3afbd;
+        --faint:  rgba(255,255,255,.26);
+        --accent: #6ba3d6;
+        --text:   #a3afbd;
+        --ink:    #e9edf2;
+        --panel:  rgba(255,255,255,.04);
+      }
+    }
+    .struct { fill:none; stroke:var(--line); stroke-width:3.4; stroke-linecap:square; }
+    .beam   { fill:none; stroke:var(--line); stroke-width:4.6; stroke-linecap:round; }
+    .hi     { fill:none; stroke:var(--accent); stroke-width:7; stroke-linecap:round; }
+    .thin   { fill:none; stroke:var(--faint); stroke-width:1.6; }
+    .dim    { fill:none; stroke:var(--faint); stroke-width:2; }
+    .center { fill:none; stroke:var(--faint); stroke-width:1.6; stroke-dasharray:34 10 4 10; }
+    .acc    { fill:none; stroke:var(--accent); stroke-width:2.4; }
+    text    { font-family:'Geist',ui-sans-serif,system-ui,'Segoe UI',sans-serif; }
+    .lbl    { font-size:28px; letter-spacing:.12em; text-transform:uppercase; fill:var(--text); }
+    .num    { font-size:30px; font-variant-numeric:tabular-nums; fill:var(--text); }
+    .big    { font-size:40px; font-weight:600; fill:var(--accent); }
+    .ink    { fill:var(--ink); }
+  </style>
+
+  <defs>
+    <pattern id="raster" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="var(--grid)" stroke-width="1.4"/>
+    </pattern>
+    <marker id="pf" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 11 6 0 11Z" fill="var(--faint)"/>
+    </marker>
+    <marker id="pb" viewBox="0 0 12 12" refX="1" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M12 1 1 6 12 11Z" fill="var(--faint)"/>
+    </marker>
+  </defs>
+
+  <rect width="2100" height="900" fill="var(--bg)"/>
+  <rect width="2100" height="900" fill="url(#raster)"/>
+
+  <!-- Rumpfkontur, Draufsicht -->
+  <path class="struct" d="M240 300 H1900"/>
+  <path class="struct" d="M240 660 H1900"/>
+  <path class="thin"   d="M240 300 V660 M1900 300 V660"/>
+
+  <!-- Laengsmittellinie -->
+  <path class="center" d="M180 480 H1960"/>
+
+  <!-- Fussbodenquertraeger -->
+  <g class="beam">
+    <path d="M380 300 V660"/><path d="M530 300 V660"/><path d="M680 300 V660"/>
+    <path d="M830 300 V660"/>
+    <path d="M1130 300 V660"/><path d="M1280 300 V660"/><path d="M1430 300 V660"/>
+    <path d="M1580 300 V660"/><path d="M1730 300 V660"/>
+  </g>
+
+  <!-- Der geaenderte Traeger -->
+  <path class="hi" d="M980 300 V660"/>
+  <circle cx="980" cy="480" r="22" fill="none" stroke="var(--accent)" stroke-width="4"/>
+  <circle cx="980" cy="480" r="7" fill="var(--accent)"/>
+
+  <!-- Callout -->
+  <path class="acc" d="M980 278 V190 H1120"/>
+  <text class="big" x="1142" y="204">Einsatzpunkt</text>
+
+  <!-- Bemaszung Gesamtlaenge -->
+  <path class="dim" d="M240 780 H1900" marker-start="url(#pb)" marker-end="url(#pf)"/>
+  <path class="thin" d="M240 672 V796 M1900 672 V796"/>
+  <text class="num" x="1070" y="836" text-anchor="middle">Sektion 19</text>
+
+  <!-- Bemaszung einer Teilung -->
+  <path class="dim" d="M380 246 H530" marker-start="url(#pb)" marker-end="url(#pf)"/>
+  <path class="thin" d="M380 234 V292 M530 234 V292"/>
+
+  <!-- Schriftfeld -->
+  <g>
+    <rect x="240" y="70" width="420" height="82" fill="var(--panel)" stroke="var(--faint)" stroke-width="1.6"/>
+    <text class="lbl" x="264" y="108">Baugruppe</text>
+    <text class="num ink" x="264" y="140">Floorgrid</text>
+  </g>
+</svg>

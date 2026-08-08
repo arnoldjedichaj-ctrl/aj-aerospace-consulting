@@ -16,7 +16,7 @@ Suchen Sie in Ihrem Editor nach `TODO`, dann finden Sie jede einzelne.
 | 1 | E-Mail-Adresse und LinkedIn-Adresse eintragen | `assets/js/i18n.js` und `index.html` |
 | 2 | Ladungsfähige Anschrift ins Impressum | `impressum.html`, `datenschutz.html` |
 | 3 | Umsatzsteuer-Variante auswählen, die andere löschen | `impressum.html` |
-| 4 | Porträtfoto einsetzen, danach die drei weiteren Bilder | `assets/img/`, siehe `LIESMICH.txt` dort |
+| 4 | Porträtfoto einsetzen (einziges fehlendes Bild) | `assets/img/`, siehe `LIESMICH.txt` dort |
 | 5 | Kontaktformular scharf schalten | siehe unten |
 | 6 | Domain kaufen und verbinden | siehe unten |
 | 7 | `IHRE-DOMAIN.de` überall ersetzen | `index.html`, `robots.txt`, `sitemap.xml` |
@@ -188,8 +188,17 @@ assets/
   js/site.js          Sprachumschaltung, Menü, Formular
   fonts/              Schriftart Geist, lokal, SIL Open Font License 1.1
   icons/              Symbole aus Phosphor Icons, MIT-Lizenz
-  img/                Ihre Bilder, siehe LIESMICH.txt
+  img/                Grafiken, siehe LIESMICH.txt
+    band.svg          technische Draufsicht Fußbodenquerträger-Raster
+    prozess.svg       Ablaufdiagramm einer Änderung
+    matrix.svg        Konfigurationsmatrix mit Cut-in
+    favicon.svg       Symbol in der Browser-Registerkarte
+    og.png            Vorschaubild beim Teilen, 1200 × 630
 ```
+
+Die drei Zeichnungen sind selbst gezeichnete Vektorgrafiken, je etwa 5 KB,
+und folgen der hellen oder dunklen Darstellung automatisch. Sie lassen sich
+mit einem Texteditor ändern, die Farben stehen oben im `<style>`-Block.
 
 ### Farben ändern
 
