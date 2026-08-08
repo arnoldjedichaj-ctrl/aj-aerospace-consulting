@@ -57,7 +57,9 @@
   --d-line-strong: rgba(255, 255, 255, 0.2);
   --d-fg: #e9edf2;
   --d-fg-2: #a3afbd;
-  --d-fg-3: #78848f;
+  /* Angehoben von #78848f: der alte Wert lag mit 4,66:1 zwar knapp ueber
+     der AA-Schwelle, wirkte aber sichtbar blass. Jetzt rund 6,2:1. */
+  --d-fg-3: #8f9aa5;
   --d-accent: #6ba3d6;
   --d-accent-ink: #101418;
   --d-accent-quiet: rgba(107, 163, 214, 0.12);
@@ -273,6 +275,10 @@ p { margin: 0; }
 }
 .nav-links a:hover { color: var(--fg); }
 
+/* Der Kontaktweg im aufgeklappten Menue. Auf breiten Bildschirmen
+   uebernimmt das der Knopf rechts in der Leiste. */
+.nav-links-cta { display: none; }
+
 .lang-switch {
   display: inline-flex;
   align-items: center;
@@ -449,22 +455,17 @@ p { margin: 0; }
   flex-direction: column;
   gap: 0.875rem;
 }
+/* Obere Zeile: die beiden Einsatzarten, breit und hervorgehoben.
+   Untere Zeile: die drei Fachthemen. */
 .service:nth-child(1), .service:nth-child(2) { grid-column: span 3; }
 .service:nth-child(3),
 .service:nth-child(4),
 .service:nth-child(5) { grid-column: span 2; }
-.service:nth-child(6) { grid-column: span 6; }
 
-/* Drei der sechs Zellen tragen einen getoenten Grund, damit das Raster
-   Rhythmus bekommt statt sechs gleicher Textfelder. */
 .service:nth-child(1),
-.service:nth-child(4),
-.service:nth-child(6) {
+.service:nth-child(2) {
   background: linear-gradient(150deg, var(--accent-quiet), transparent 70%), var(--bg-2);
 }
-/* Die volle Zeile unten bekommt mehr Luft und laesst den Text nicht ueber
-   die gesamte Breite laufen. */
-.service:nth-child(6) p { max-width: 62ch; }
 
 .service h3 { font-size: clamp(1.125rem, 1.9vw, 1.375rem); }
 .service p { color: var(--fg-2); font-size: 0.9688rem; }
@@ -780,11 +781,12 @@ p { margin: 0; }
   .nav-links a { font-size: 0.875rem; }
 }
 
-/* Mittlere Breiten: sechs Zellen auf zwei Spalten, sonst wird der Text zu eng */
+/* Mittlere Breiten: zwei Spalten, sonst wird der Text zu eng.
+   Die fuenfte Zelle laeuft ueber beide Spalten, damit keine Luecke entsteht. */
 @media (max-width: 1023px) and (min-width: 861px) {
   .services { grid-template-columns: repeat(2, 1fr); }
   .service:nth-child(n) { grid-column: span 1; }
-  .service:nth-child(6) { grid-column: span 2; }
+  .service:nth-child(5) { grid-column: span 2; }
 }
 
 @media (max-width: 860px) {
@@ -825,7 +827,20 @@ p { margin: 0; }
     padding: 0.5rem var(--gutter) 1rem;
   }
   .nav-links[data-open='false'] { display: none; }
-  .nav-links a { display: block; padding: 0.75rem 0; font-size: 1rem; }
+  .nav-links a { display: block; padding: 0.85rem 0; font-size: 1rem; min-height: 44px; }
+
+  /* Kontakt im Menue, deutlich abgesetzt als Hauptziel */
+  .nav-links-cta { display: block; margin-top: 0.5rem; }
+  .nav-links-cta a {
+    background: var(--accent);
+    color: var(--accent-ink);
+    text-align: center;
+    border-radius: var(--r);
+    font-weight: 500;
+    padding: 0.85rem 1rem;
+  }
+  .nav-links-cta a:hover { color: var(--accent-ink); }
+
   .nav-toggle {
     display: inline-flex;
     align-items: center;
@@ -843,4 +858,17 @@ p { margin: 0; }
   .nav-toggle svg { width: 18px; height: 18px; }
   .nav .btn-header { display: none; }
   .footer-row nav { margin-left: 0; width: 100%; }
+}
+
+/* --- Beruehrbare Flaechen ------------------------------------------------
+   Auf Geraeten ohne feine Zeigersteuerung, also am Handy, brauchen
+   Schaltflaechen mindestens 44 Pixel Kantenlaenge. Der Block steht bewusst
+   am Ende der Datei, damit er die Grundmasze weiter oben ueberschreibt. */
+@media (pointer: coarse) {
+  .lang-switch button { min-height: 44px; padding-inline: 0.9rem; }
+  .theme-toggle { width: 44px; height: 44px; flex-shrink: 0; }
+  .theme-toggle svg { width: 19px; height: 19px; }
+  /* Ohne flex-shrink schrumpft der Knopf in der engen Leiste auf gut 26 px. */
+  .nav-toggle { width: 44px; height: 44px; flex: 0 0 44px; }
+  .nav-toggle svg { width: 20px; height: 20px; }
 }

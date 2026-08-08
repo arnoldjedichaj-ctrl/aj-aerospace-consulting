@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AJ Aerospace Consulting | Make or Buy, NPI und Änderungsmanagement in der Luftfahrt</title>
-<meta name="description" content="Freiberufliche Beratung für Make or Buy, Transfer of Work, Anlauf neuer Bauteile, Änderungsmanagement, PLM und SAP S/4HANA in der Luftfahrtindustrie. 31 Jahre Airbus, ein Ansprechpartner.">
+<title>AJ Aerospace Consulting | Projektunterstützung für Einkauf und Fertigung in der Luftfahrt</title>
+<meta name="description" content="Zeitlich begrenzte Projektunterstützung für Anlauf neuer Bauteile, Änderungsmanagement und Make-or-Buy in der Luftfahrtindustrie. Dazu Auswertungen mit Skywise, SAP S/4HANA und PLM. 31 Jahre Airbus, ein Ansprechpartner.">
 <meta name="author" content="Arnold Jedich">
 <!-- TODO VOR DEM LIVEGANG: Die naechste Zeile loeschen, sobald im Impressum
      die echte Anschrift steht. Bis dahin haelt sie die Seite aus Google
@@ -14,14 +14,16 @@
 <!-- TODO: Bei eigener Domain hier und bei og:url und og:image die Adresse tauschen. -->
 <link rel="canonical" href="https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#14181d">
+<!-- Passend zur hellen Ausgangsdarstellung. Beim Umschalten setzt site.js
+     den Wert auf die dunkle Hintergrundfarbe. -->
+<meta name="theme-color" content="#f7f8fa">
 
 <!-- Vorschau beim Teilen, etwa auf LinkedIn -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="AJ Aerospace Consulting">
 <meta property="og:title" content="AJ Aerospace Consulting">
-<meta property="og:description" content="Make or Buy, Anlauf neuer Bauteile, Änderungsmanagement und PLM in der Luftfahrtindustrie. 31 Jahre Airbus, ein Ansprechpartner.">
+<meta property="og:description" content="Projektunterstützung für Anlauf neuer Bauteile, Änderungsmanagement und Make-or-Buy. Dazu Skywise, SAP S/4HANA und PLM. 31 Jahre Airbus.">
 <meta property="og:url" content="https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/">
 <meta property="og:image" content="https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/assets/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -41,13 +43,12 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "AJ Aerospace Consulting",
-  "description": "Beratung für Make or Buy, Transfer of Work, Anlauf neuer Bauteile, Änderungsmanagement, PLM und SAP S/4HANA in der Luftfahrtindustrie.",
-  "url": "https://IHRE-DOMAIN.de/",
+  "description": "Zeitlich begrenzte Projektunterstützung für Anlauf neuer Bauteile, Änderungsmanagement und Make-or-Buy in der Luftfahrtindustrie, dazu Auswertungen mit Skywise, SAP S/4HANA und PLM.",
+  "url": "https://arnoldjedichaj-ctrl.github.io/aj-aerospace-consulting/",
   "areaServed": "EU",
   "availableLanguage": ["de", "en"],
   "knowsAbout": [
     "Make or Buy",
-    "Transfer of Work",
     "New Product Introduction",
     "Engineering Change Management",
     "Product Lifecycle Management",
@@ -66,7 +67,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <nav class="nav" aria-label="Hauptnavigation">
+    <nav class="nav" data-i18n-attr="aria-label:aria.mainnav" aria-label="Hauptnavigation">
 
       <a class="brand" href="./" aria-label="AJ Aerospace Consulting, Startseite">
         <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
@@ -80,9 +81,15 @@
         <li><a href="#leistungen" data-i18n="nav.services">Leistungen</a></li>
         <li><a href="#vorgehen" data-i18n="nav.approach">Vorgehen</a></li>
         <li><a href="#profil" data-i18n="nav.profile">Profil</a></li>
+        <!-- Nur im aufgeklappten Menue sichtbar. Ohne diesen Eintrag gibt es
+             auf dem Handy keinen Weg zum Kontakt, weil der Knopf rechts
+             dort ausgeblendet ist. -->
+        <li class="nav-links-cta">
+          <a href="#kontakt" data-i18n="nav.contact">Projekt besprechen</a>
+        </li>
       </ul>
 
-      <div class="lang-switch" role="group" aria-label="Sprache / Language">
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:aria.lang" aria-label="Sprache wählen">
         <button type="button" data-lang="de" aria-pressed="true">DE</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
@@ -93,10 +100,10 @@
         <svg class="ico-sun" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></svg>
       </button>
 
-      <a class="btn btn-primary btn-sm btn-header" href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+      <a class="btn btn-primary btn-sm btn-header" href="#kontakt" data-i18n="nav.contact">Projekt besprechen</a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"
-              data-i18n-attr="aria-label:nav.menu">
+              aria-label="Menü öffnen">
         <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg>
       </button>
 
@@ -111,10 +118,11 @@
     <div class="wrap">
       <div class="hero-grid">
         <div>
+          <span class="eyebrow" data-i18n="hero.eyebrow">Arnold Jedich · Beratung für Beschaffung und Fertigung</span>
           <h1 data-i18n="hero.title">Ich kenne das Bauteil, nicht nur die Stückliste.</h1>
-          <p class="hero-lead" data-i18n="hero.lead">31 Jahre Airbus, vom Fluggerätebauer bis in den Einkauf. Beratung für Verlagerungen, Anläufe, Änderungen und die Systeme dahinter.</p>
+          <p class="hero-lead" data-i18n="hero.lead">Ich unterstütze Hersteller und Zulieferer bei Anläufen, Änderungen und Make-or-Buy. 31 Jahre Airbus, ein Ansprechpartner.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#kontakt" data-i18n="hero.cta.primary">Kontakt</a>
+            <a class="btn btn-primary" href="#kontakt" data-i18n="hero.cta.primary">Projekt besprechen</a>
             <a class="btn btn-ghost" href="#leistungen" data-i18n="hero.cta.secondary">Leistungen</a>
           </div>
         </div>
@@ -138,7 +146,7 @@
   </section>
 
   <!-- Kennzahlen: reine Textreihe, keine Kacheln -->
-  <section class="section" style="padding-block:0" aria-label="Eckdaten">
+  <section class="section" style="padding-block:0" data-i18n-attr="aria-label:aria.facts" aria-label="Eckdaten">
     <div class="wrap">
       <dl class="facts reveal">
         <div class="fact">
@@ -171,50 +179,42 @@
 
       <div class="services reveal">
         <article class="service">
-          <h3 data-i18n="services.1.title">Make or Buy und Transfer of Work</h3>
-          <p data-i18n="services.1.body">Zwei Seiten derselben Entscheidung: erst die Frage, ob ein Umfang selbst gefertigt oder eingekauft wird, dann die Verlagerung ohne Einbruch bei Qualität und Takt. Ich bewerte Make-or-Buy heute im Einkauf und habe die Verlagerung des A350-Floorgrids vorher selbst durchgeführt, von der Prozessaufnahme bis zur Erstteilfreigabe. Der Aufwand steckt selten in der Technik, sondern im Wissen, das nicht in den Unterlagen steht.</p>
+          <h3 data-i18n="services.1.title">Projektunterstützung auf Zeit</h3>
+          <p data-i18n="services.1.body">Ein Programm braucht für ein paar Monate jemanden, der die Beschaffungsseite beherrscht, ohne Einarbeitungszeit. Ich steige in laufende Projekte ein, übernehme einen klar abgegrenzten Teil und gebe ihn dokumentiert zurück.</p>
           <ul data-i18n-list="services.1.tags">
-            <li>Make or Buy</li><li>Prozessaufnahme</li><li>Qualifizierung</li><li>Erstteilfreigabe</li>
+            <li>Projektmanagement</li><li>Vakanzüberbrückung</li><li>Klarer Endtermin</li>
+          </ul>
+        </article>
+
+        <article class="service">
+          <h3 data-i18n="services.5.title">Werkzeuge und Auswertungen</h3>
+          <p data-i18n="services.5.body">Skywise, SAP S/4HANA und PLM liefern Daten. Nutzen entsteht erst, wenn jemand die richtige Frage stellt und die Auswertung so baut, dass sie im Tagesgeschäft tatsächlich benutzt wird. Genau dabei helfe ich, aus der Prozesssicht heraus.</p>
+          <ul data-i18n-list="services.5.tags">
+            <li>Skywise</li><li>SAP S/4HANA</li><li>PLM</li><li>Kennzahlen</li>
           </ul>
         </article>
 
         <article class="service">
           <h3 data-i18n="services.2.title">Anlauf neuer Bauteile</h3>
-          <p data-i18n="services.2.body">Von der ersten Zeichnung bis zum stabilen Serienteil beim Lieferanten. Termine, Reifegrad, Werkzeuge und Freigaben laufen selten von allein zusammen. Ich führe die Beteiligten aus Konstruktion, Fertigung, Qualität und Einkauf an einem Plan entlang und sage früh, welcher Termin nicht halten wird.</p>
+          <p data-i18n="services.2.body">Termine, Reifegrad, Werkzeuge und Freigaben laufen selten von allein zusammen. Ich führe Konstruktion, Fertigung, Qualität und Einkauf an einem Plan entlang und sage früh, welcher Termin nicht halten wird.</p>
           <ul data-i18n-list="services.2.tags">
-            <li>NPI</li><li>Reifegradverfolgung</li><li>Werkzeuge und Vorrichtungen</li><li>Serienfreigabe</li>
+            <li>NPI</li><li>Reifegrad</li><li>Werkzeuge</li><li>Serienfreigabe</li>
           </ul>
         </article>
 
         <article class="service">
-          <h3 data-i18n="services.3.title">Änderungsmanagement in der Lieferkette</h3>
-          <p data-i18n="services.3.body">Konstruktionsänderungen sauber bis zum Lieferanten durchsteuern: Konfigurationsstand, Einsatzpunkt, Termin und Preis bleiben zusammen. Ich bewerte Change Requests und Change Proposals seit Jahren aus beiden Richtungen, technisch und kommerziell.</p>
+          <h3 data-i18n="services.3.title">Änderungsmanagement</h3>
+          <p data-i18n="services.3.body">Konfigurationsstand, Einsatzpunkt, Termin und Preis müssen zusammenbleiben, bis die Änderung beim Lieferanten angekommen ist. Ich bewerte Change Requests seit Jahren aus beiden Richtungen, technisch und kommerziell.</p>
           <ul data-i18n-list="services.3.tags">
             <li>CR und CP</li><li>Konfigurationsstand</li><li>Einsatzpunkt</li><li>Cut-in</li>
           </ul>
         </article>
 
         <article class="service">
-          <h3 data-i18n="services.4.title">PLM und Konfigurationsmanagement</h3>
-          <p data-i18n="services.4.body">Stücklisten, Konfigurationsstände und Arbeitspläne über den Lebenszyklus konsistent halten. Ich kenne PLM aus der täglichen Anwendung in der Serienfertigung, nicht aus der Einführungspräsentation.</p>
+          <h3 data-i18n="services.4.title">Make-or-Buy-Entscheidungen</h3>
+          <p data-i18n="services.4.body">Ob ein Umfang selbst gefertigt oder eingekauft wird, entscheidet sich selten an der Stückkalkulation allein. Ich bringe die Fertigungssicht mit an den Tisch, bevor die Entscheidung fällt.</p>
           <ul data-i18n-list="services.4.tags">
-            <li>Stücklisten</li><li>Arbeitsplanung</li><li>Konfiguration</li><li>Dokumentenlenkung</li>
-          </ul>
-        </article>
-
-        <article class="service">
-          <h3 data-i18n="services.5.title">SAP S/4HANA in der Fertigung</h3>
-          <p data-i18n="services.5.body">Migration und Prozessanpassung aus Sicht derer, die anschließend damit arbeiten müssen. Ich übersetze zwischen Fachbereich und Systemseite und sage früh, welcher Prozessschritt in der Halle so nicht funktionieren wird.</p>
-          <ul data-i18n-list="services.5.tags">
-            <li>Migration</li><li>Stammdaten</li><li>Fertigungsaufträge</li><li>Nichtkonformitäten</li>
-          </ul>
-        </article>
-
-        <article class="service">
-          <h3 data-i18n="services.6.title">Skywise und Fertigungsdaten</h3>
-          <p data-i18n="services.6.body">Daten aus Fertigung und Lieferkette so aufbereiten, dass Entscheidungen darauf stehen können. Der Nutzen entsteht nicht in der Plattform, sondern in der Frage, die man ihr stellt. Genau dabei helfe ich: die richtige Frage aus dem Prozess heraus zu formulieren.</p>
-          <ul data-i18n-list="services.6.tags">
-            <li>Datenqualität</li><li>Kennzahlen</li><li>Prozessanalyse</li>
+            <li>Bewertung</li><li>Fertigungssicht</li><li>Lieferantenauswahl</li>
           </ul>
         </article>
       </div>
@@ -292,7 +292,7 @@
           <li>
             <span class="tl-when" data-i18n="profile.tl.4.when">2013 bis 2018</span>
             <h3 data-i18n="profile.tl.4.title">Manufacturing Engineering, A350</h3>
-            <p data-i18n="profile.tl.4.body">Projekt A350 Floorgrid, Transfer of Work. Konstruktionsberatung, Steuerung der Maschinenkonfigurationen, Bewertung von Change Requests und Change Proposals.</p>
+            <p data-i18n="profile.tl.4.body">Projekt A350 Floorgrid. Konstruktionsberatung, Steuerung der Maschinenkonfigurationen, Bewertung von Change Requests und Change Proposals.</p>
           </li>
           <li>
             <span class="tl-when" data-i18n="profile.tl.5.when">seit 2018</span>
@@ -363,9 +363,9 @@
         <div class="group">
           <h3 data-i18n="terms.1.title">Einsatzformen</h3>
           <ul data-i18n-list="terms.1.items">
-            <li>Projektbezogene Beratung</li>
-            <li>Interim-Besetzung auf Zeit</li>
-            <li>Begleitung einzelner Verlagerungen</li>
+            <li>Projektunterstützung auf Zeit</li>
+            <li>Interim-Besetzung</li>
+            <li>Aufbau von Auswertungen</li>
             <li>Reviews und Zweitmeinung</li>
           </ul>
         </div>
@@ -488,7 +488,7 @@
 <footer class="site-footer">
   <div class="wrap footer-row">
     <span>&copy; <span id="year">2026</span> <span data-i18n="footer.owner">AJ Aerospace Consulting, Arnold Jedich</span></span>
-    <nav aria-label="Rechtliches">
+    <nav data-i18n-attr="aria-label:aria.legal" aria-label="Rechtliches">
       <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
       <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
       <a href="https://www.linkedin.com/in/IHR-PROFIL/" rel="noopener" data-i18n="footer.linkedin">LinkedIn</a>

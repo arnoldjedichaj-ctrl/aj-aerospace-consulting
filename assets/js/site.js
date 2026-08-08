@@ -99,6 +99,14 @@
     btn.addEventListener('click', function () {
       currentLang = btn.dataset.lang;
       setLang(currentLang);
+      // Die Menuebeschriftung haengt am Zustand und wird nicht ueber
+      // data-i18n gesetzt, deshalb hier von Hand nachziehen.
+      var nl = document.getElementById('nav-links');
+      var nt = document.querySelector('.nav-toggle');
+      if (nl && nt) {
+        nt.setAttribute('aria-label',
+          t(nl.dataset.open === 'true' ? 'nav.menu.close' : 'nav.menu.open', currentLang));
+      }
     });
   });
 
@@ -109,10 +117,17 @@
   var THEME_KEY = 'aj-theme';
 
   function applyTheme(modus) {
-    if (modus === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    var dunkel = modus === 'dark';
+    if (dunkel) document.documentElement.setAttribute('data-theme', 'dark');
     else document.documentElement.removeAttribute('data-theme');
+
     var btn = document.getElementById('theme-toggle');
-    if (btn) btn.setAttribute('aria-pressed', String(modus === 'dark'));
+    if (btn) btn.setAttribute('aria-pressed', String(dunkel));
+
+    // Die Browserleiste auf Mobilgeraeten faerbt sich nach diesem Wert.
+    // Bliebe er fest, passte er in einer der beiden Darstellungen nicht.
+    var farbe = document.querySelector('meta[name="theme-color"]');
+    if (farbe) farbe.setAttribute('content', dunkel ? '#14181d' : '#f7f8fa');
   }
 
   var gespeichertesTheme;
@@ -131,16 +146,23 @@
   /* --- Navigation auf schmalen Bildschirmen ----------------------------- */
   var navToggle = document.querySelector('.nav-toggle');
   var navLinks = document.getElementById('nav-links');
+
+  function setzeMenue(offen) {
+    if (!navToggle || !navLinks) return;
+    navLinks.dataset.open = String(offen);
+    navToggle.setAttribute('aria-expanded', String(offen));
+    // Die Beschriftung muss den naechsten Schritt nennen, nicht den Zustand.
+    navToggle.setAttribute('aria-label', t(offen ? 'nav.menu.close' : 'nav.menu.open', currentLang));
+  }
+
   if (navToggle && navLinks) {
+    setzeMenue(false);
     navToggle.addEventListener('click', function () {
-      var open = navLinks.dataset.open === 'true';
-      navLinks.dataset.open = String(!open);
-      navToggle.setAttribute('aria-expanded', String(!open));
+      setzeMenue(navLinks.dataset.open !== 'true');
     });
     navLinks.addEventListener('click', function (e) {
       if (e.target.tagName === 'A' && window.matchMedia('(max-width: 720px)').matches) {
-        navLinks.dataset.open = 'false';
-        navToggle.setAttribute('aria-expanded', 'false');
+        setzeMenue(false);
       }
     });
   }
