@@ -102,6 +102,32 @@
     });
   });
 
+  /* --- Helle und dunkle Darstellung ------------------------------------
+     Die Seite startet hell. Wer umschaltet, bekommt seine Wahl beim
+     naechsten Besuch wieder. Die Systemeinstellung wird bewusst nicht
+     ausgewertet, damit Geschaeftskunden immer denselben Auftritt sehen. */
+  var THEME_KEY = 'aj-theme';
+
+  function applyTheme(modus) {
+    if (modus === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    else document.documentElement.removeAttribute('data-theme');
+    var btn = document.getElementById('theme-toggle');
+    if (btn) btn.setAttribute('aria-pressed', String(modus === 'dark'));
+  }
+
+  var gespeichertesTheme;
+  try { gespeichertesTheme = localStorage.getItem(THEME_KEY); } catch (e) { gespeichertesTheme = null; }
+  applyTheme(gespeichertesTheme === 'dark' ? 'dark' : 'light');
+
+  var themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var neu = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(neu);
+      try { localStorage.setItem(THEME_KEY, neu); } catch (e) { /* Privatmodus */ }
+    });
+  }
+
   /* --- Navigation auf schmalen Bildschirmen ----------------------------- */
   var navToggle = document.querySelector('.nav-toggle');
   var navLinks = document.getElementById('nav-links');

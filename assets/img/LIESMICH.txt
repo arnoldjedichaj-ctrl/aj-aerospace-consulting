@@ -1,93 +1,119 @@
-BILDER DER WEBSITE
-==================
+BILDER FUER DIE WEBSITE
+=======================
 
-Es fehlt nur noch EIN Bild: Ihr Portraet. Alles andere ist fertig.
+Es gibt vier Bildplaetze. Alle funktionieren auch ohne Foto, dann steht
+dort ein ruhiges Feld mit dem Hinweis, was hingehoert.
 
-
--------------------------------------------------------------------
-NOCH ZU LIEFERN
--------------------------------------------------------------------
-
-portrait.jpg     Hochformat 4:5, mindestens 800 x 1000 Pixel
-                 Platz: Startseite oben rechts
-
-   Worauf es ankommt:
-   - Ruhiger, moeglichst einfarbiger Hintergrund. Kein Buero-Chaos.
-   - Oberkoerper, Blick in die Kamera, freundlich aber sachlich.
-   - Hemd oder Sakko. Kein Anzug mit Krawatte noetig, die Branche ist
-     technisch, nicht Investmentbanking.
-   - Tageslicht von vorne oder von der Seite, kein Blitz.
-   - Kein Handy-Selfie. Ein Fotograf kostet fuer ein Business-Portrait
-     etwa 150 bis 300 Euro und ist die beste Investition an dieser Seite.
-
-   So bauen Sie es ein:
-   1. Datei als assets/img/portrait.jpg speichern
-   2. index.html oeffnen, nach "TODO Bild 1" suchen
-   3. Beim <img>-Tag die Zeichen  <!--  davor und  -->  dahinter loeschen
-   4. Den Block <div class="media-empty"> ... </div> komplett loeschen
-   5. Speichern und hochladen
-
-   Vorher verkleinern. Ein Foto direkt aus der Kamera hat schnell 8 MB.
-   Zielgroesse unter 300 KB, kostenlos ueber squoosh.app oder tinypng.com
+Im HTML sind alle mit "TODO Bild" markiert.
 
 
 -------------------------------------------------------------------
-BEREITS FERTIG
+DIE VIER PLAETZE
 -------------------------------------------------------------------
 
-band.svg         Technische Draufsicht des Fussbodenquertraeger-Rasters
-                 mit Bemassung und markiertem Einsatzpunkt.
-                 Platz: volle Breite zwischen Leistungen und Vorgehen.
+1. portrait.jpg   Hochformat 4:5, ab 800 x 1000 px     WICHTIGSTES BILD
+                  Startseite oben rechts
 
-prozess.svg      Ablaufdiagramm einer Aenderung: Konstruktion, Programm,
-                 Einkauf, Lieferant, mit Rueckmeldung.
-                 Platz: im Abschnitt "Zur Person".
-
-matrix.svg       Konfigurationsmatrix mit Cut-in-Treppe: welcher
-                 Bauteilstand ab welcher Seriennummer gilt.
-                 Platz: im Kontaktbereich.
-
-favicon.svg      Das kleine Symbol in der Browser-Registerkarte.
-
-og.png           Vorschaubild beim Teilen auf LinkedIn oder WhatsApp,
-                 1200 x 630 Pixel.
+   - Ruhiger, moeglichst einfarbiger Hintergrund
+   - Oberkoerper, Blick in die Kamera, freundlich aber sachlich
+   - Hemd oder Sakko, Krawatte nicht noetig
+   - Tageslicht, kein Blitz, kein Handy-Selfie
+   - Ein Fotograf kostet 150 bis 300 Euro und lohnt sich hier am meisten
 
 
-Warum SVG statt Foto
---------------------
-Die drei Zeichnungen sind Vektorgrafiken. Das heisst:
-- Gestochen scharf in jeder Groesse, auch auf einem 4K-Bildschirm
-- Nur etwa 5 KB pro Datei statt mehrerer hundert KB
-- Sie passen sich heller und dunkler Darstellung automatisch an
-- Keine Fragen zu Bildrechten
+2. band.jpg       Querformat 21:9, ab 2000 x 860 px
+                  Volle Breite zwischen Leistungen und Vorgehen
 
-Aendern koennen Sie sie mit jedem Texteditor, es ist lesbarer Code.
-Die Farben stehen jeweils ganz oben im <style>-Block.
+   Motiv mittig anlegen, oben und unten wird stark beschnitten.
 
-Wichtig, falls Sie Text darin aendern: Die Grafiken werden auf der
-Seite stark verkleinert dargestellt, etwa auf ein Drittel. Deshalb
-sind die Schriftgroessen darin so gross. Unter 30 Pixel wird es auf
-der Seite unlesbar.
+
+3. arbeit.jpg     Querformat 3:2, ab 1200 x 800 px
+                  Im Abschnitt "Zur Person", unter dem Zitat
+
+   Am besten Sie in einer echten Arbeitssituation. Laesst sich beim
+   selben Fototermin wie Bild 1 miterledigen.
+
+
+4. detail.jpg     Quadratisch, ab 900 x 900 px         OPTIONAL
+                  Im Kontaktbereich
+
+   Faellt am wenigsten auf, wenn es fehlt.
+
+
+5. og.png         1200 x 630 px, ist bereits fertig
+                  Vorschaubild beim Teilen auf LinkedIn oder WhatsApp
 
 
 -------------------------------------------------------------------
-RECHTLICHES ZU BILDERN
+SO BAUEN SIE EIN BILD EIN
 -------------------------------------------------------------------
-Verwenden Sie keine Bilder aus einer Bildersuche. Abmahnungen wegen
-fehlender Bildrechte sind der haeufigste teure Fehler bei neuen
-Firmenwebsites.
+Beispiel Portrait:
 
-Sichere Quellen:
-- Eigene Fotos
-- Fotograf, mit schriftlicher Nutzungsrechte-Einraeumung fuer die Website
-- Unsplash.com oder Pexels.com, kostenlos und kommerziell nutzbar
+1. Datei als assets/img/portrait.jpg speichern
+2. index.html oeffnen, nach "TODO Bild 1" suchen
+3. Beim <img>-Tag die Zeichen  <!--  davor und  -->  dahinter loeschen
+4. Den Block <div class="media-empty"> ... </div> komplett loeschen
+5. Speichern und hochladen
 
-WICHTIG: Fotos von Flugzeugen, Bauteilen oder Fertigungshallen Ihres
-Arbeitgebers duerfen Sie NICHT verwenden. Das verletzt Geheimhaltungs-
-pflichten und Bildrechte, und es faellt sofort auf.
+Bilder vorher verkleinern. Ein Foto aus der Kamera hat schnell 8 MB und
+laedt auf dem Handy quaelend langsam. Zielgroesse unter 300 KB.
+Kostenlos ueber squoosh.app oder tinypng.com
 
-Genau deshalb sind die drei Zeichnungen bewusst generisch gehalten:
-Sie zeigen ein Prinzip, keine echte Airbus-Konstruktion.
+
+-------------------------------------------------------------------
+WOHER DIE BILDER NEHMEN
+-------------------------------------------------------------------
+
+KOSTENLOS, auch geschaeftlich nutzbar, keine Namensnennung noetig:
+
+  unsplash.com    beste Qualitaet, gute Industrie- und Technikmotive
+  pexels.com      grosze Auswahl, auch Business-Motive
+  pixabay.com     mehr Masse als Klasse, aber brauchbar
+
+  Suchbegriffe, die funktionieren:
+  aerospace manufacturing, aircraft assembly, factory floor,
+  engineering blueprint, industrial machining, cnc machine,
+  technical drawing, supply chain, warehouse logistics
+
+
+KOSTENPFLICHTIG, wenn Sie den typischen Business-Stil mit
+schwebenden Symbolen und Zahnraedern wollen:
+
+  stock.adobe.com      etwa 10 bis 15 Euro je Einzelbild
+  depositphotos.com    guenstiger, oft im Paket
+  shutterstock.com     teurer, groesztes Angebot
+  istockphoto.com      Mittelklasse
+
+  Wichtig: Rechnung und Lizenz aufbewahren. Bei einer Abmahnung
+  muessen Sie den Erwerb nachweisen koennen.
+
+
+NIEMALS VERWENDEN:
+  - Bilder aus der Google-Bildersuche
+  - Bilder von fremden Websites
+  - Bilder, deren Herkunft Sie nicht mehr wissen
+  - Fotos von Flugzeugen, Bauteilen oder Hallen Ihres Arbeitgebers
+
+Abmahnungen wegen fehlender Bildrechte sind der haeufigste teure
+Fehler bei neuen Firmenwebsites. Die Forderungen liegen ueblicherweise
+zwischen 500 und 2000 Euro je Bild.
 
 Sind auf einem Bild andere Personen erkennbar, brauchen Sie deren
 schriftliche Einwilligung.
+
+
+-------------------------------------------------------------------
+EIN HINWEIS ZUR BILDAUSWAHL
+-------------------------------------------------------------------
+Der Stil "Person im Anzug tippt auf schwebende Symbole" ist das mit
+Abstand haeufigste Motiv auf Beratungsseiten. Genau deshalb wirkt er
+auf erfahrene Einkaeufer schnell beliebig, sie haben ihn hundertfach
+gesehen.
+
+Zu Ihrer Positionierung passt etwas anderes besser: Ihr Satz lautet
+"Ich kenne das Bauteil, nicht nur die Stueckliste". Ein echtes Foto
+aus einer Fertigung, eine Montagevorrichtung, ein Werkzeug in
+Naheinstellung, das stuetzt diese Aussage. Ein generisches
+Zahnradbild schwaecht sie eher ab.
+
+Das ist eine Empfehlung, keine Vorschrift. Es ist Ihre Seite.

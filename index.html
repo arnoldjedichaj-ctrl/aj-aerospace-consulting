@@ -29,6 +29,10 @@
 <meta property="og:image:alt" content="AJ Aerospace Consulting. Ich kenne das Bauteil, nicht nur die Stückliste.">
 <meta name="twitter:card" content="summary_large_image">
 
+<!-- Setzt eine gespeicherte dunkle Darstellung, bevor die Seite gezeichnet wird.
+     Ohne diese Zeile blitzt beim Laden kurz die helle Fassung auf. -->
+<script>try{if(localStorage.getItem('aj-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+
 <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 
@@ -82,6 +86,12 @@
         <button type="button" data-lang="de" aria-pressed="true">DE</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false"
+              data-i18n-attr="aria-label:nav.theme">
+        <svg class="ico-moon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></svg>
+        <svg class="ico-sun" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></svg>
+      </button>
 
       <a class="btn btn-primary btn-sm btn-header" href="#kontakt" data-i18n="nav.contact">Kontakt</a>
 
@@ -212,12 +222,18 @@
   </section>
 
   <!-- Breitbild als Zaesur zwischen Leistungen und Vorgehen.
-       Technische Zeichnung, passt sich heller und dunkler Darstellung selbst an. -->
-  <section class="section band">
-    <figure class="media media--drawing">
-      <img src="assets/img/band.svg" width="2100" height="900" loading="lazy"
-           data-i18n-attr="alt:img.band.alt"
-           alt="Technische Draufsicht eines Fußbodenquerträger-Rasters mit Bemaßung und markiertem Einsatzpunkt">
+       TODO Bild 2: Querformat 21:9, ab 2000x860 px, als assets/img/band.jpg
+       ablegen. Dann das <img> einkommentieren und media-empty loeschen. -->
+  <section class="section band" aria-hidden="true">
+    <figure class="media">
+      <!--
+      <img src="assets/img/band.jpg" width="2000" height="860" loading="lazy"
+           data-i18n-attr="alt:img.band.alt" alt="Fertigungsumfeld in der Luftfahrtindustrie">
+      -->
+      <div class="media-empty">
+        <strong data-i18n="img.band.hint">Breitbild, technisches Motiv</strong>
+        <span data-i18n="img.band.spec">Querformat 21:9, ab 2000 × 860 px</span>
+      </div>
     </figure>
   </section>
 
@@ -236,11 +252,11 @@
         </article>
         <article class="step">
           <h3 data-i18n="approach.2.title">Umsetzen</h3>
-          <p data-i18n="approach.2.body">Ich arbeite im Team mit, nicht daneben. Feste Ansprechpartner, regelmäßiger Statusbericht, keine Zwischenschicht aus Junior-Beratern.</p>
+          <p data-i18n="approach.2.body">Ich arbeite im Team mit, nicht daneben. Sie haben einen festen Ansprechpartner und bekommen regelmäßig einen kurzen Statusbericht. Wer das Projekt mit Ihnen bespricht, führt es auch selbst aus.</p>
         </article>
         <article class="step">
           <h3 data-i18n="approach.3.title">Übergeben</h3>
-          <p data-i18n="approach.3.body">Was ich aufgebaut habe, muss ohne mich weiterlaufen. Dokumentierte Abläufe, benannte Verantwortliche, eine Übergabe, die diesen Namen verdient.</p>
+          <p data-i18n="approach.3.body">Am Ende muss der Prozess ohne mich laufen. Dafür halte ich die Abläufe schriftlich fest, lege mit Ihnen fest, wer künftig wofür zuständig ist, und gehe die offenen Punkte vor meinem letzten Tag mit Ihren Leuten durch.</p>
         </article>
       </div>
     </div>
@@ -257,10 +273,16 @@
           <p data-i18n="profile.p3">Diese Reihenfolge ist der Punkt. Wer eine Änderung bewertet, ohne das Bauteil je in der Hand gehabt zu haben, übersieht regelmäßig, was sie in der Halle auslöst. Ich habe beide Seiten gemacht, in dieser Reihenfolge, und genau das biete ich an.</p>
           <blockquote class="profile-quote" data-i18n="profile.quote">„Eine Änderung ist erst dann durch, wenn der Lieferant sie bauen kann, der Termin steht und der Preis vereinbart ist. Alles davor ist Absicht."</blockquote>
 
-          <figure class="media media--drawing">
-            <img src="assets/img/prozess.svg" width="1200" height="800" loading="lazy"
-                 data-i18n-attr="alt:img.work.alt"
-                 alt="Ablaufdiagramm einer Änderung von der Konstruktion über Programm und Einkauf bis zum Lieferanten">
+          <!-- TODO Bild 3: Querformat 3:2, ab 1200x800 px, als assets/img/arbeit.jpg -->
+          <figure class="media">
+            <!--
+            <img src="assets/img/arbeit.jpg" width="1200" height="800" loading="lazy"
+                 data-i18n-attr="alt:img.work.alt" alt="Arnold Jedich bei der Arbeit">
+            -->
+            <div class="media-empty">
+              <strong data-i18n="img.work.hint">Arbeitssituation</strong>
+              <span data-i18n="img.work.spec">Querformat 3:2, ab 1200 × 800 px</span>
+            </div>
           </figure>
         </div>
 
@@ -338,7 +360,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <h2 data-i18n="terms.title">Rahmen der Zusammenarbeit</h2>
-        <p data-i18n="terms.lead">Damit die ersten beiden Fragen schon beantwortet sind, bevor Sie zum Hörer greifen. Ich überbrücke auch Vakanzen und lasse das Wissen danach da: dokumentierte Abläufe, eingearbeitete Kollegen, Schulung im Team statt Foliensatz. Ich weiß, wie viel Erfahrung ein Haus verliert, wenn jemand geht, der dreißig Jahre dabei war.</p>
+        <p data-i18n="terms.lead">Damit die ersten beiden Fragen schon beantwortet sind, bevor Sie zum Hörer greifen. Ich überbrücke auch Vakanzen und lasse das Wissen danach da, schriftlich festgehalten und mit Ihrem Team durchgesprochen. Ich weiß, wie viel Erfahrung ein Haus verliert, wenn jemand geht, der dreißig Jahre dabei war.</p>
       </div>
 
       <div class="groups reveal">
@@ -347,8 +369,8 @@
           <ul data-i18n-list="terms.1.items">
             <li>Projektbezogene Beratung</li>
             <li>Interim-Besetzung auf Zeit</li>
+            <li>Begleitung einzelner Verlagerungen</li>
             <li>Reviews und Zweitmeinung</li>
-            <li>Schulung im Team</li>
           </ul>
         </div>
         <div class="group">
@@ -412,10 +434,16 @@
             </li>
           </ul>
 
-          <figure class="media media--drawing">
-            <img src="assets/img/matrix.svg" width="900" height="900" loading="lazy"
-                 data-i18n-attr="alt:img.contact.alt"
-                 alt="Konfigurationsmatrix, welcher Bauteilstand ab welcher Seriennummer verbaut wird">
+          <!-- TODO Bild 4: quadratisch, ab 900x900 px, als assets/img/detail.jpg. Optional. -->
+          <figure class="media">
+            <!--
+            <img src="assets/img/detail.jpg" width="900" height="900" loading="lazy"
+                 data-i18n-attr="alt:img.contact.alt" alt="Arbeitsplatz">
+            -->
+            <div class="media-empty">
+              <strong data-i18n="img.contact.hint">Detailaufnahme</strong>
+              <span data-i18n="img.contact.spec">Quadratisch, ab 900 × 900 px</span>
+            </div>
           </figure>
         </div>
 

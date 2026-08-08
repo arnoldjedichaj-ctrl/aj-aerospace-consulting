@@ -19,6 +19,7 @@ window.SITE_I18N = {
   'nav.profile':   { de: 'Profil',      en: 'Profile' },
   'nav.contact':   { de: 'Kontakt',     en: 'Contact' },
   'nav.menu':      { de: 'Menü öffnen', en: 'Open menu' },
+  'nav.theme':     { de: 'Helle oder dunkle Darstellung wechseln', en: 'Switch between light and dark' },
   'nav.skip':      { de: 'Zum Inhalt springen', en: 'Skip to content' },
 
   /* --- Hero ------------------------------------------------------------ */
@@ -38,18 +39,17 @@ window.SITE_I18N = {
   'img.portrait.hint':  { de: 'Porträtfoto', en: 'Portrait photo' },
   'img.portrait.spec':  { de: 'Hochformat 4:5, ab 800 × 1000 px', en: 'Portrait 4:5, from 800 × 1000 px' },
 
-  'img.band.alt': {
-    de: 'Technische Draufsicht eines Fußbodenquerträger-Rasters mit Bemaßung und markiertem Einsatzpunkt',
-    en: 'Technical plan view of a floor cross beam grid with dimensions and a marked cut-in point'
-  },
-  'img.work.alt': {
-    de: 'Ablaufdiagramm einer Änderung von der Konstruktion über Programm und Einkauf bis zum Lieferanten',
-    en: 'Flow diagram of an engineering change from design through programme and procurement to the supplier'
-  },
-  'img.contact.alt': {
-    de: 'Konfigurationsmatrix, welcher Bauteilstand ab welcher Seriennummer verbaut wird',
-    en: 'Configuration matrix showing which part standard applies from which serial number'
-  },
+  'img.band.alt':     { de: 'Fertigungsumfeld in der Luftfahrtindustrie', en: 'Aerospace manufacturing environment' },
+  'img.band.hint':    { de: 'Breitbild, technisches Motiv', en: 'Wide shot, technical subject' },
+  'img.band.spec':    { de: 'Querformat 21:9, ab 2000 × 860 px', en: 'Landscape 21:9, from 2000 × 860 px' },
+
+  'img.work.alt':     { de: 'Arnold Jedich bei der Arbeit', en: 'Arnold Jedich at work' },
+  'img.work.hint':    { de: 'Arbeitssituation', en: 'Working shot' },
+  'img.work.spec':    { de: 'Querformat 3:2, ab 1200 × 800 px', en: 'Landscape 3:2, from 1200 × 800 px' },
+
+  'img.contact.alt':  { de: 'Arbeitsplatz', en: 'Workplace' },
+  'img.contact.hint': { de: 'Detailaufnahme', en: 'Detail shot' },
+  'img.contact.spec': { de: 'Quadratisch, ab 900 × 900 px', en: 'Square, from 900 × 900 px' },
 
   /* --- Kennzahlen ------------------------------------------------------ */
   'facts.1.value': { de: '31',  en: '31' },
@@ -173,13 +173,13 @@ window.SITE_I18N = {
   },
   'approach.2.title': { de: 'Umsetzen',   en: 'Deliver' },
   'approach.2.body': {
-    de: 'Ich arbeite im Team mit, nicht daneben. Feste Ansprechpartner, regelmäßiger Statusbericht, keine Zwischenschicht aus Junior-Beratern.',
-    en: 'I work inside the team, not alongside it. Fixed contacts, regular status reporting, no intermediate layer of junior consultants.'
+    de: 'Ich arbeite im Team mit, nicht daneben. Sie haben einen festen Ansprechpartner und bekommen regelmäßig einen kurzen Statusbericht. Wer das Projekt mit Ihnen bespricht, führt es auch selbst aus.',
+    en: 'I work inside the team, not alongside it. You have one fixed contact and receive a short status report at regular intervals. The person who discusses the project with you is the person who carries it out.'
   },
   'approach.3.title': { de: 'Übergeben',  en: 'Hand over' },
   'approach.3.body': {
-    de: 'Was ich aufgebaut habe, muss ohne mich weiterlaufen. Dokumentierte Abläufe, benannte Verantwortliche, eine Übergabe, die diesen Namen verdient.',
-    en: 'Whatever I build has to run without me. Documented procedures, named owners, a handover that deserves the name.'
+    de: 'Am Ende muss der Prozess ohne mich laufen. Dafür halte ich die Abläufe schriftlich fest, lege mit Ihnen fest, wer künftig wofür zuständig ist, und gehe die offenen Punkte vor meinem letzten Tag mit Ihren Leuten durch.',
+    en: 'In the end the process has to run without me. So I put the procedures in writing, agree with you who owns what from then on, and go through the open points with your people before my last day.'
   },
 
   /* --- Profil ---------------------------------------------------------- */
@@ -268,13 +268,13 @@ window.SITE_I18N = {
   /* --- Zusammenarbeit -------------------------------------------------- */
   'terms.title': { de: 'Rahmen der Zusammenarbeit', en: 'Terms of engagement' },
   'terms.lead': {
-    de: 'Damit die ersten beiden Fragen schon beantwortet sind, bevor Sie zum Hörer greifen. Ich überbrücke auch Vakanzen und lasse das Wissen danach da: dokumentierte Abläufe, eingearbeitete Kollegen, Schulung im Team statt Foliensatz. Ich weiß, wie viel Erfahrung ein Haus verliert, wenn jemand geht, der dreißig Jahre dabei war.',
-    en: 'So the first two questions are answered before you pick up the phone. I also cover vacancies and leave the knowledge behind: documented procedures, trained colleagues, coaching in the team rather than a slide deck. I know how much experience an organisation loses when someone with thirty years leaves.'
+    de: 'Damit die ersten beiden Fragen schon beantwortet sind, bevor Sie zum Hörer greifen. Ich überbrücke auch Vakanzen und lasse das Wissen danach da, schriftlich festgehalten und mit Ihrem Team durchgesprochen. Ich weiß, wie viel Erfahrung ein Haus verliert, wenn jemand geht, der dreißig Jahre dabei war.',
+    en: 'So the first two questions are answered before you pick up the phone. I also cover vacancies and leave the knowledge behind, written down and talked through with your team. I know how much experience an organisation loses when someone with thirty years leaves.'
   },
   'terms.1.title': { de: 'Einsatzformen', en: 'Engagement models' },
   'terms.1.items': {
-    de: 'Projektbezogene Beratung|Interim-Besetzung auf Zeit|Reviews und Zweitmeinung|Schulung im Team',
-    en: 'Project-based consulting|Interim cover|Reviews and second opinion|In-team training'
+    de: 'Projektbezogene Beratung|Interim-Besetzung auf Zeit|Begleitung einzelner Verlagerungen|Reviews und Zweitmeinung',
+    en: 'Project-based consulting|Interim cover|Support for individual transfers|Reviews and second opinion'
   },
   'terms.2.title': { de: 'Arbeitsweise', en: 'Way of working' },
   'terms.2.items': {

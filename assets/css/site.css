@@ -26,21 +26,44 @@
     U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-/* --- Tokens: Light (Standard) ------------------------------------------- */
-:root {
-  --bg: #f7f8fa;
-  --bg-2: #ffffff;
-  --bg-3: #edf0f4;
-  --line: rgba(20, 24, 29, 0.11);
-  --line-strong: rgba(20, 24, 29, 0.22);
-  --fg: #14181d;
-  --fg-2: #4e5a66;
-  --fg-3: #5f6b77;
-  --accent: #1f5f96;
-  --accent-ink: #ffffff;
-  --accent-quiet: rgba(31, 95, 150, 0.07);
-  --shadow: 0 1px 2px rgba(20, 24, 29, 0.05), 0 12px 32px rgba(20, 24, 29, 0.06);
+/* --- Farbwerte -----------------------------------------------------------
+   Jeder Farbwert steht hier genau einmal, einmal fuer die helle und einmal
+   fuer die dunkle Darstellung. Wenn Sie eine Farbe aendern wollen, aendern
+   Sie sie hier. Weiter unten werden die Werte nur noch zugewiesen.
 
+   Die Seite startet bewusst in der HELLEN Darstellung. Das entspricht dem,
+   was Geschaeftskunden von einer Beratungsseite erwarten. Wer lieber dunkel
+   liest, schaltet oben rechts um, die Wahl wird gespeichert.            */
+:root {
+  /* hell */
+  --l-bg: #f7f8fa;
+  --l-bg-2: #ffffff;
+  --l-bg-3: #edf0f4;
+  --l-line: rgba(20, 24, 29, 0.11);
+  --l-line-strong: rgba(20, 24, 29, 0.22);
+  --l-fg: #14181d;
+  --l-fg-2: #4e5a66;
+  --l-fg-3: #5f6b77;
+  --l-accent: #1f5f96;
+  --l-accent-ink: #ffffff;
+  --l-accent-quiet: rgba(31, 95, 150, 0.07);
+  --l-shadow: 0 1px 2px rgba(20, 24, 29, 0.05), 0 12px 32px rgba(20, 24, 29, 0.06);
+
+  /* dunkel */
+  --d-bg: #14181d;
+  --d-bg-2: #1a1f26;
+  --d-bg-3: #212831;
+  --d-line: rgba(255, 255, 255, 0.1);
+  --d-line-strong: rgba(255, 255, 255, 0.2);
+  --d-fg: #e9edf2;
+  --d-fg-2: #a3afbd;
+  --d-fg-3: #78848f;
+  --d-accent: #6ba3d6;
+  --d-accent-ink: #101418;
+  --d-accent-quiet: rgba(107, 163, 214, 0.12);
+  --d-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
+
+  /* Masze und Kurven */
   --r: 4px;
   --maxw: 1200px;
   --gutter: clamp(1.25rem, 4vw, 3rem);
@@ -48,22 +71,38 @@
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* --- Tokens: Dark -------------------------------------------------------- */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #14181d;
-    --bg-2: #1a1f26;
-    --bg-3: #212831;
-    --line: rgba(255, 255, 255, 0.1);
-    --line-strong: rgba(255, 255, 255, 0.2);
-    --fg: #e9edf2;
-    --fg-2: #a3afbd;
-    --fg-3: #78848f;
-    --accent: #6ba3d6;
-    --accent-ink: #101418;
-    --accent-quiet: rgba(107, 163, 214, 0.12);
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
-  }
+/* Zuweisung hell, der Ausgangszustand */
+:root {
+  --bg: var(--l-bg);
+  --bg-2: var(--l-bg-2);
+  --bg-3: var(--l-bg-3);
+  --line: var(--l-line);
+  --line-strong: var(--l-line-strong);
+  --fg: var(--l-fg);
+  --fg-2: var(--l-fg-2);
+  --fg-3: var(--l-fg-3);
+  --accent: var(--l-accent);
+  --accent-ink: var(--l-accent-ink);
+  --accent-quiet: var(--l-accent-quiet);
+  --shadow: var(--l-shadow);
+  color-scheme: light;
+}
+
+/* Zuweisung dunkel, nur auf ausdrueckliche Wahl */
+:root[data-theme='dark'] {
+  --bg: var(--d-bg);
+  --bg-2: var(--d-bg-2);
+  --bg-3: var(--d-bg-3);
+  --line: var(--d-line);
+  --line-strong: var(--d-line-strong);
+  --fg: var(--d-fg);
+  --fg-2: var(--d-fg-2);
+  --fg-3: var(--d-fg-3);
+  --accent: var(--d-accent);
+  --accent-ink: var(--d-accent-ink);
+  --accent-quiet: var(--d-accent-quiet);
+  --shadow: var(--d-shadow);
+  color-scheme: dark;
 }
 
 /* --- Reset / Basis ------------------------------------------------------- */
@@ -258,6 +297,31 @@ p { margin: 0; }
 .lang-switch button:hover { color: var(--fg); }
 .lang-switch button[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); }
 
+/* Hell und dunkel umschalten */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+  color: var(--fg-2);
+  cursor: pointer;
+  transition: color 0.18s var(--ease), border-color 0.18s var(--ease),
+    background-color 0.18s var(--ease);
+}
+.theme-toggle:hover { color: var(--fg); border-color: var(--fg-3); background: var(--accent-quiet); }
+.theme-toggle svg { width: 17px; height: 17px; }
+/* Es wird immer nur das Symbol des Zustands gezeigt, in den man wechselt. */
+.theme-toggle .ico-moon { display: block; }
+.theme-toggle .ico-sun { display: none; }
+:root[data-theme='dark'] .theme-toggle .ico-moon { display: none; }
+:root[data-theme='dark'] .theme-toggle .ico-sun { display: block; }
+
 .nav-toggle { display: none; }
 
 /* --- Hero: asymmetrisches Split ------------------------------------------ */
@@ -304,13 +368,6 @@ p { margin: 0; }
   border: 1px solid var(--line);
 }
 .media img { width: 100%; height: 100%; object-fit: cover; }
-
-/* Technische Zeichnungen duerfen nicht beschnitten werden, sonst fehlen
-   Bemaszung und Beschriftung. Sie bringen ihren Hintergrund selbst mit und
-   folgen der hellen oder dunklen Darstellung ueber eine Medienabfrage im
-   SVG selbst. */
-.media--drawing { background: transparent; }
-.media--drawing img { object-fit: contain; }
 .media-empty {
   position: absolute;
   inset: 0;
@@ -444,10 +501,7 @@ p { margin: 0; }
 .band { padding-block: 0; }
 .band .media { --ratio: 21 / 9; border-radius: 0; border-inline: 0; }
 @media (max-width: 720px) {
-  /* Bei 375 px waere eine 21:9-Zeichnung vollstaendig unlesbar. Deshalb hier
-     ein Ausschnitt statt der ganzen Breite. */
   .band .media { --ratio: 16 / 10; }
-  .band .media--drawing img { object-fit: cover; }
 }
 
 /* --- Profil: Text + vertikaler Werdegang --------------------------------- */
@@ -612,14 +666,12 @@ p { margin: 0; }
   color: #c0392b;
   display: none;
 }
-@media (prefers-color-scheme: dark) { .field-error { color: #ff8a7a; } }
+:root[data-theme='dark'] .field-error { color: #ff8a7a; }
 .field[data-invalid='true'] .field-error { display: block; }
 .field[data-invalid='true'] input,
 .field[data-invalid='true'] textarea { border-color: #c0392b; }
-@media (prefers-color-scheme: dark) {
-  .field[data-invalid='true'] input,
-  .field[data-invalid='true'] textarea { border-color: #ff8a7a; }
-}
+:root[data-theme='dark'] .field[data-invalid='true'] input,
+:root[data-theme='dark'] .field[data-invalid='true'] textarea { border-color: #ff8a7a; }
 
 .form-consent {
   display: flex;

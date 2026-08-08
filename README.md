@@ -16,7 +16,7 @@ Suchen Sie in Ihrem Editor nach `TODO`, dann finden Sie jede einzelne.
 | 1 | E-Mail-Adresse und LinkedIn-Adresse eintragen | `assets/js/i18n.js` und `index.html` |
 | 2 | Ladungsfähige Anschrift ins Impressum | `impressum.html`, `datenschutz.html` |
 | 3 | Umsatzsteuer-Variante auswählen, die andere löschen | `impressum.html` |
-| 4 | Porträtfoto einsetzen (einziges fehlendes Bild) | `assets/img/`, siehe `LIESMICH.txt` dort |
+| 4 | Bilder einsetzen, Porträt zuerst | `assets/img/`, siehe `LIESMICH.txt` dort |
 | 5 | Kontaktformular scharf schalten | siehe unten |
 | 6 | Domain kaufen und verbinden | siehe unten |
 | 7 | `IHRE-DOMAIN.de` überall ersetzen | `index.html`, `robots.txt`, `sitemap.xml` |
@@ -188,23 +188,21 @@ assets/
   js/site.js          Sprachumschaltung, Menü, Formular
   fonts/              Schriftart Geist, lokal, SIL Open Font License 1.1
   icons/              Symbole aus Phosphor Icons, MIT-Lizenz
-  img/                Grafiken, siehe LIESMICH.txt
-    band.svg          technische Draufsicht Fußbodenquerträger-Raster
-    prozess.svg       Ablaufdiagramm einer Änderung
-    matrix.svg        Konfigurationsmatrix mit Cut-in
+  img/                Bilder, siehe LIESMICH.txt
     favicon.svg       Symbol in der Browser-Registerkarte
     og.png            Vorschaubild beim Teilen, 1200 × 630
 ```
 
-Die drei Zeichnungen sind selbst gezeichnete Vektorgrafiken, je etwa 5 KB,
-und folgen der hellen oder dunklen Darstellung automatisch. Sie lassen sich
-mit einem Texteditor ändern, die Farben stehen oben im `<style>`-Block.
-
 ### Farben ändern
 
-Ganz oben in `assets/css/site.css` stehen die Farbwerte, getrennt nach heller
-und dunkler Darstellung. Die Seite folgt automatisch der Systemeinstellung des
-Besuchers. Der Akzentton steht in `--accent`, es gibt bewusst nur einen.
+Ganz oben in `assets/css/site.css` stehen alle Farbwerte, getrennt nach
+`--l-*` für die helle und `--d-*` für die dunkle Darstellung. Jeder Wert
+steht dort genau einmal.
+
+Die Seite **startet immer hell**. Wer lieber dunkel liest, schaltet oben
+rechts in der Navigation um, die Wahl wird im Browser gespeichert. Die
+Systemeinstellung des Besuchers wird bewusst nicht ausgewertet, damit
+Geschäftskunden immer denselben Auftritt sehen.
 
 ---
 
@@ -212,7 +210,7 @@ Besuchers. Der Akzentton steht in `--accent`, es gibt bewusst nur einen.
 
 - Keine Cookies, kein Tracking, kein Einwilligungsbanner nötig.
 - Schriften und Symbole werden lokal ausgeliefert, keine Verbindung zu Google.
-- Helle und dunkle Darstellung, folgt der Systemeinstellung.
+- Helle Darstellung als Standard, dunkle über den Umschalter wählbar.
 - Tastaturbedienbar, Kontraste nach WCAG 2.1 Stufe AA geprüft.
 - Respektiert die Systemeinstellung für reduzierte Bewegung.
 - Funktioniert ohne JavaScript in eingeschränkter Form: die deutschen Texte
