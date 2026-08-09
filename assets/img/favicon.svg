@@ -1,21 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"
      role="img" aria-label="Arnold Jedich Aerospace">
   <defs>
     <style>
+      .surface { fill: #f7f9fb; stroke: #dde4ec; }
       .wing-start { stop-color: #3f8fbf; }
       .wing-mid { stop-color: #33506e; }
       .wing-end { stop-color: #101c2e; }
       @media (prefers-color-scheme: dark) {
+        .surface { fill: #101c2e; stroke: #33506e; }
         .wing-start { stop-color: #6bb1dc; }
         .wing-mid { stop-color: #b4c2d2; }
         .wing-end { stop-color: #edf1f6; }
       }
     </style>
-    <linearGradient id="wing" x1="1" y1="0" x2="31" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="wing" x1="10" y1="0" x2="55" y2="0" gradientUnits="userSpaceOnUse">
       <stop class="wing-start" offset="0"/>
       <stop class="wing-mid" offset="0.62"/>
       <stop class="wing-end" offset="1"/>
     </linearGradient>
   </defs>
-  <path fill="url(#wing)" d="M1 24C7 22.8 14.5 24 20.2 23.3c3.2-.4 5-2.2 6.6-5.1C29 14.2 30.4 8.7 31 3c-2.2 3.6-4.5 8.4-6.7 12.6-1.6 3-3.2 4.5-6 5C12.6 21.8 6.6 22.3 1 24Z"/>
+  <rect class="surface" x="2" y="2" width="60" height="60" rx="14" stroke-width="2"/>
+  <path fill="url(#wing)" stroke="url(#wing)" stroke-width="2" stroke-linejoin="round"
+        d="M10 45.5c9-1.8 20.25 0 28.8-1.05 4.8-.6 7.5-3.3 9.9-7.65C52 30.8 54.1 22.55 55 14c-3.3 5.4-6.75 12.6-10.05 18.9-2.4 4.5-4.8 6.75-9 7.5-8.5 1.8-17.5 2.55-25.95 5.1Z"/>
 </svg>
