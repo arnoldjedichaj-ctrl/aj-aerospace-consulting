@@ -127,7 +127,7 @@
     // Die Browserleiste auf Mobilgeraeten faerbt sich nach diesem Wert.
     // Bliebe er fest, passte er in einer der beiden Darstellungen nicht.
     var farbe = document.querySelector('meta[name="theme-color"]');
-    if (farbe) farbe.setAttribute('content', dunkel ? '#14181d' : '#f7f8fa');
+    if (farbe) farbe.setAttribute('content', dunkel ? '#101c2e' : '#f7f9fb');
   }
 
   var gespeichertesTheme;

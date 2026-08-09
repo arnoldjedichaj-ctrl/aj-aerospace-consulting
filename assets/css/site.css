@@ -1,7 +1,8 @@
 /* ==========================================================================
    AJ Aerospace Consulting
    Statisches Stylesheet, kein Build-Schritt, keine externen Abhaengigkeiten.
-   Farbwelt: Anthrazit + Stahlblau. Ein Radius-System (4px). Ein Akzentton.
+   Farbwelt: Markenpalette "Atlantik Steel" (Navy, Steel, Signal, Mist, Paper).
+   Ein Radius-System (4px). Ein Akzentton.
    ========================================================================== */
 
 /* --- Schrift: Geist, lokal gehostet (SIL Open Font License 1.1) ---------- */
@@ -35,35 +36,44 @@
    was Geschaeftskunden von einer Beratungsseite erwarten. Wer lieber dunkel
    liest, schaltet oben rechts um, die Wahl wird gespeichert.            */
 :root {
+  /* Markenpalette, die Ausgangswerte aus dem Markenhandbuch:
+     NAVY   #101c2e   STEEL  #33506e   SIGNAL #3f8fbf
+     MIST   #dde4ec   PAPER  #f7f9fb                                       */
+
   /* hell */
-  --l-bg: #f7f8fa;
+  --l-bg: #f7f9fb;          /* PAPER  */
   --l-bg-2: #ffffff;
-  --l-bg-3: #edf0f4;
-  --l-line: rgba(20, 24, 29, 0.11);
-  --l-line-strong: rgba(20, 24, 29, 0.22);
-  --l-fg: #14181d;
-  --l-fg-2: #4e5a66;
-  --l-fg-3: #5f6b77;
-  --l-accent: #1f5f96;
+  --l-bg-3: #dde4ec;        /* MIST   */
+  --l-line: rgba(16, 28, 46, 0.12);
+  --l-line-strong: rgba(16, 28, 46, 0.24);
+  --l-fg: #101c2e;          /* NAVY   */
+  --l-fg-2: #33506e;        /* STEEL, 7,9:1 auf PAPER */
+  --l-fg-3: #56708f;        /* aufgehelltes STEEL, 4,8:1 auf PAPER */
+  /* SIGNAL #3f8fbf erreicht auf hellem Grund nur 3,4:1 und damit zu wenig
+     fuer Fliesztext und die kleinen Eyebrow-Labels. Auf heller Flaeche
+     laeuft der Akzent deshalb als abgedunkeltes SIGNAL (5,2:1). Reines
+     SIGNAL bleibt der Markenton fuer Flaechen, Logo und Druck.            */
+  --l-accent: #2b6e99;
   --l-accent-ink: #ffffff;
-  --l-accent-quiet: rgba(31, 95, 150, 0.07);
-  --l-shadow: 0 1px 2px rgba(20, 24, 29, 0.05), 0 12px 32px rgba(20, 24, 29, 0.06);
+  --l-accent-quiet: rgba(63, 143, 191, 0.1);
+  --l-shadow: 0 1px 2px rgba(16, 28, 46, 0.05), 0 12px 32px rgba(16, 28, 46, 0.07);
 
   /* dunkel */
-  --d-bg: #14181d;
-  --d-bg-2: #1a1f26;
-  --d-bg-3: #212831;
-  --d-line: rgba(255, 255, 255, 0.1);
-  --d-line-strong: rgba(255, 255, 255, 0.2);
-  --d-fg: #e9edf2;
-  --d-fg-2: #a3afbd;
-  /* Angehoben von #78848f: der alte Wert lag mit 4,66:1 zwar knapp ueber
-     der AA-Schwelle, wirkte aber sichtbar blass. Jetzt rund 6,2:1. */
-  --d-fg-3: #8f9aa5;
-  --d-accent: #6ba3d6;
-  --d-accent-ink: #101418;
-  --d-accent-quiet: rgba(107, 163, 214, 0.12);
-  --d-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
+  --d-bg: #101c2e;          /* NAVY   */
+  --d-bg-2: #16243a;
+  --d-bg-3: #1d2e48;
+  --d-line: rgba(221, 228, 236, 0.12);
+  --d-line-strong: rgba(221, 228, 236, 0.24);
+  --d-fg: #edf1f6;
+  --d-fg-2: #b4c2d2;
+  /* Auf NAVY rund 6,5:1. Der Wert ist bewusst kein reines Grau, sondern
+     bleibt in der Blaurichtung der Palette. */
+  --d-fg-3: #8fa1b6;
+  /* Aufgehelltes SIGNAL, auf NAVY rund 7,3:1. */
+  --d-accent: #6bb1dc;
+  --d-accent-ink: #101c2e;
+  --d-accent-quiet: rgba(107, 177, 220, 0.14);
+  --d-shadow: 0 1px 2px rgba(0, 0, 0, 0.34), 0 12px 32px rgba(0, 0, 0, 0.4);
 
   /* Masze und Kurven */
   --r: 4px;

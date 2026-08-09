@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"
      role="img" aria-label="AJ Aerospace Consulting">
   <style>
-    .plate { fill: #14181d; }
-    .cut   { fill: #6ba3d6; }
-    .rule  { stroke: #6ba3d6; stroke-width: 1.6; fill: none; stroke-linecap: square; }
+    .plate { fill: #101c2e; }
+    .cut   { fill: #6bb1dc; }
+    .rule  { stroke: #6bb1dc; stroke-width: 1.6; fill: none; stroke-linecap: square; }
     @media (prefers-color-scheme: light) {
-      .plate { fill: #14181d; }
-      .cut   { fill: #4d90c8; }
-      .rule  { stroke: #4d90c8; }
+      .plate { fill: #101c2e; }
+      .cut   { fill: #3f8fbf; }
+      .rule  { stroke: #3f8fbf; }
     }
   </style>
 
