@@ -16,11 +16,19 @@
   <div class="wrap">
     <nav class="nav" aria-label="Hauptnavigation">
       <a class="brand" href="./" aria-label="AJ Aerospace Consulting, Startseite">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-          <path d="M0 0h23l9 9v23H0Z" fill="var(--fg)"/>
-          <path d="M0 32V13l19 19Z" fill="var(--accent)"/>
+        <svg class="brand-logo" viewBox="0 0 1650 520" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="brand-wing" x1="0" y1="0" x2="1" y2="0">
+              <stop class="brand-logo__wing-start" offset="0"/>
+              <stop class="brand-logo__wing-mid" offset="0.68"/>
+              <stop class="brand-logo__wing-end" offset="1"/>
+            </linearGradient>
+          </defs>
+          <text class="brand-logo__name" x="110" y="145" textLength="920" lengthAdjust="spacing">Arnold Jedich</text>
+          <text class="brand-logo__aerospace" x="110" y="320" textLength="920" lengthAdjust="spacing">Aerospace</text>
+          <text class="brand-logo__service" x="110" y="425" textLength="920" lengthAdjust="spacing">service &amp; solution</text>
+          <path d="M0 466C312 433 752 475 1100 461C1213 456 1289 409 1364 323C1450 224 1527 91 1610 18C1561 164 1511 305 1453 386C1386 478 1296 501 1099 503C715 508 343 486 0 466Z" fill="url(#brand-wing)"/>
         </svg>
-        <span class="brand-name">AJ <span>Aerospace</span></span>
       </a>
     </nav>
   </div>

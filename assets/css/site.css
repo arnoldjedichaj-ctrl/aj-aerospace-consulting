@@ -286,17 +286,38 @@ p { margin: 0; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.625rem;
   text-decoration: none;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  font-size: 1rem;
   margin-right: auto;
   flex-shrink: 0;
 }
-.brand-mark { width: 26px; height: 26px; flex-shrink: 0; }
-.brand-name { color: var(--fg); }
-.brand-name span { color: var(--fg-3); font-weight: 400; }
+.brand-logo {
+  width: 11rem;
+  height: auto;
+  flex-shrink: 0;
+  overflow: visible;
+}
+.brand-logo__name {
+  fill: var(--fg);
+  font-family: 'Newsreader', ui-serif, Georgia, serif;
+  font-size: 153.4px;
+  font-weight: 780;
+}
+.brand-logo__aerospace {
+  fill: var(--fg);
+  font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  font-size: 168px;
+  font-weight: 500;
+}
+.brand-logo__service {
+  fill: var(--fg-2);
+  font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  font-size: 108px;
+  font-weight: 400;
+}
+.brand-logo__wing-start { stop-color: #3f8fbf; }
+.brand-logo__wing-mid { stop-color: var(--fg-2); }
+.brand-logo__wing-end { stop-color: var(--fg); }
+:root[data-theme='dark'] .brand-logo__wing-start { stop-color: #6bb1dc; }
 
 .nav-links {
   display: flex;
@@ -816,6 +837,7 @@ p { margin: 0; }
 
 /* --- Responsive ----------------------------------------------------------- */
 @media (max-width: 1023px) {
+  .brand-logo { width: 9.5rem; }
   .nav-links { gap: 1.25rem; }
   .nav-links a { font-size: 0.875rem; }
 }
@@ -853,6 +875,7 @@ p { margin: 0; }
 
 @media (max-width: 720px) {
   .nav { height: 60px; gap: 0.75rem; }
+  .brand-logo { width: 7rem; }
   .nav-links {
     position: absolute;
     left: 0;
@@ -910,4 +933,15 @@ p { margin: 0; }
   /* Ohne flex-shrink schrumpft der Knopf in der engen Leiste auf gut 26 px. */
   .nav-toggle { width: 44px; height: 44px; flex: 0 0 44px; }
   .nav-toggle svg { width: 20px; height: 20px; }
+}
+
+@media (max-width: 390px) {
+  .site-header .wrap { padding-inline: 0.75rem; }
+  .nav { gap: 0.3125rem; }
+  .brand-logo { width: 6.5rem; }
+  .lang-switch button { min-width: 44px; padding-inline: 0.45rem; }
+}
+
+@media (max-width: 340px) {
+  .brand-logo { width: 5.25rem; }
 }
