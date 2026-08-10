@@ -179,6 +179,10 @@ window.SITE_I18N = {
     de: 'damit die Lösung weiterläuft',
     en: 'so the solution keeps working'
   },
+  'services.primary.note': {
+    de: 'In sechs Wochen entsteht eine Übersicht, die Ihr Team intern weiterführt.',
+    en: 'In six weeks, a reliable overview is in place for your team to continue internally.'
+  },
   'services.expertise.label': { de: 'Weitere Einsatzfelder', en: 'Further areas of expertise' },
 
   /* --- Vorgehen -------------------------------------------------------- */
