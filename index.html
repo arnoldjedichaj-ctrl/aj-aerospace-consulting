@@ -71,7 +71,7 @@
     <nav class="nav" data-i18n-attr="aria-label:aria.mainnav" aria-label="Hauptnavigation">
 
       <a class="brand" href="./" aria-label="AJ Aerospace Consulting, Startseite">
-        <svg class="brand-logo" viewBox="0 0 1650 520" aria-hidden="true" focusable="false">
+        <svg class="brand-logo" viewBox="0 0 1650 550" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="brand-wing" x1="0" y1="0" x2="1" y2="0">
               <stop class="brand-logo__wing-start" offset="0"/>
@@ -80,9 +80,10 @@
             </linearGradient>
           </defs>
           <text class="brand-logo__name" x="110" y="145" textLength="920" lengthAdjust="spacing">Arnold Jedich</text>
-          <text class="brand-logo__aerospace" x="110" y="320" textLength="920" lengthAdjust="spacing">Aerospace</text>
-          <text class="brand-logo__service" x="110" y="425">service &amp; solution</text>
-          <path d="M0 466C312 433 752 475 1100 461C1213 456 1289 409 1364 323C1450 224 1527 91 1610 18C1561 164 1511 305 1453 386C1386 478 1296 501 1099 503C715 508 343 486 0 466Z" fill="url(#brand-wing)"/>
+          <text class="brand-logo__aerospace" x="110" y="304" textLength="920" lengthAdjust="spacing">Aerospace</text>
+          <path class="brand-logo__service-rule" d="M110 348H940"/>
+          <text class="brand-logo__service" x="110" y="442" textLength="830" lengthAdjust="spacingAndGlyphs">service &amp; solution</text>
+          <path d="M0 486C312 453 752 495 1100 481C1213 476 1289 429 1364 343C1450 244 1527 111 1610 38C1561 184 1511 325 1453 406C1386 498 1296 521 1099 523C715 528 343 506 0 486Z" fill="url(#brand-wing)"/>
         </svg>
       </a>
 
@@ -174,9 +175,9 @@
     </div>
   </section>
 
-  <!-- Leistungen: fünf Zellen, absichtlich ungleich gewichtet.
-       Die deutschen Texte stehen bewusst vollstaendig im HTML, damit die
-       Seite auch ohne JavaScript und fuer Suchmaschinen lesbar ist.
+  <!-- Leistungen: eine zentrale Wirkung, ergänzt durch vier Einsatzfelder.
+       Die deutschen Texte stehen bewusst vollständig im HTML, damit die
+       Seite auch ohne JavaScript und für Suchmaschinen lesbar ist.
        Das Skript ersetzt sie beim Umschalten auf Englisch. -->
   <section class="section" id="leistungen">
     <div class="wrap">
@@ -187,45 +188,38 @@
       </div>
 
       <div class="services reveal">
-        <article class="service">
-          <h3 data-i18n="services.1.title">Projektleitung auf Zeit</h3>
-          <p data-i18n="services.1.body">Wenn ein Projekt festhängt oder eine Rolle zeitweise besetzt werden muss, übernehme ich einen klar definierten Auftrag. Mit festem Ziel, belastbarem Status und geordneter Übergabe.</p>
-          <ul data-i18n-list="services.1.tags">
-            <li>Klare Laufzeit</li><li>Festes Ergebnis</li><li>Dokumentierte Übergabe</li>
-          </ul>
-        </article>
-
-        <article class="service">
+        <article class="service service--lead">
+          <span class="service-label" data-i18n="services.primary.label">Ihr konkreter Nutzen</span>
           <h3 data-i18n="services.5.title">Belastbare Übersicht aus bestehenden Systemen</h3>
           <p data-i18n="services.5.body">SAP- und PLM-Daten in Skywise sind bereits da. Ich mache neue Projekte, ihre Tätigkeiten und gebundenen Ressourcen früh sichtbar und übergebe die Auswertung so, dass sie im Alltag weiterläuft.</p>
-          <ul data-i18n-list="services.5.tags">
-            <li>SAP</li><li>PLM</li><li>Skywise</li><li>Projekt- und Ressourcenübersicht</li>
-          </ul>
+          <dl class="service-outcomes">
+            <div><dt data-i18n="services.primary.1.value">6 Wochen</dt><dd data-i18n="services.primary.1.label">bis zur belastbaren Übersicht</dd></div>
+            <div><dt data-i18n="services.primary.2.value">Bestehende Daten</dt><dd data-i18n="services.primary.2.label">statt eines neuen Parallelprozesses</dd></div>
+            <div><dt data-i18n="services.primary.3.value">Interne Übergabe</dt><dd data-i18n="services.primary.3.label">damit die Lösung weiterläuft</dd></div>
+          </dl>
         </article>
 
-        <article class="service">
-          <h3 data-i18n="services.2.title">Anlauf neuer Bauteile</h3>
-          <p data-i18n="services.2.body">Termine, Reifegrad, Werkzeuge und Freigaben laufen selten von allein zusammen. Ich richte Konstruktion, Fertigung, Qualität und Einkauf an einem gemeinsamen Plan aus und benenne Risiken früh.</p>
-          <ul data-i18n-list="services.2.tags">
-            <li>NPI</li><li>Reifegrad</li><li>Werkzeuge</li><li>Serienfreigabe</li>
-          </ul>
+        <article class="service service--interim">
+          <span class="service-index" aria-hidden="true">01</span>
+          <h3 data-i18n="services.1.title">Projektleitung auf Zeit</h3>
+          <p data-i18n="services.1.body">Wenn ein Projekt festhängt oder eine Rolle zeitweise besetzt werden muss, übernehme ich einen klar definierten Auftrag. Mit festem Ziel, belastbarem Status und geordneter Übergabe.</p>
         </article>
 
-        <article class="service">
-          <h3 data-i18n="services.3.title">Änderungsmanagement</h3>
-          <p data-i18n="services.3.body">Konfigurationsstand, Einsatzpunkt, Termin und Preis müssen zusammenbleiben, bis die Änderung umgesetzt werden kann. Ich bewerte Change Requests technisch und kommerziell, mit Blick auf die Folgen in der Fertigung.</p>
-          <ul data-i18n-list="services.3.tags">
-            <li>CR und CP</li><li>Konfigurationsstand</li><li>Einsatzpunkt</li><li>Cut-in</li>
-          </ul>
-        </article>
-
-        <article class="service">
-          <h3 data-i18n="services.4.title">Make-or-Buy-Entscheidungen</h3>
-          <p data-i18n="services.4.body">Ob ein Umfang selbst gefertigt oder eingekauft wird, entscheidet sich selten an der Stückkalkulation allein. Ich bringe die Fertigungssicht mit an den Tisch, bevor die Entscheidung fällt.</p>
-          <ul data-i18n-list="services.4.tags">
-            <li>Bewertung</li><li>Fertigungssicht</li><li>Lieferantenauswahl</li>
-          </ul>
-        </article>
+        <div class="service-expertise">
+          <p class="service-label" data-i18n="services.expertise.label">Weitere Einsatzfelder</p>
+          <article class="service service--compact">
+            <span class="service-index" aria-hidden="true">02</span>
+            <div><h3 data-i18n="services.2.title">Anlauf neuer Bauteile</h3><p data-i18n="services.2.body">Termine, Reifegrad, Werkzeuge und Freigaben laufen selten von allein zusammen. Ich richte Konstruktion, Fertigung, Qualität und Einkauf an einem gemeinsamen Plan aus und benenne Risiken früh.</p></div>
+          </article>
+          <article class="service service--compact">
+            <span class="service-index" aria-hidden="true">03</span>
+            <div><h3 data-i18n="services.3.title">Änderungsmanagement</h3><p data-i18n="services.3.body">Konfigurationsstand, Einsatzpunkt, Termin und Preis müssen zusammenbleiben, bis die Änderung umgesetzt werden kann. Ich bewerte Change Requests technisch und kommerziell, mit Blick auf die Folgen in der Fertigung.</p></div>
+          </article>
+          <article class="service service--compact">
+            <span class="service-index" aria-hidden="true">04</span>
+            <div><h3 data-i18n="services.4.title">Make-or-Buy-Entscheidungen</h3><p data-i18n="services.4.body">Ob ein Umfang selbst gefertigt oder eingekauft wird, entscheidet sich selten an der Stückkalkulation allein. Ich bringe die Fertigungssicht mit an den Tisch, bevor die Entscheidung fällt.</p></div>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -264,16 +258,17 @@
     </div>
   </section>
 
-  <!-- Profil: Fliesstext mit Bild, daneben der Werdegang -->
+  <!-- Profil: Arbeitsweise links, berufliche Stationen rechts -->
   <section class="section" id="profil">
     <div class="wrap">
       <div class="profile-grid reveal">
         <div class="profile-body">
-          <h2 data-i18n="profile.title">Erfahrung aus Fertigung, Steuerung und Einkauf</h2>
-          <p style="margin-top:1.5rem" data-i18n="profile.p1">Seit 31 Jahren arbeite ich in der Luftfahrt. Begonnen habe ich als Fluggerätebauer an der Werkbank. Danach kamen Arbeitsvorbereitung, Steuerung, Manufacturing Engineering, Projektmanagement und Einkauf.</p>
-          <p data-i18n="profile.p2">Ich habe in Fertigung, Engineering und kaufmännischen Rollen gearbeitet, auch standortübergreifend. Deshalb kann ich mit der Werkstatt genauso konkret sprechen wie mit Programm- und Bereichsverantwortlichen.</p>
-          <p data-i18n="profile.p3">Diese Reihenfolge ist der Punkt. Wer eine Änderung bewertet, ohne das Bauteil je in der Hand gehabt zu haben, übersieht leicht, was sie in der Fertigung auslöst. Ich verbinde beide Perspektiven und übernehme Verantwortung für die Umsetzung.</p>
-          <blockquote class="profile-quote" data-i18n="profile.quote">„Eine Änderung ist erst dann durch, wenn sie gefertigt werden kann, der Termin steht und der Preis vereinbart ist."</blockquote>
+          <span class="eyebrow" data-i18n="profile.eyebrow">Zur Zusammenarbeit</span>
+          <h2 data-i18n="profile.title">Wie ich arbeite</h2>
+          <p style="margin-top:1.5rem" data-i18n="profile.p1">Wenn ein Projekt unklar wird, fehlt selten Einsatz. Meist fehlen eine gemeinsame Sicht auf Daten, Aufgaben und Entscheidungen. Genau dort setze ich an.</p>
+          <p data-i18n="profile.p2">Ich arbeite ruhig, direkt und diskret. Ich höre zu, gehe in die Details und spreche Probleme früh an. Was ich festhalte, muss für die Menschen im Projekt nutzbar sein, nicht nur in einer Präsentation gut aussehen.</p>
+          <p data-i18n="profile.p3">Meine Erfahrung verbindet Werkstatt, Engineering und Einkauf. Deshalb bewerte ich nicht nur, was auf dem Plan steht, sondern auch, ob es sich fertigen, terminieren und verantworten lässt.</p>
+          <blockquote class="profile-quote" data-i18n="profile.quote">„Ich liefere keine Folien. Ich sorge dafür, dass die nächste Entscheidung leichter fällt und die Lösung danach ohne mich weiterläuft.“</blockquote>
 
           <figure class="media">
             <img src="assets/img/arbeit.jpg" width="1400" height="933" loading="lazy"
@@ -282,7 +277,9 @@
           </figure>
         </div>
 
-        <ol class="timeline">
+        <div class="profile-timeline">
+          <p class="profile-timeline__label" data-i18n="profile.timeline.label">Berufliche Stationen</p>
+          <ol class="timeline">
           <li>
             <span class="tl-when" data-i18n="profile.tl.1.when">1994 bis 1998</span>
             <h3 data-i18n="profile.tl.1.title">Ausbildung zum Fluggerätebauer</h3>
@@ -313,7 +310,8 @@
             <h3 data-i18n="profile.tl.6.title">Selbständige Beratung</h3>
             <p data-i18n="profile.tl.6.body">Dieselben Themen, projektbezogen. Für Hersteller, Zulieferer und Programme, die diese Erfahrung punktuell brauchen.</p>
           </li>
-        </ol>
+          </ol>
+        </div>
       </div>
     </div>
   </section>

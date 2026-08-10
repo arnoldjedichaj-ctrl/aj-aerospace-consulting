@@ -291,7 +291,7 @@ p { margin: 0; }
   flex-shrink: 0;
 }
 .brand-logo {
-  width: 13rem;
+  width: 14rem;
   height: auto;
   flex-shrink: 0;
   overflow: visible;
@@ -308,12 +308,18 @@ p { margin: 0; }
   font-size: 168px;
   font-weight: 500;
 }
+.brand-logo__service-rule {
+  stroke: var(--accent);
+  stroke-width: 12px;
+  stroke-linecap: round;
+  opacity: 0.9;
+}
 .brand-logo__service {
-  fill: var(--fg);
+  fill: var(--accent);
   font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
-  font-size: 120px;
-  font-weight: 600;
-  letter-spacing: -2px;
+  font-size: 132px;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 .brand-logo__wing-start { stop-color: #3f8fbf; }
 .brand-logo__wing-mid { stop-color: var(--fg-2); }
@@ -497,55 +503,102 @@ p { margin: 0; }
   max-width: 26ch;
 }
 
-/* --- Leistungen: sechs Zellen, absichtlich ungleich gewichtet ------------
-   Aufbau: zwei breite Zellen, darunter drei mittlere, unten eine volle.
-   Genau sechs Zellen fuer sechs Themen, keine Fuellkachel.                 */
+/* --- Leistungen: eine klare Hauptleistung, vier Einsatzfelder ------------ */
 .services {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  overflow: hidden;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 5vw, 4.75rem);
+  align-items: start;
 }
 .service {
-  background: var(--bg-2);
-  padding: clamp(1.75rem, 3vw, 2.5rem);
-  display: flex;
-  flex-direction: column;
-  gap: 0.875rem;
+  min-width: 0;
 }
-/* Obere Zeile: die beiden Einsatzarten, breit und hervorgehoben.
-   Untere Zeile: die drei Fachthemen. */
-.service:nth-child(1), .service:nth-child(2) { grid-column: span 3; }
-.service:nth-child(3),
-.service:nth-child(4),
-.service:nth-child(5) { grid-column: span 2; }
-
-.service:nth-child(1),
-.service:nth-child(2) {
-  background: linear-gradient(150deg, var(--accent-quiet), transparent 70%), var(--bg-2);
-}
-
 .service h3 { font-size: clamp(1.125rem, 1.9vw, 1.375rem); }
 .service p { color: var(--fg-2); font-size: 0.9688rem; }
-.service ul {
-  margin: 0.25rem 0 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
+.service-label {
+  display: block;
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  line-height: 1.2;
+  text-transform: uppercase;
 }
-.service li {
-  font-size: 0.8125rem;
-  color: var(--fg-3);
+.service--lead {
+  grid-column: 1 / -1;
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.75rem, 4vw, 3.5rem);
   border: 1px solid var(--line);
+  border-top: 2px solid var(--accent);
   border-radius: var(--r);
-  padding: 0.2rem 0.55rem;
-  background: var(--bg);
+  background: linear-gradient(118deg, var(--accent-quiet), transparent 55%), var(--bg-2);
 }
+.service--lead::after {
+  content: '';
+  position: absolute;
+  right: -8rem;
+  bottom: -11rem;
+  width: 24rem;
+  height: 24rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.service--lead h3 {
+  max-width: 21ch;
+  margin-top: 1rem;
+  font-size: clamp(1.65rem, 3vw, 2.6rem);
+  line-height: 1.08;
+}
+.service--lead > p { max-width: 68ch; margin-top: 1rem; font-size: 1.0625rem; }
+.service-outcomes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: clamp(1.75rem, 4vw, 3rem) 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line-strong);
+}
+.service-outcomes div { min-width: 0; }
+.service-outcomes dt {
+  color: var(--fg);
+  font-family: 'Newsreader', ui-serif, Georgia, serif;
+  font-size: clamp(1.125rem, 1.8vw, 1.4rem);
+  font-weight: 650;
+  line-height: 1.1;
+}
+.service-outcomes dd { margin: 0.45rem 0 0; color: var(--fg-3); font-size: 0.8125rem; line-height: 1.45; }
+.service--interim {
+  position: relative;
+  padding: 2.25rem 2rem 2.25rem 0;
+  border-top: 1px solid var(--line-strong);
+}
+.service--interim h3 { margin-top: 0.625rem; }
+.service--interim p { max-width: 45ch; margin-top: 0.75rem; }
+.service-index {
+  display: block;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.service-expertise { grid-column: 2; }
+.service-expertise > .service-label { margin-bottom: 1rem; }
+.service--compact {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 1.35rem 0;
+  border-top: 1px solid var(--line);
+}
+.service--compact:last-child { border-bottom: 1px solid var(--line); }
+.service--compact h3 { font-size: 1.125rem; }
+.service--compact p { margin-top: 0.45rem; }
+.service--compact .service-index { padding-top: 0.35rem; }
 
 /* --- Vorgehen: horizontale Abfolge --------------------------------------- */
 .steps {
@@ -594,7 +647,7 @@ p { margin: 0; }
   .band .media { --ratio: 16 / 10; }
 }
 
-/* --- Profil: Text + vertikaler Werdegang --------------------------------- */
+/* --- Profil: Arbeitsweise + vertikaler Werdegang ------------------------- */
 .profile-grid {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -615,6 +668,15 @@ p { margin: 0; }
   color: var(--fg);
   font-style: italic;
   line-height: 1.5;
+}
+.profile-timeline__label {
+  margin: 0 0 1.4rem;
+  color: var(--accent);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  line-height: 1.2;
+  text-transform: uppercase;
 }
 
 .timeline { list-style: none; margin: 0; padding: 0; }
@@ -839,25 +901,18 @@ p { margin: 0; }
 /* --- Responsive ----------------------------------------------------------- */
 @media (max-width: 1023px) {
   .nav { height: 72px; }
-  .brand-logo { width: 9.75rem; }
+  .brand-logo { width: 10.5rem; }
   .nav-links { gap: 1.25rem; }
   .nav-links a { font-size: 0.875rem; }
-}
-
-/* Mittlere Breiten: zwei Spalten, sonst wird der Text zu eng.
-   Die fuenfte Zelle laeuft ueber beide Spalten, damit keine Luecke entsteht. */
-@media (max-width: 1023px) and (min-width: 861px) {
-  .services { grid-template-columns: repeat(2, 1fr); }
-  .service:nth-child(n) { grid-column: span 1; }
-  .service:nth-child(5) { grid-column: span 2; }
 }
 
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero .media { max-width: 22rem; --ratio: 1 / 1; }
   .profile-grid, .contact-grid { grid-template-columns: 1fr; }
-  .services { grid-template-columns: 1fr; }
-  .service:nth-child(n) { grid-column: span 1; }
+  .services { grid-template-columns: 1fr; gap: 1.5rem; }
+  .service--lead, .service-expertise { grid-column: 1; }
+  .service--interim { padding: 1.75rem 0; }
   .toolset { grid-template-columns: 1fr; }
   .toolset-group + .toolset-group {
     border-left: 0;
@@ -877,8 +932,7 @@ p { margin: 0; }
 
 @media (max-width: 720px) {
   .nav { height: 60px; gap: 0.75rem; }
-  .brand-logo { width: 7.6rem; }
-  .brand-logo__service { display: none; }
+  .brand-logo { width: 8.2rem; }
   .nav-links {
     position: absolute;
     left: 0;
@@ -941,10 +995,10 @@ p { margin: 0; }
 @media (max-width: 390px) {
   .site-header .wrap { padding-inline: 0.75rem; }
   .nav { gap: 0.3125rem; }
-  .brand-logo { width: 6.7rem; }
+  .brand-logo { width: 8rem; }
   .lang-switch button { min-width: 44px; padding-inline: 0.45rem; }
 }
 
 @media (max-width: 340px) {
-  .brand-logo { width: 5.25rem; }
+  .brand-logo { width: 6.25rem; }
 }

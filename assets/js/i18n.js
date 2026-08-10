@@ -160,6 +160,26 @@ window.SITE_I18N = {
     de: 'SAP|PLM|Skywise|Projekt- und Ressourcenübersicht',
     en: 'SAP|PLM|Skywise|Project and resource overview'
   },
+  'services.primary.label': {
+    de: 'Ihr konkreter Nutzen',
+    en: 'Your concrete outcome'
+  },
+  'services.primary.1.value': { de: '6 Wochen', en: '6 weeks' },
+  'services.primary.1.label': {
+    de: 'bis zur belastbaren Übersicht',
+    en: 'to a reliable overview'
+  },
+  'services.primary.2.value': { de: 'Bestehende Daten', en: 'Existing data' },
+  'services.primary.2.label': {
+    de: 'statt eines neuen Parallelprozesses',
+    en: 'instead of a parallel process'
+  },
+  'services.primary.3.value': { de: 'Interne Übergabe', en: 'Internal handover' },
+  'services.primary.3.label': {
+    de: 'damit die Lösung weiterläuft',
+    en: 'so the solution keeps working'
+  },
+  'services.expertise.label': { de: 'Weitere Einsatzfelder', en: 'Further areas of expertise' },
 
   /* --- Vorgehen -------------------------------------------------------- */
   'approach.title': {
@@ -187,23 +207,26 @@ window.SITE_I18N = {
   },
 
   /* --- Profil ---------------------------------------------------------- */
-  'profile.title': { de: 'Erfahrung aus Fertigung, Steuerung und Einkauf', en: 'Experience across manufacturing, operations and procurement' },
+  'profile.eyebrow': { de: 'Zur Zusammenarbeit', en: 'Working together' },
+  'profile.title': { de: 'Wie ich arbeite', en: 'How I work' },
   'profile.p1': {
-    de: 'Seit 31 Jahren arbeite ich in der Luftfahrt. Begonnen habe ich als Fluggerätebauer an der Werkbank. Danach kamen Arbeitsvorbereitung, Steuerung, Manufacturing Engineering, Projektmanagement und Einkauf.',
-    en: 'I have worked in aerospace for 31 years. I began as an aircraft fitter on the shop floor. Production planning, operations, manufacturing engineering, project management and procurement followed.'
+    de: 'Wenn ein Projekt unklar wird, fehlt selten Einsatz. Meist fehlen eine gemeinsame Sicht auf Daten, Aufgaben und Entscheidungen. Genau dort setze ich an.',
+    en: 'When a project becomes unclear, it is rarely due to a lack of effort. More often, there is no shared view of data, tasks and decisions. That is where I come in.'
   },
   'profile.p2': {
-    de: 'Ich habe in Fertigung, Engineering und kaufmännischen Rollen gearbeitet, auch standortübergreifend. Deshalb kann ich mit der Werkstatt genauso konkret sprechen wie mit Programm- und Bereichsverantwortlichen.',
-    en: 'I have worked in manufacturing, engineering and commercial roles, including across sites. That is why I can speak as concretely with the workshop as with programme and functional leaders.'
+    de: 'Ich arbeite ruhig, direkt und diskret. Ich höre zu, gehe in die Details und spreche Probleme früh an. Was ich festhalte, muss für die Menschen im Projekt nutzbar sein, nicht nur in einer Präsentation gut aussehen.',
+    en: 'I work calmly, directly and discreetly. I listen, go into the detail and raise problems early. What I document must be useful to the people in the project, not just look good in a presentation.'
   },
   'profile.p3': {
-    de: 'Diese Reihenfolge ist der Punkt. Wer eine Änderung bewertet, ohne das Bauteil je in der Hand gehabt zu haben, übersieht leicht, was sie in der Fertigung auslöst. Ich verbinde beide Perspektiven und übernehme Verantwortung für die Umsetzung.',
-    en: 'That order is the point. Anyone assessing a change without ever having held the part can easily miss what it triggers in manufacturing. I connect both perspectives and take responsibility for delivery.'
+    de: 'Meine Erfahrung verbindet Werkstatt, Engineering und Einkauf. Deshalb bewerte ich nicht nur, was auf dem Plan steht, sondern auch, ob es sich fertigen, terminieren und verantworten lässt.',
+    en: 'My experience connects the shop floor, engineering and procurement. So I do not only assess what is on the plan, but whether it can be manufactured, scheduled and responsibly delivered.'
   },
   'profile.quote': {
-    de: '„Eine Änderung ist erst dann durch, wenn sie gefertigt werden kann, der Termin steht und der Preis vereinbart ist."',
-    en: '"A change is only complete when it can be manufactured, the date holds and the price is agreed."'
+    de: '„Ich liefere keine Folien. Ich sorge dafür, dass die nächste Entscheidung leichter fällt und die Lösung danach ohne mich weiterläuft.“',
+    en: '“I do not deliver slide decks. I make the next decision easier and leave a solution that keeps working without me.”'
   },
+
+  'profile.timeline.label': { de: 'Berufliche Stationen', en: 'Career milestones' },
 
   'profile.tl.1.when':  { de: '1994 bis 1998', en: '1994 to 1998' },
   'profile.tl.1.title': { de: 'Ausbildung zum Fluggerätebauer', en: 'Apprenticeship as aircraft fitter' },
