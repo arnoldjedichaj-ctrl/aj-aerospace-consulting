@@ -32,16 +32,16 @@ window.SITE_I18N = {
 
   /* --- Hero ------------------------------------------------------------ */
   'hero.eyebrow': {
-    de: 'Arnold Jedich · Beratung für Beschaffung und Fertigung',
-    en: 'Arnold Jedich · Consulting for procurement and manufacturing'
+    de: 'Erfahrung, die trägt',
+    en: 'Experience that delivers'
   },
   'hero.title': {
-    de: 'Ich kenne das Bauteil, nicht nur die Stückliste.',
-    en: 'I know the part, not just the parts list.'
+    de: 'Belastbare Übersicht aus bestehenden Systemen.',
+    en: 'A reliable overview from existing systems.'
   },
   'hero.lead': {
-    de: 'Ich unterstütze Hersteller und Zulieferer bei Anläufen, Änderungen und Make-or-Buy. 31 Jahre Airbus, ein Ansprechpartner.',
-    en: 'I support manufacturers and suppliers with ramp-ups, changes and make-or-buy. 31 years at Airbus, one point of contact.'
+    de: 'Für Bereiche der Luftfahrtfertigung und Zulieferer. Projekte, Tätigkeiten und Ressourcen werden früh sichtbar. Die Lösung läuft intern weiter.',
+    en: 'For aerospace manufacturing teams and suppliers. Projects, activities and resources become visible early. The result stays in use internally.'
   },
   'hero.cta.primary':   { de: 'Projekt besprechen', en: 'Discuss a project' },
   'hero.cta.secondary': { de: 'Leistungen',         en: 'Services' },
@@ -71,42 +71,42 @@ window.SITE_I18N = {
   /* --- Kennzahlen ------------------------------------------------------ */
   'facts.1.value': { de: '31',  en: '31' },
   'facts.1.label': {
-    de: 'Jahre Luftfahrt, durchgehend im selben Konzern. Angefangen an der Werkbank.',
-    en: 'Years in aerospace, all in the same group. Starting at the workbench.'
+    de: 'Jahre Luftfahrtpraxis. Vom Bauteil an der Werkbank bis zur Steuerung komplexer Projekte.',
+    en: 'Years of aerospace experience. From the workbench to managing complex projects.'
   },
-  'facts.2.value': { de: '5',   en: '5' },
+  'facts.2.value': { de: '6 Wochen',   en: '6 weeks' },
   'facts.2.label': {
-    de: 'Programme begleitet: A320-Familie, A330 und A340, A380, A350, A400M.',
-    en: 'Programmes supported: A320 family, A330 and A340, A380, A350, A400M.'
+    de: 'Bis zur belastbaren Übersicht, bei klar abgegrenztem Scope und verfügbarem Systemzugang.',
+    en: 'To a reliable overview, with a defined scope and access to the relevant systems.'
   },
-  'facts.3.value': { de: '4',   en: '4' },
+  'facts.3.value': { de: '1',   en: '1' },
   'facts.3.label': {
-    de: 'Standorte im Einsatz erlebt: Hamburg, Toulouse, Saint-Nazaire, Bordeaux.',
-    en: 'Sites worked at on assignment: Hamburg, Toulouse, Saint-Nazaire, Bordeaux.'
+    de: 'Ansprechpartner. Von der ersten Einordnung bis zur geordneten Übergabe.',
+    en: 'Point of contact. From the initial assessment through to an orderly handover.'
   },
 
   /* --- Leistungen ------------------------------------------------------ */
   'services.eyebrow': { de: 'Leistungen', en: 'Services' },
   'services.title': {
-    de: 'Wobei ich unterstütze',
-    en: 'Where I can help'
+    de: 'Wobei ich konkret unterstütze',
+    en: 'Where I can support you directly'
   },
   'services.lead': {
-    de: 'Zwei Arten von Einsatz: zeitlich begrenzt in einem laufenden Projekt, oder beim Aufbau von Auswertungen und Systemlösungen. In beiden Fällen bleibt es bei einem Ansprechpartner.',
-    en: 'Two kinds of engagement: time-boxed support inside a running project, or building up analyses and system solutions. Either way you deal with one person.'
+    de: 'Projektleitung auf Zeit und belastbare Auswertungen aus Ihren bestehenden Systemen. Ergänzend bringe ich Erfahrung aus Anlauf, Änderung und Make-or-Buy ein.',
+    en: 'Time-boxed project leadership and reliable analyses from your existing systems. I also bring experience in ramp-up, change and make-or-buy.'
   },
 
   'services.1.title': {
-    de: 'Projektunterstützung auf Zeit',
-    en: 'Time-boxed project support'
+    de: 'Projektleitung auf Zeit',
+    en: 'Time-boxed project leadership'
   },
   'services.1.body': {
-    de: 'Ein Programm braucht für ein paar Monate jemanden, der die Beschaffungsseite beherrscht, ohne Einarbeitungszeit. Ich steige in laufende Projekte ein, übernehme einen klar abgegrenzten Teil und gebe ihn dokumentiert zurück.',
-    en: 'A programme needs someone who knows the procurement side for a few months, with no ramp-up time. I join running projects, take on a clearly defined part and hand it back documented.'
+    de: 'Wenn ein Projekt festhängt oder eine Rolle zeitweise besetzt werden muss, übernehme ich einen klar definierten Auftrag. Mit festem Ziel, belastbarem Status und geordneter Übergabe.',
+    en: 'When a project is stuck or a role needs temporary cover, I take on a clearly defined assignment. With a fixed goal, a reliable status and an orderly handover.'
   },
   'services.1.tags': {
-    de: 'Projektmanagement|Vakanzüberbrückung|Klarer Endtermin',
-    en: 'Project management|Vacancy cover|Defined end date'
+    de: 'Klare Laufzeit|Festes Ergebnis|Dokumentierte Übergabe',
+    en: 'Defined term|Fixed outcome|Documented handover'
   },
 
   'services.2.title': {
@@ -114,8 +114,8 @@ window.SITE_I18N = {
     en: 'New part introduction'
   },
   'services.2.body': {
-    de: 'Termine, Reifegrad, Werkzeuge und Freigaben laufen selten von allein zusammen. Ich führe Konstruktion, Fertigung, Qualität und Einkauf an einem Plan entlang und sage früh, welcher Termin nicht halten wird.',
-    en: 'Schedules, maturity, tooling and approvals rarely converge on their own. I steer engineering, production, quality and procurement along one plan, and flag early which date will not hold.'
+    de: 'Termine, Reifegrad, Werkzeuge und Freigaben laufen selten von allein zusammen. Ich richte Konstruktion, Fertigung, Qualität und Einkauf an einem gemeinsamen Plan aus und benenne Risiken früh.',
+    en: 'Schedules, maturity, tooling and approvals rarely converge on their own. I align engineering, production, quality and procurement to one plan and identify risks early.'
   },
   'services.2.tags': {
     de: 'NPI|Reifegrad|Werkzeuge|Serienfreigabe',
@@ -127,8 +127,8 @@ window.SITE_I18N = {
     en: 'Change management'
   },
   'services.3.body': {
-    de: 'Konfigurationsstand, Einsatzpunkt, Termin und Preis müssen zusammenbleiben, bis die Änderung beim Lieferanten angekommen ist. Ich bewerte Change Requests seit Jahren aus beiden Richtungen, technisch und kommerziell.',
-    en: 'Configuration status, effectivity, schedule and price have to stay together until the change reaches the supplier. I have assessed change requests for years from both sides, technical and commercial.'
+    de: 'Konfigurationsstand, Einsatzpunkt, Termin und Preis müssen zusammenbleiben, bis die Änderung umgesetzt werden kann. Ich bewerte Change Requests technisch und kommerziell, mit Blick auf die Folgen in der Fertigung.',
+    en: 'Configuration status, effectivity, schedule and price must stay connected until the change can be implemented. I assess change requests technically and commercially, with the manufacturing impact in view.'
   },
   'services.3.tags': {
     de: 'CR und CP|Konfigurationsstand|Einsatzpunkt|Cut-in',
@@ -149,88 +149,88 @@ window.SITE_I18N = {
   },
 
   'services.5.title': {
-    de: 'Werkzeuge und Auswertungen',
-    en: 'Tools and analyses'
+    de: 'Belastbare Übersicht aus bestehenden Systemen',
+    en: 'A reliable overview from existing systems'
   },
   'services.5.body': {
-    de: 'Skywise, SAP S/4HANA und PLM liefern Daten. Nutzen entsteht erst, wenn jemand die richtige Frage stellt und die Auswertung so baut, dass sie im Tagesgeschäft tatsächlich benutzt wird. Genau dabei helfe ich, aus der Prozesssicht heraus.',
-    en: 'Skywise, SAP S/4HANA and PLM deliver data. Value only appears once someone asks the right question and builds the analysis so it actually gets used day to day. That is where I help, from the process side.'
+    de: 'SAP- und PLM-Daten in Skywise sind bereits da. Ich mache neue Projekte, ihre Tätigkeiten und gebundenen Ressourcen früh sichtbar und übergebe die Auswertung so, dass sie im Alltag weiterläuft.',
+    en: 'SAP and PLM data in Skywise already exist. I make new projects, their activities and committed resources visible early, then hand over the analysis so it continues to work day to day.'
   },
   'services.5.tags': {
-    de: 'Skywise|SAP S/4HANA|PLM|Kennzahlen',
-    en: 'Skywise|SAP S/4HANA|PLM|Metrics'
+    de: 'SAP|PLM|Skywise|Projekt- und Ressourcenübersicht',
+    en: 'SAP|PLM|Skywise|Project and resource overview'
   },
 
   /* --- Vorgehen -------------------------------------------------------- */
   'approach.title': {
-    de: 'So läuft die Zusammenarbeit ab',
-    en: 'How we work together'
+    de: 'So entsteht eine Lösung, die weiterläuft',
+    en: 'How a solution is built to keep working'
   },
   'approach.lead': {
-    de: 'Drei Abschnitte, mit einem klaren Ende. Ich bleibe so lange, wie es die Sache erfordert, und nicht länger.',
-    en: 'Three stages with a defined end. I stay as long as the task requires and no longer.'
+    de: 'Ein klares Ergebnis, eine begrenzte Laufzeit und eine Übergabe, mit der Ihr Team sofort weiterarbeiten kann.',
+    en: 'A clear outcome, a defined term and a handover your team can work with immediately.'
   },
-  'approach.1.title': { de: 'Aufnehmen',  en: 'Understand' },
+  'approach.1.title': { de: 'Klären',  en: 'Clarify' },
   'approach.1.body': {
-    de: 'Zwei bis drei Tage im laufenden Prozess mitlaufen, Unterlagen sichten, mit den Beteiligten sprechen. Am Ende steht eine schriftliche Einschätzung mit Aufwand und Nutzen, bevor ein Vertrag über die Analyse hinausgeht.',
-    en: 'Two or three days inside the live process, reviewing documents, talking to the people involved. The result is a written assessment with effort and benefit before any contract goes beyond the analysis.'
+    de: 'Wir klären Ziel, Nutzung, Systemzugang und Verantwortliche. Danach wissen Sie, was entsteht, wie lange es dauert und welche Mitwirkung dafür nötig ist.',
+    en: 'We clarify the goal, use case, system access and responsibilities. You then know what will be delivered, how long it will take and what input is needed.'
   },
-  'approach.2.title': { de: 'Umsetzen',   en: 'Deliver' },
+  'approach.2.title': { de: 'Aufbauen',   en: 'Build' },
   'approach.2.body': {
-    de: 'Ich arbeite im Team mit, nicht daneben. Sie haben einen festen Ansprechpartner und bekommen regelmäßig einen kurzen Statusbericht. Wer das Projekt mit Ihnen bespricht, führt es auch selbst aus.',
-    en: 'I work inside the team, not alongside it. You have one fixed contact and receive a short status report at regular intervals. The person who discusses the project with you is the person who carries it out.'
+    de: 'Ich arbeite im Team mit, nicht daneben. Daten, Abläufe und Verantwortlichkeiten werden so verbunden, dass Entscheidungen auf einer belastbaren Übersicht beruhen.',
+    en: 'I work inside the team, not alongside it. Data, processes and responsibilities are connected so decisions rest on a reliable overview.'
   },
   'approach.3.title': { de: 'Übergeben',  en: 'Hand over' },
   'approach.3.body': {
-    de: 'Am Ende muss der Prozess ohne mich laufen. Dafür halte ich die Abläufe schriftlich fest, lege mit Ihnen fest, wer künftig wofür zuständig ist, und gehe die offenen Punkte vor meinem letzten Tag mit Ihren Leuten durch.',
-    en: 'In the end the process has to run without me. So I put the procedures in writing, agree with you who owns what from then on, and go through the open points with your people before my last day.'
+    de: 'Die Auswertung, der Ablauf und die Zuständigkeiten sind dokumentiert. Vor dem Abschluss gehen wir offene Punkte durch und stellen sicher, dass Ihr Team ohne mich weiterarbeiten kann.',
+    en: 'The analysis, process and responsibilities are documented. Before closing, we resolve open points and ensure your team can continue without me.'
   },
 
   /* --- Profil ---------------------------------------------------------- */
-  'profile.title': { de: 'Zur Person', en: 'About' },
+  'profile.title': { de: 'Erfahrung aus Fertigung, Steuerung und Einkauf', en: 'Experience across manufacturing, operations and procurement' },
   'profile.p1': {
-    de: 'Mein Name ist Arnold Jedich. Ich habe 1994 als Auszubildender zum Fluggerätebauer angefangen und in der Luftfahrt seitdem nichts übersprungen. Sieben Jahre stand ich an der Werkbank: Fußbodenquerträger für die A320-Familie und die A340, später Schalenbau und Längsstoß in Sektion 19.',
-    en: 'My name is Arnold Jedich. I started in 1994 as an apprentice aircraft fitter and have skipped nothing in aerospace since. I spent seven years at the workbench: floor cross beams for the A320 family and the A340, later shell assembly and longitudinal joints in section 19.'
+    de: 'Seit 31 Jahren arbeite ich in der Luftfahrt. Begonnen habe ich als Fluggerätebauer an der Werkbank. Danach kamen Arbeitsvorbereitung, Steuerung, Manufacturing Engineering, Projektmanagement und Einkauf.',
+    en: 'I have worked in aerospace for 31 years. I began as an aircraft fitter on the shop floor. Production planning, operations, manufacturing engineering, project management and procurement followed.'
   },
   'profile.p2': {
-    de: 'Danach ging es in die Arbeitsvorbereitung, in die Steuerung und ins Manufacturing Engineering. Seit 2018 bin ich im Einkauf und verantworte dort Projektmanagement, den Anlauf neuer Bauteile, das Änderungsmanagement und Make-or-Buy-Entscheidungen. Dazwischen lagen Einsätze in Hamburg, Toulouse, Saint-Nazaire und Bordeaux, unter anderem als Standortverantwortlicher und in der Vertretung der Standortleitung.',
-    en: 'From there into production planning, into scheduling and into manufacturing engineering. Since 2018 I have been in procurement, responsible for project management, new part introduction, change management and make-or-buy decisions. In between came assignments in Hamburg, Toulouse, Saint-Nazaire and Bordeaux, among them site responsibility and deputising for site management.'
+    de: 'Ich habe in Fertigung, Engineering und kaufmännischen Rollen gearbeitet, auch standortübergreifend. Deshalb kann ich mit der Werkstatt genauso konkret sprechen wie mit Programm- und Bereichsverantwortlichen.',
+    en: 'I have worked in manufacturing, engineering and commercial roles, including across sites. That is why I can speak as concretely with the workshop as with programme and functional leaders.'
   },
   'profile.p3': {
-    de: 'Diese Reihenfolge ist der Punkt. Wer eine Änderung bewertet, ohne das Bauteil je in der Hand gehabt zu haben, übersieht regelmäßig, was sie in der Halle auslöst. Ich habe beide Seiten gemacht, in dieser Reihenfolge, und genau das biete ich an.',
-    en: 'The order is the point. Anyone assessing a change without ever having held the part tends to miss what it triggers on the shop floor. I have done both sides, in that order, and that is exactly what I offer.'
+    de: 'Diese Reihenfolge ist der Punkt. Wer eine Änderung bewertet, ohne das Bauteil je in der Hand gehabt zu haben, übersieht leicht, was sie in der Fertigung auslöst. Ich verbinde beide Perspektiven und übernehme Verantwortung für die Umsetzung.',
+    en: 'That order is the point. Anyone assessing a change without ever having held the part can easily miss what it triggers in manufacturing. I connect both perspectives and take responsibility for delivery.'
   },
   'profile.quote': {
-    de: '„Eine Änderung ist erst dann durch, wenn der Lieferant sie bauen kann, der Termin steht und der Preis vereinbart ist. Alles davor ist Absicht."',
-    en: '"A change is only complete when the supplier can build it, the date holds and the price is agreed. Everything before that is intention."'
+    de: '„Eine Änderung ist erst dann durch, wenn sie gefertigt werden kann, der Termin steht und der Preis vereinbart ist."',
+    en: '"A change is only complete when it can be manufactured, the date holds and the price is agreed."'
   },
 
   'profile.tl.1.when':  { de: '1994 bis 1998', en: '1994 to 1998' },
   'profile.tl.1.title': { de: 'Ausbildung zum Fluggerätebauer', en: 'Apprenticeship as aircraft fitter' },
   'profile.tl.1.body': {
-    de: 'Daimler-Benz Aerospace. Der Beruf, aus dem alles Weitere folgt.',
-    en: 'Daimler-Benz Aerospace. The trade everything else follows from.'
+    de: 'Der Beruf, aus dem alles Weitere folgt.',
+    en: 'The trade everything else follows from.'
   },
 
   'profile.tl.2.when':  { de: '1998 bis 2005', en: '1998 to 2005' },
   'profile.tl.2.title': { de: 'Fertigung', en: 'Production' },
   'profile.tl.2.body': {
-    de: 'Fußbodenquerträger A319, A320, A321, A340. Schalenbau Sektion 19, Längsstoß A330 und A340. Erste Auslandseinsätze in Bordeaux, Hamburg, Toulouse und Saint-Nazaire.',
-    en: 'Floor cross beams for A319, A320, A321, A340. Shell assembly section 19, longitudinal joints A330 and A340. First assignments abroad in Bordeaux, Hamburg, Toulouse and Saint-Nazaire.'
+    de: 'Strukturbauteile, Schalenbau und Baugruppenmontage. Erste standortübergreifende Einsätze in der europäischen Luftfahrtfertigung.',
+    en: 'Structural parts, shell assembly and component installation. First cross-site assignments in European aerospace manufacturing.'
   },
 
   'profile.tl.3.when':  { de: '2005 bis 2013', en: '2005 to 2013' },
   'profile.tl.3.title': { de: 'Arbeitsvorbereitung und Steuerung', en: 'Production planning and scheduling' },
   'profile.tl.3.body': {
-    de: 'Arbeitsvorbereitung Fußbodenquerträger A380, später A350. Acht Monate Standortverantwortlicher in Saint-Nazaire, sieben Monate Vertretung der Standortleitung in Toulouse und Hamburg.',
-    en: 'Production planning for A380 floor cross beams, later A350. Eight months site lead in Saint-Nazaire, seven months deputising for site management in Toulouse and Hamburg.'
+    de: 'Arbeitsvorbereitung für Strukturbauteile, später Produktionssteuerung. Einsätze als Standortverantwortlicher und in der Vertretung der Standortleitung.',
+    en: 'Production planning for structural parts, later production control. Assignments as site lead and as deputy site manager.'
   },
 
   'profile.tl.4.when':  { de: '2013 bis 2018', en: '2013 to 2018' },
-  'profile.tl.4.title': { de: 'Manufacturing Engineering, A350', en: 'Manufacturing engineering, A350' },
+  'profile.tl.4.title': { de: 'Manufacturing Engineering', en: 'Manufacturing engineering' },
   'profile.tl.4.body': {
-    de: 'Projekt A350 Floorgrid. Konstruktionsberatung, Steuerung der Maschinenkonfigurationen, Bewertung von Change Requests und Change Proposals.',
-    en: 'A350 floorgrid project. Design consulting, machine configuration control, assessment of change requests and change proposals.'
+    de: 'Konstruktionsberatung, Steuerung von Maschinenkonfigurationen sowie Bewertung von Change Requests und Change Proposals.',
+    en: 'Design consulting, machine configuration control and assessment of change requests and change proposals.'
   },
 
   'profile.tl.5.when':  { de: 'seit 2018', en: 'since 2018' },
@@ -243,20 +243,20 @@ window.SITE_I18N = {
   'profile.tl.6.when':  { de: 'seit 2026', en: 'since 2026' },
   'profile.tl.6.title': { de: 'Selbständige Beratung', en: 'Independent consulting' },
   'profile.tl.6.body': {
-    de: 'Dieselben Themen, projektbezogen. Für Hersteller, Zulieferer und Programme, die diese Erfahrung punktuell brauchen.',
-    en: 'The same topics, project by project. For manufacturers, suppliers and programmes that need this experience selectively.'
+    de: 'Projektbezogene Unterstützung für Bereiche der Luftfahrtfertigung und Zulieferer, die belastbare Übersicht und eine geordnete Übergabe brauchen.',
+    en: 'Project-based support for aerospace manufacturing teams and suppliers that need a reliable overview and an orderly handover.'
   },
 
   /* --- Systeme und Werkzeuge ------------------------------------------- */
-  'tools.title': { de: 'Systeme, mit denen ich gearbeitet habe', en: 'Systems I have worked with' },
+  'tools.title': { de: 'Systeme, aus denen Übersicht entsteht', en: 'Systems that create a reliable overview' },
   'tools.lead': {
-    de: 'Kein Zertifikatsstapel, sondern Anwendung im Tagesgeschäft der Serienfertigung.',
-    en: 'Not a stack of certificates, but daily use in series production.'
+    de: 'Technik allein löst kein Problem. Entscheidend ist, dass Daten in Entscheidungen und tägliche Arbeit übergehen.',
+    en: 'Technology alone solves no problem. What matters is that data becomes decisions and day-to-day work.'
   },
-  'tools.1.title': { de: 'Planung und Fertigung', en: 'Planning and production' },
+  'tools.1.title': { de: 'Daten, Planung und Fertigung', en: 'Data, planning and manufacturing' },
   'tools.1.items': {
-    de: 'SAP|PLM und Arbeitsplanung|Fertigungssteuerung|Disposition Montage|REFA-Grundausbildung',
-    en: 'SAP|PLM and routing|Production control|Assembly scheduling|REFA foundation training'
+    de: 'Skywise|SAP|PLM und Arbeitsplanung|Fertigungssteuerung|Disposition Montage|REFA-Grundausbildung',
+    en: 'Skywise|SAP|PLM and routing|Production control|Assembly scheduling|REFA foundation training'
   },
   'tools.2.title': { de: 'Konfiguration und Qualität', en: 'Configuration and quality' },
   'tools.2.items': {
@@ -270,10 +270,10 @@ window.SITE_I18N = {
   },
 
   /* --- Zusammenarbeit -------------------------------------------------- */
-  'terms.title': { de: 'Rahmen der Zusammenarbeit', en: 'Terms of engagement' },
+  'terms.title': { de: 'Zusammenarbeit mit klaren Regeln', en: 'Clear rules for working together' },
   'terms.lead': {
-    de: 'Damit die ersten beiden Fragen schon beantwortet sind, bevor Sie zum Hörer greifen. Ich überbrücke auch Vakanzen und lasse das Wissen danach da, schriftlich festgehalten und mit Ihrem Team durchgesprochen. Ich weiß, wie viel Erfahrung ein Haus verliert, wenn jemand geht, der dreißig Jahre dabei war.',
-    en: 'So the first two questions are answered before you pick up the phone. I also cover vacancies and leave the knowledge behind, written down and talked through with your team. I know how much experience an organisation loses when someone with thirty years leaves.'
+    de: 'Diskret, verbindlich und mit einem Ansprechpartner. Ich übernehme klar abgrenzbare Mandate und hinterlasse Ergebnisse so, dass sie ohne mich genutzt werden können.',
+    en: 'Discreet, reliable and with one point of contact. I take on clearly scoped mandates and leave results that can be used without me.'
   },
   'terms.1.title': { de: 'Einsatzformen', en: 'Engagement models' },
   'terms.1.items': {
@@ -294,12 +294,12 @@ window.SITE_I18N = {
   /* --- Kontakt --------------------------------------------------------- */
   'contact.eyebrow': { de: 'Kontakt', en: 'Contact' },
   'contact.title': {
-    de: 'Sprechen wir über Ihr Programm',
-    en: 'Let us talk about your programme'
+    de: 'Klären wir Ihr Vorhaben',
+    en: 'Let us clarify your project'
   },
   'contact.lead': {
-    de: 'Ein erstes Gespräch ist unverbindlich und kostet Sie nichts. Schildern Sie kurz, wo es klemmt, und ich sage Ihnen ehrlich, ob ich der Richtige bin.',
-    en: 'A first conversation is free and without obligation. Describe briefly where things are stuck and I will tell you honestly whether I am the right person.'
+    de: 'Schildern Sie kurz Ausgangslage, Ziel und Zeitraum. Ich sage Ihnen direkt, ob und in welchem Rahmen ich sinnvoll unterstützen kann.',
+    en: 'Briefly describe the starting point, goal and timeframe. I will tell you directly whether and in what scope I can support you usefully.'
   },
 
   /* TODO: E-Mail-Adresse eintragen, sobald die Domain steht.
@@ -314,8 +314,8 @@ window.SITE_I18N = {
   'form.email.label':   { de: 'E-Mail',      en: 'Email' },
   'form.msg.label':     { de: 'Ihr Anliegen', en: 'Your enquiry' },
   'form.msg.hint': {
-    de: 'Programm, Bauteilfamilie, Zeitraum. Zwei Sätze reichen für den Anfang.',
-    en: 'Programme, part family, timeframe. Two sentences are enough to start.'
+    de: 'Ausgangslage, Ziel und Zeitraum. Zwei Sätze genügen für einen ersten Abgleich.',
+    en: 'Starting point, goal and timeframe. Two sentences are enough for an initial assessment.'
   },
   'form.consent': {
     de: 'Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. Hinweise dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.',
@@ -344,11 +344,11 @@ window.SITE_I18N = {
 
   /* --- Meta (Titel und Beschreibung je Sprache) ------------------------ */
   'meta.title': {
-    de: 'AJ Aerospace Consulting | Projektunterstützung für Einkauf und Fertigung in der Luftfahrt',
-    en: 'AJ Aerospace Consulting | Project support for procurement and manufacturing in aerospace'
+    de: 'AJ Aerospace Consulting | Projekt- und Ressourcenübersicht für die Luftfahrt',
+    en: 'AJ Aerospace Consulting | Project and resource overview for aerospace'
   },
   'meta.description': {
-    de: 'Zeitlich begrenzte Projektunterstützung für Anlauf neuer Bauteile, Änderungsmanagement und Make-or-Buy in der Luftfahrtindustrie. Dazu Auswertungen mit Skywise, SAP S/4HANA und PLM. 31 Jahre Airbus, ein Ansprechpartner.',
-    en: 'Time-boxed project support for new part introduction, change management and make-or-buy in aerospace. Plus analyses with Skywise, SAP S/4HANA and PLM. 31 years at Airbus, one point of contact.'
+    de: 'Belastbare Übersicht über Projekte, Tätigkeiten und Ressourcen aus bestehenden Systemen. In sechs Wochen übergeben und intern weitergeführt.',
+    en: 'A reliable overview of projects, activities and resources from existing systems. Handed over in six weeks and kept in use internally.'
   }
 };
