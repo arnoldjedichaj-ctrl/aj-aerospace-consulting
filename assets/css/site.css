@@ -299,21 +299,23 @@ p { margin: 0; }
 .brand-logo__name {
   fill: var(--fg);
   font-family: 'Newsreader', ui-serif, Georgia, serif;
-  font-size: 153.4px;
+  font-size: 166px;
   font-weight: 780;
+  letter-spacing: -1.4px;
 }
 .brand-logo__aerospace {
   fill: var(--fg);
   font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
-  font-size: 168px;
-  font-weight: 500;
+  font-size: 154px;
+  font-weight: 420;
+  letter-spacing: 7.5px;
 }
 .brand-logo__service {
   fill: var(--accent);
   font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
-  font-size: 132px;
-  font-weight: 700;
-  letter-spacing: 0;
+  font-size: 82px;
+  font-weight: 430;
+  letter-spacing: 8.8px;
 }
 .brand-logo__wing-start { stop-color: #3f8fbf; }
 .brand-logo__wing-mid { stop-color: var(--fg-2); }
