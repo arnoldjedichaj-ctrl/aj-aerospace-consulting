@@ -85,6 +85,65 @@ window.SITE_I18N = {
     en: 'Point of contact. From the initial assessment through to an orderly handover.'
   },
 
+  /* --- Zielgruppe ------------------------------------------------------ */
+  'audience.eyebrow': { de: 'Für wen ich arbeite', en: 'Who I work with' },
+  'audience.title': {
+    de: 'Für Bereiche, in denen Überblick Entscheidungen trägt.',
+    en: 'For teams where a clear overview supports decisions.'
+  },
+  'audience.lead': {
+    de: 'Ich arbeite mit Verantwortlichen in Luftfahrtfertigung und Zulieferung, die Projekte, Tätigkeiten und Ressourcen aus vorhandenen Daten früh sichtbar machen müssen.',
+    en: 'I work with aerospace manufacturing and supplier leaders who need to make projects, activities and resources visible early from the data already available.'
+  },
+  'audience.1': {
+    de: 'Sie verantworten Projekte, Ressourcen oder Änderungen in Fertigung, Engineering oder Einkauf.',
+    en: 'You are responsible for projects, resources or changes in manufacturing, engineering or procurement.'
+  },
+  'audience.2': {
+    de: 'Ihre Daten liegen bereits in SAP, PLM oder Skywise, ergeben aber noch kein gemeinsames Bild.',
+    en: 'Your data already sit in SAP, PLM or Skywise, but do not yet create one shared view.'
+  },
+  'audience.3': {
+    de: 'Sie brauchen eine Lösung für den Alltag, die intern weitergeführt werden kann.',
+    en: 'You need a day-to-day solution your team can continue internally.'
+  },
+
+  /* --- Typische Ausgangslagen ----------------------------------------- */
+  'challenges.eyebrow': { de: 'Typische Ausgangslagen', en: 'Typical starting points' },
+  'challenges.title': {
+    de: 'Wo heute Zeit und Sicherheit verloren gehen',
+    en: 'Where time and certainty are lost today'
+  },
+  'challenges.lead': {
+    de: 'Drei Situationen, in denen eine gemeinsame Übersicht den Unterschied macht.',
+    en: 'Three situations where a shared overview makes the difference.'
+  },
+  'challenges.solution.label': { de: 'Was entsteht', en: 'What is put in place' },
+  'challenges.1.problem': {
+    de: 'Der Status wird zusammengetragen statt abgelesen.',
+    en: 'Status is assembled instead of read directly.'
+  },
+  'challenges.1.solution': {
+    de: 'Eine Übersicht aus SAP, PLM und Skywise, die der Bereich selbst aufrufen kann.',
+    en: 'One overview from SAP, PLM and Skywise that the team can access themselves.'
+  },
+  'challenges.2.problem': {
+    de: 'Tätigkeiten aus neuen Projekten tauchen zu spät auf.',
+    en: 'Activities from new projects appear too late.'
+  },
+  'challenges.2.solution': {
+    de: 'Eine Vorschau zeigt, was wann anfällt und welche Kapazität dadurch gebunden ist.',
+    en: 'A forward view shows what comes up when and which capacity it will use.'
+  },
+  'challenges.3.problem': {
+    de: 'Wissen hängt an einzelnen Köpfen.',
+    en: 'Knowledge depends on individual people.'
+  },
+  'challenges.3.solution': {
+    de: 'Datenherkunft und Ablauf sind dokumentiert, damit das Team den Überblick selbst weiterführt.',
+    en: 'Data sources and the process are documented so the team can continue the overview themselves.'
+  },
+
   /* --- Leistungen ------------------------------------------------------ */
   'services.eyebrow': { de: 'Leistungen', en: 'Services' },
   'services.title': {
@@ -316,6 +375,71 @@ window.SITE_I18N = {
   'terms.3.items': {
     de: 'Personalvermittlung|Arbeitnehmerüberlassung|Softwarelizenzen und Tools|Mandate im Wettbewerb zu laufenden Projekten',
     en: 'Recruitment services|Temporary staffing|Software licences and tools|Mandates competing with ongoing engagements'
+  },
+
+  /* --- Haeufige Fragen -------------------------------------------------- */
+  'faq.eyebrow': { de: 'Häufige Fragen', en: 'Frequently asked' },
+  'faq.title': {
+    de: 'Was vor dem ersten Gespräch meist gefragt wird',
+    en: 'What usually comes up before a first conversation'
+  },
+  'faq.lead': {
+    de: 'Damit die Punkte, die ohnehin kommen, schon geklärt sind.',
+    en: 'So the points that will come up anyway are already settled.'
+  },
+
+  'faq.1.q': { de: 'Wie läuft ein Projekt ab?', en: 'How does an engagement run?' },
+  'faq.1.a': {
+    de: 'In drei Abschnitten. Zuerst laufe ich zwei bis drei Tage im Prozess mit, sichte Unterlagen und spreche mit den Beteiligten. Dann arbeite ich im Team mit, nicht daneben, mit festem Ansprechpartner und regelmäßigem Stand. Am Ende übergebe ich schriftlich und weise zwei Personen ein, damit der Ablauf ohne mich weiterläuft.',
+    en: 'In three stages. First I spend two or three days inside the process, review documents and talk to the people involved. Then I work within the team rather than alongside it, with one point of contact and regular status. At the end I hand over in writing and brief two people, so the process continues without me.'
+  },
+
+  'faq.2.q': { de: 'Arbeiten Sie vor Ort oder remote?', en: 'Do you work on site or remotely?' },
+  'faq.2.a': {
+    de: 'Überwiegend remote. Die Aufnahme zu Beginn und einzelne Abnahmen mache ich vor Ort, alles Weitere läuft über Systemzugang und Videotermine. Innerhalb Europas bin ich reisebereit, stelle aber keine Reisetage in Rechnung, die dem Projekt nichts bringen.',
+    en: 'Mostly remotely. The initial review and individual sign-offs happen on site, everything else runs via system access and video calls. I am willing to travel across Europe, but I do not bill travel days that add nothing to the project.'
+  },
+
+  'faq.3.q': { de: 'Brauchen Sie Zugang zu unseren Systemen?', en: 'Do you need access to our systems?' },
+  'faq.3.a': {
+    de: 'Ja, lesenden Zugriff auf die Quellen, aus denen die Übersicht entsteht, in der Regel Skywise, SAP und das PLM. Schreibende Rechte brauche ich nicht. Umfang und Dauer des Zugangs halten wir vorher schriftlich fest, und eine Geheimhaltungsvereinbarung unterschreibe ich auf Wunsch vor dem ersten Gespräch.',
+    en: 'Yes, read access to the sources the overview is built from, usually Skywise, SAP and the PLM system. I do not need write permissions. Scope and duration of the access are agreed in writing beforehand, and I will sign a non-disclosure agreement before the first conversation if you prefer.'
+  },
+
+  'faq.4.q': { de: 'Führen Sie ein weiteres Werkzeug ein?', en: 'Are you introducing another tool?' },
+  'faq.4.a': {
+    de: 'Nein. Ich verkaufe keine Software, keine Lizenzen und keine Plattform. Ich arbeite mit dem, was bei Ihnen bereits läuft und bezahlt ist. Wenn nach meinem Einsatz mehr Pflegeaufwand entsteht als vorher, habe ich meine Arbeit nicht gemacht.',
+    en: 'No. I sell no software, no licences and no platform. I work with what is already running and already paid for. If my work leaves you with more maintenance effort than before, I have not done my job.'
+  },
+
+  'faq.5.q': { de: 'Sind wir danach von Ihnen abhängig?', en: 'Will we depend on you afterwards?' },
+  'faq.5.a': {
+    de: 'Das Gegenteil ist das Ziel. Was ich aufbaue, gehört Ihnen: dokumentierte Datenherkunft, eingewiesene Kollegen, keine Konstruktion, die nur ich bedienen kann. Wenn Sie mich danach nicht wieder brauchen, war das Projekt erfolgreich.',
+    en: 'The opposite is the point. What I build belongs to you: documented data sources, colleagues who have been briefed, nothing that only I can operate. If you do not need me again afterwards, the project worked.'
+  },
+
+  'faq.6.q': { de: 'Sie sind eine Person. Was, wenn Sie ausfallen?', en: 'You are one person. What if you are unavailable?' },
+  'faq.6.a': {
+    de: 'Der Umfang ist bewusst so geschnitten, dass ein Ausfall Ihren Betrieb nicht aufhält: klar abgegrenzte Mandate, feste Endtermine, keine Aufgaben auf dem kritischen Pfad. Die Dokumentation entsteht laufend und nicht erst am Schluss, der Stand ist also jederzeit übergabefähig.',
+    en: 'The scope is deliberately cut so that my absence does not hold up your operation: clearly bounded mandates, fixed end dates, no tasks on the critical path. Documentation is written as the work goes along, not at the end, so the current state can be handed over at any time.'
+  },
+
+  'faq.7.q': { de: 'Für welche Betriebsgrößen lohnt sich das?', en: 'What size of organisation is this for?' },
+  'faq.7.a': {
+    de: 'Entscheidend ist nicht die Mitarbeiterzahl, sondern ob Ihre Daten bereits in SAP, PLM oder Skywise liegen und mehrere Personen regelmäßig denselben Stand brauchen. Das trifft auf einen Bereich beim Hersteller genauso zu wie auf einen Zulieferer mit achtzig Beschäftigten.',
+    en: 'What matters is not headcount but whether your data already sits in SAP, PLM or Skywise and several people regularly need the same picture. That applies to a department at a manufacturer just as much as to a supplier with eighty employees.'
+  },
+
+  'faq.8.q': { de: 'In welcher Vertragsform arbeiten Sie?', en: 'What contractual form do you work under?' },
+  'faq.8.a': {
+    de: 'Als Werkvertrag mit klar abgegrenztem Leistungsumfang und vereinbartem Ergebnis. Arbeitnehmerüberlassung und Personalvermittlung biete ich nicht an. Ich übernehme auch keine Mandate, die im Wettbewerb zu einem laufenden Projekt stehen. Was ich bei einem Kunden sehe, bleibt dort.',
+    en: 'A contract for work with a clearly bounded scope and an agreed result. I do not offer temporary staffing or recruitment services. I also decline mandates that compete with an ongoing engagement. What I see at one client stays there.'
+  },
+
+  'faq.9.q': { de: 'Warum sind Sie nicht mehr bei Airbus?', en: 'Why are you no longer at Airbus?' },
+  'faq.9.a': {
+    de: 'Nach 31 Jahren wollte ich dieselben Themen projektbezogen bearbeiten statt in einer festen Rolle. Anlauf, Änderungen und Auswertungen sind Aufgaben, die punktuell Erfahrung brauchen und nicht dauerhaft eine Stelle. Meine Verpflichtungen aus dieser Zeit gelten unverändert weiter, und ich arbeite nicht gegen ehemalige Kollegen.',
+    en: 'After 31 years I wanted to work on the same subjects project by project rather than in a permanent role. Ramp-up, changes and analyses need experience at specific moments, not a permanent position. My obligations from that time remain fully in force, and I do not work against former colleagues.'
   },
 
   /* --- Kontakt --------------------------------------------------------- */

@@ -497,6 +497,70 @@ p { margin: 0; }
   max-width: 26ch;
 }
 
+/* --- Zielgruppe: Textblock und Fertigungssituation ---------------------- */
+.audience-section { padding-top: clamp(3.5rem, 7vw, 7rem); }
+.audience-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--bg-2);
+}
+.audience-copy { padding: clamp(2rem, 5vw, 4.5rem); }
+.audience-copy h2 { max-width: 17ch; margin-top: 1rem; }
+.audience-copy > p { max-width: 50ch; margin-top: 1.25rem; color: var(--fg-2); }
+.audience-list {
+  display: grid;
+  gap: 0.9rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.audience-list li {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+  color: var(--fg-2);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.audience-media {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  aspect-ratio: auto;
+  border: 0;
+  border-radius: 0;
+}
+.audience-media img { object-position: center; }
+
+/* --- Ausgangslagen: drei direkte Problem-Lösung-Zeilen ------------------ */
+.challenges-section { padding-top: clamp(4rem, 8vw, 8rem); }
+.challenge-list { border-top: 1px solid var(--line-strong); }
+.challenge {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(18rem, 1.1fr);
+  gap: clamp(2rem, 7vw, 7rem);
+  padding: clamp(1.5rem, 3vw, 2.35rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+.challenge h3 {
+  max-width: 28ch;
+  font-size: clamp(1.25rem, 2.1vw, 1.55rem);
+  line-height: 1.2;
+}
+.challenge-solution { max-width: 52ch; margin: 0; color: var(--fg-2); }
+.challenge-solution strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
 /* --- Leistungen: eine klare Hauptleistung, vier gleichwertige Einsatzfelder */
 .services {
   display: grid;
@@ -694,6 +758,57 @@ p { margin: 0; }
 .group li { color: var(--fg-2); font-size: 0.9688rem; padding: 0.4rem 0; }
 .group--muted li { color: var(--fg-3); }
 
+/* --- Haeufige Fragen ------------------------------------------------------
+   Aufklappliste aus <details>. Kein JavaScript noetig, funktioniert auch
+   dann, wenn Skripte blockiert sind, und laesst sich ausdrucken.         */
+.faq-list { border-top: 1px solid var(--line-strong); max-width: 52rem; }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(1.1rem, 2vw, 1.5rem) 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: 'Newsreader', ui-serif, Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.3;
+}
+/* Das Standarddreieck weg, in beiden Engines. */
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::marker { content: ''; }
+.faq-item summary:hover { color: var(--accent); }
+.faq-item summary:focus-visible { outline-offset: 2px; }
+
+/* Eigenes Zeichen: Strich wird zum Kreuz, gedreht statt ausgetauscht. */
+.faq-item summary::after {
+  content: '';
+  flex: none;
+  align-self: center;
+  width: 0.75rem;
+  height: 0.75rem;
+  background:
+    linear-gradient(var(--accent), var(--accent)) center / 100% 1.5px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) center / 1.5px 100% no-repeat;
+  transition: transform 0.2s var(--ease);
+}
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item[open] summary { color: var(--accent); }
+
+.faq-item > p {
+  max-width: 62ch;
+  margin: 0;
+  padding: 0 0 clamp(1.25rem, 2.4vw, 1.75rem);
+  color: var(--fg-2);
+  font-size: 0.9688rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item summary::after { transition: none; }
+}
+
 /* --- Kontakt -------------------------------------------------------------- */
 .contact-grid {
   display: grid;
@@ -844,6 +959,9 @@ p { margin: 0; }
   .hero-grid { grid-template-columns: 1fr; }
   .hero .media { max-width: 22rem; --ratio: 1 / 1; }
   .profile-grid, .contact-grid { grid-template-columns: 1fr; }
+  .audience-panel { grid-template-columns: 1fr; }
+  .audience-media { width: 100%; height: 18rem; min-height: 18rem; aspect-ratio: auto; }
+  .challenge { grid-template-columns: 1fr; gap: 0.85rem; }
   .services { grid-template-columns: 1fr; gap: 0; }
   .service--lead { grid-column: 1; }
   .service:nth-child(n) { border-top: 1px solid var(--line); }

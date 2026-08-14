@@ -61,6 +61,64 @@
   "address": { "@type": "PostalAddress", "addressCountry": "DE", "addressRegion": "Bayern" }
 }
 </script>
+
+<!-- Auszeichnung der haeufigen Fragen fuer Suchmaschinen. ACHTUNG: Die Texte
+     stehen hier ein zweites Mal. Wenn Sie eine Antwort in i18n.js aendern,
+     aendern Sie sie auch hier, sonst laufen Seite und Suchergebnis
+     auseinander. Nur die deutsche Fassung, das ist die Standardsprache. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie läuft ein Projekt ab?",
+      "acceptedAnswer": { "@type": "Answer", "text": "In drei Abschnitten. Zuerst laufe ich zwei bis drei Tage im Prozess mit, sichte Unterlagen und spreche mit den Beteiligten. Dann arbeite ich im Team mit, nicht daneben, mit festem Ansprechpartner und regelmäßigem Stand. Am Ende übergebe ich schriftlich und weise zwei Personen ein, damit der Ablauf ohne mich weiterläuft." }
+    },
+    {
+      "@type": "Question",
+      "name": "Arbeiten Sie vor Ort oder remote?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Überwiegend remote. Die Aufnahme zu Beginn und einzelne Abnahmen mache ich vor Ort, alles Weitere läuft über Systemzugang und Videotermine. Innerhalb Europas bin ich reisebereit, stelle aber keine Reisetage in Rechnung, die dem Projekt nichts bringen." }
+    },
+    {
+      "@type": "Question",
+      "name": "Brauchen Sie Zugang zu unseren Systemen?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ja, lesenden Zugriff auf die Quellen, aus denen die Übersicht entsteht, in der Regel Skywise, SAP und das PLM. Schreibende Rechte brauche ich nicht. Umfang und Dauer des Zugangs halten wir vorher schriftlich fest, und eine Geheimhaltungsvereinbarung unterschreibe ich auf Wunsch vor dem ersten Gespräch." }
+    },
+    {
+      "@type": "Question",
+      "name": "Führen Sie ein weiteres Werkzeug ein?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nein. Ich verkaufe keine Software, keine Lizenzen und keine Plattform. Ich arbeite mit dem, was bei Ihnen bereits läuft und bezahlt ist. Wenn nach meinem Einsatz mehr Pflegeaufwand entsteht als vorher, habe ich meine Arbeit nicht gemacht." }
+    },
+    {
+      "@type": "Question",
+      "name": "Sind wir danach von Ihnen abhängig?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Das Gegenteil ist das Ziel. Was ich aufbaue, gehört Ihnen: dokumentierte Datenherkunft, eingewiesene Kollegen, keine Konstruktion, die nur ich bedienen kann. Wenn Sie mich danach nicht wieder brauchen, war das Projekt erfolgreich." }
+    },
+    {
+      "@type": "Question",
+      "name": "Sie sind eine Person. Was, wenn Sie ausfallen?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Der Umfang ist bewusst so geschnitten, dass ein Ausfall Ihren Betrieb nicht aufhält: klar abgegrenzte Mandate, feste Endtermine, keine Aufgaben auf dem kritischen Pfad. Die Dokumentation entsteht laufend und nicht erst am Schluss, der Stand ist also jederzeit übergabefähig." }
+    },
+    {
+      "@type": "Question",
+      "name": "Für welche Betriebsgrößen lohnt sich das?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Entscheidend ist nicht die Mitarbeiterzahl, sondern ob Ihre Daten bereits in SAP, PLM oder Skywise liegen und mehrere Personen regelmäßig denselben Stand brauchen. Das trifft auf einen Bereich beim Hersteller genauso zu wie auf einen Zulieferer mit achtzig Beschäftigten." }
+    },
+    {
+      "@type": "Question",
+      "name": "In welcher Vertragsform arbeiten Sie?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Als Werkvertrag mit klar abgegrenztem Leistungsumfang und vereinbartem Ergebnis. Arbeitnehmerüberlassung und Personalvermittlung biete ich nicht an. Ich übernehme auch keine Mandate, die im Wettbewerb zu einem laufenden Projekt stehen. Was ich bei einem Kunden sehe, bleibt dort." }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum sind Sie nicht mehr bei Airbus?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nach 31 Jahren wollte ich dieselben Themen projektbezogen bearbeiten statt in einer festen Rolle. Anlauf, Änderungen und Auswertungen sind Aufgaben, die punktuell Erfahrung brauchen und nicht dauerhaft eine Stelle. Meine Verpflichtungen aus dieser Zeit gelten unverändert weiter, und ich arbeite nicht gegen ehemalige Kollegen." }
+    }
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -171,6 +229,55 @@
           <dd data-i18n="facts.3.label">Ansprechpartner. Von der ersten Einordnung bis zur geordneten Übergabe.</dd>
         </div>
       </dl>
+    </div>
+  </section>
+
+  <!-- Zielgruppe: klare Einordnung mit einem Bild aus der Fertigung -->
+  <section class="section audience-section" id="zielgruppe">
+    <div class="wrap">
+      <div class="audience-panel reveal">
+        <div class="audience-copy">
+          <span class="eyebrow" data-i18n="audience.eyebrow">Für wen ich arbeite</span>
+          <h2 data-i18n="audience.title">Für Bereiche, in denen Überblick Entscheidungen trägt.</h2>
+          <p data-i18n="audience.lead">Ich arbeite mit Verantwortlichen in Luftfahrtfertigung und Zulieferung, die Projekte, Tätigkeiten und Ressourcen aus vorhandenen Daten früh sichtbar machen müssen.</p>
+          <ul class="audience-list">
+            <li data-i18n="audience.1">Sie verantworten Projekte, Ressourcen oder Änderungen in Fertigung, Engineering oder Einkauf.</li>
+            <li data-i18n="audience.2">Ihre Daten liegen bereits in SAP, PLM oder Skywise, ergeben aber noch kein gemeinsames Bild.</li>
+            <li data-i18n="audience.3">Sie brauchen eine Lösung für den Alltag, die intern weitergeführt werden kann.</li>
+          </ul>
+        </div>
+        <figure class="media audience-media">
+          <img src="assets/img/arbeit.jpg" width="1400" height="933" loading="lazy"
+               data-i18n-attr="alt:img.work.alt"
+               alt="Gefräste Aluminiumteile auf einer technischen Zeichnung mit Bemaßung">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Typische Ausgangslagen: drei kurze Problem-Lösung-Paare -->
+  <section class="section challenges-section" id="herausforderungen">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="challenges.eyebrow">Typische Ausgangslagen</span>
+        <h2 data-i18n="challenges.title">Wo heute Zeit und Sicherheit verloren gehen</h2>
+        <p data-i18n="challenges.lead">Drei Situationen, in denen eine gemeinsame Übersicht den Unterschied macht.</p>
+      </div>
+
+      <div class="challenge-list reveal">
+        <article class="challenge">
+          <h3 data-i18n="challenges.1.problem">Der Status wird zusammengetragen statt abgelesen.</h3>
+          <p class="challenge-solution"><strong data-i18n="challenges.solution.label">Was entsteht</strong><span data-i18n="challenges.1.solution">Eine Übersicht aus SAP, PLM und Skywise, die der Bereich selbst aufrufen kann.</span></p>
+        </article>
+        <article class="challenge">
+          <h3 data-i18n="challenges.2.problem">Tätigkeiten aus neuen Projekten tauchen zu spät auf.</h3>
+          <p class="challenge-solution"><strong data-i18n="challenges.solution.label">Was entsteht</strong><span data-i18n="challenges.2.solution">Eine Vorschau zeigt, was wann anfällt und welche Kapazität dadurch gebunden ist.</span></p>
+        </article>
+        <article class="challenge">
+          <h3 data-i18n="challenges.3.problem">Wissen hängt an einzelnen Köpfen.</h3>
+          <p class="challenge-solution"><strong data-i18n="challenges.solution.label">Was entsteht</strong><span data-i18n="challenges.3.solution">Datenherkunft und Ablauf sind dokumentiert, damit das Team den Überblick selbst weiterführt.</span></p>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -387,6 +494,57 @@
             <li>Mandate im Wettbewerb zu laufenden Projekten</li>
           </ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Haeufige Fragen: Aufklappliste, raeumt die Einwaende ab, die sonst
+       erst im Erstgespraech kommen. Die Antworten stehen in i18n.js. -->
+  <section class="section faq-section" id="fragen">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="faq.eyebrow">Häufige Fragen</span>
+        <h2 data-i18n="faq.title">Was vor dem ersten Gespräch meist gefragt wird</h2>
+        <p data-i18n="faq.lead">Damit die Punkte, die ohnehin kommen, schon geklärt sind.</p>
+      </div>
+
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary><span data-i18n="faq.1.q">Wie läuft ein Projekt ab?</span></summary>
+          <p data-i18n="faq.1.a">In drei Abschnitten. Zuerst laufe ich zwei bis drei Tage im Prozess mit, sichte Unterlagen und spreche mit den Beteiligten. Dann arbeite ich im Team mit, nicht daneben, mit festem Ansprechpartner und regelmäßigem Stand. Am Ende übergebe ich schriftlich und weise zwei Personen ein, damit der Ablauf ohne mich weiterläuft.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.2.q">Arbeiten Sie vor Ort oder remote?</span></summary>
+          <p data-i18n="faq.2.a">Überwiegend remote. Die Aufnahme zu Beginn und einzelne Abnahmen mache ich vor Ort, alles Weitere läuft über Systemzugang und Videotermine. Innerhalb Europas bin ich reisebereit, stelle aber keine Reisetage in Rechnung, die dem Projekt nichts bringen.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.3.q">Brauchen Sie Zugang zu unseren Systemen?</span></summary>
+          <p data-i18n="faq.3.a">Ja, lesenden Zugriff auf die Quellen, aus denen die Übersicht entsteht, in der Regel Skywise, SAP und das PLM. Schreibende Rechte brauche ich nicht. Umfang und Dauer des Zugangs halten wir vorher schriftlich fest, und eine Geheimhaltungsvereinbarung unterschreibe ich auf Wunsch vor dem ersten Gespräch.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.4.q">Führen Sie ein weiteres Werkzeug ein?</span></summary>
+          <p data-i18n="faq.4.a">Nein. Ich verkaufe keine Software, keine Lizenzen und keine Plattform. Ich arbeite mit dem, was bei Ihnen bereits läuft und bezahlt ist. Wenn nach meinem Einsatz mehr Pflegeaufwand entsteht als vorher, habe ich meine Arbeit nicht gemacht.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.5.q">Sind wir danach von Ihnen abhängig?</span></summary>
+          <p data-i18n="faq.5.a">Das Gegenteil ist das Ziel. Was ich aufbaue, gehört Ihnen: dokumentierte Datenherkunft, eingewiesene Kollegen, keine Konstruktion, die nur ich bedienen kann. Wenn Sie mich danach nicht wieder brauchen, war das Projekt erfolgreich.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.6.q">Sie sind eine Person. Was, wenn Sie ausfallen?</span></summary>
+          <p data-i18n="faq.6.a">Der Umfang ist bewusst so geschnitten, dass ein Ausfall Ihren Betrieb nicht aufhält: klar abgegrenzte Mandate, feste Endtermine, keine Aufgaben auf dem kritischen Pfad. Die Dokumentation entsteht laufend und nicht erst am Schluss, der Stand ist also jederzeit übergabefähig.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.7.q">Für welche Betriebsgrößen lohnt sich das?</span></summary>
+          <p data-i18n="faq.7.a">Entscheidend ist nicht die Mitarbeiterzahl, sondern ob Ihre Daten bereits in SAP, PLM oder Skywise liegen und mehrere Personen regelmäßig denselben Stand brauchen. Das trifft auf einen Bereich beim Hersteller genauso zu wie auf einen Zulieferer mit achtzig Beschäftigten.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.8.q">In welcher Vertragsform arbeiten Sie?</span></summary>
+          <p data-i18n="faq.8.a">Als Werkvertrag mit klar abgegrenztem Leistungsumfang und vereinbartem Ergebnis. Arbeitnehmerüberlassung und Personalvermittlung biete ich nicht an. Ich übernehme auch keine Mandate, die im Wettbewerb zu einem laufenden Projekt stehen. Was ich bei einem Kunden sehe, bleibt dort.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq.9.q">Warum sind Sie nicht mehr bei Airbus?</span></summary>
+          <p data-i18n="faq.9.a">Nach 31 Jahren wollte ich dieselben Themen projektbezogen bearbeiten statt in einer festen Rolle. Anlauf, Änderungen und Auswertungen sind Aufgaben, die punktuell Erfahrung brauchen und nicht dauerhaft eine Stelle. Meine Verpflichtungen aus dieser Zeit gelten unverändert weiter, und ich arbeite nicht gegen ehemalige Kollegen.</p>
+        </details>
       </div>
     </div>
   </section>
