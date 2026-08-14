@@ -435,6 +435,7 @@ p { margin: 0; }
   border: 1px solid var(--line);
 }
 .media img { width: 100%; height: 100%; object-fit: cover; }
+.hero-media { --ratio: 3 / 4; }
 .media-empty {
   position: absolute;
   inset: 0;
@@ -970,7 +971,7 @@ p { margin: 0; }
 
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
-  .hero .media { max-width: 22rem; --ratio: 1 / 1; }
+  .hero .media { max-width: 22rem; }
   .profile-grid, .contact-grid, .faq-layout { grid-template-columns: 1fr; }
   .faq-media { position: static; order: -1; max-width: 32rem; }
   .audience-panel { grid-template-columns: 1fr; }
