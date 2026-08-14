@@ -59,6 +59,10 @@ window.SITE_I18N = {
     de: 'Gefräste Aluminiumteile auf einer technischen Zeichnung mit Bemaßung',
     en: 'Machined aluminium parts resting on a dimensioned technical drawing'
   },
+  'img.faq.alt': {
+    de: 'Arnold Jedich bei der Arbeit im Büro',
+    en: 'Arnold Jedich working in an office'
+  },
   'img.engine.alt': {
     de: 'Triebwerksgondel mit gezackter Austrittskante, Nahaufnahme',
     en: 'Engine nacelle with serrated trailing edge, close-up'

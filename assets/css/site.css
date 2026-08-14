@@ -761,7 +761,20 @@ p { margin: 0; }
 /* --- Haeufige Fragen ------------------------------------------------------
    Aufklappliste aus <details>. Kein JavaScript noetig, funktioniert auch
    dann, wenn Skripte blockiert sind, und laesst sich ausdrucken.         */
+.faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(17rem, 0.58fr);
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: start;
+}
 .faq-list { border-top: 1px solid var(--line-strong); max-width: 52rem; }
+.faq-layout .faq-list { max-width: none; }
+.faq-media {
+  --ratio: 4 / 5;
+  position: sticky;
+  top: 7rem;
+}
+.faq-media img { object-position: center; }
 .faq-item { border-bottom: 1px solid var(--line); }
 .faq-item summary {
   display: flex;
@@ -958,7 +971,8 @@ p { margin: 0; }
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero .media { max-width: 22rem; --ratio: 1 / 1; }
-  .profile-grid, .contact-grid { grid-template-columns: 1fr; }
+  .profile-grid, .contact-grid, .faq-layout { grid-template-columns: 1fr; }
+  .faq-media { position: static; order: -1; max-width: 32rem; }
   .audience-panel { grid-template-columns: 1fr; }
   .audience-media { width: 100%; height: 18rem; min-height: 18rem; aspect-ratio: auto; }
   .challenge { grid-template-columns: 1fr; gap: 0.85rem; }
