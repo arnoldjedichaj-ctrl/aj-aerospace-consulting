@@ -600,6 +600,22 @@ p { margin: 0; }
 }
 .service:not(.service--lead) h3 { margin-top: 0; }
 .service:not(.service--lead) p { max-width: 46ch; margin-top: 0.75rem; }
+.services-more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2.5rem, 7vw, 7rem);
+  padding-top: clamp(1.25rem, 2.5vw, 1.75rem);
+  border-top: 1px solid var(--line);
+}
+.services-more-label {
+  color: var(--fg-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.services-more p { max-width: 46ch; margin: 0; color: var(--fg-2); font-size: 0.9688rem; }
+.services-more strong { color: var(--fg); font-weight: 600; }
 
 /* --- Vorgehen: horizontale Abfolge --------------------------------------- */
 .steps {
@@ -983,6 +999,7 @@ p { margin: 0; }
   .service--lead { grid-column: 1; }
   .service:nth-child(n) { border-top: 1px solid var(--line); }
   .service--lead { border-top: 0; }
+  .services-more { grid-template-columns: 1fr; row-gap: 0.5rem; }
   .toolset { grid-template-columns: 1fr; }
   .toolset-group + .toolset-group {
     border-left: 0;

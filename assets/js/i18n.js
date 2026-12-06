@@ -236,6 +236,11 @@ window.SITE_I18N = {
     en: 'Automated reporting|Data reconciliation|Small applications'
   },
 
+  'services.more.label': { de: 'Weitere Einsatzfelder', en: 'Further areas' },
+  'services.more.1': {
+    de: '<strong>Make-or-Buy-Entscheidungen.</strong> Ob ein Umfang selbst gefertigt oder eingekauft wird, entscheidet sich selten an der Stückkalkulation allein. Ich bringe die Fertigungssicht mit an den Tisch, bevor die Entscheidung fällt.',
+    en: '<strong>Make-or-buy decisions.</strong> Whether a work package is made in house or bought is rarely decided by unit cost alone. I bring the manufacturing view to the table before the decision is made.'
+  },
   'services.primary.label': {
     de: 'Ihr konkreter Nutzen',
     en: 'Your concrete outcome'
@@ -362,8 +367,8 @@ window.SITE_I18N = {
   },
   'tools.1.title': { de: 'Daten, Planung und Fertigung', en: 'Data, planning and manufacturing' },
   'tools.1.items': {
-    de: 'Skywise|SAP|PLM und Arbeitsplanung|Fertigungssteuerung|Disposition Montage|REFA-Grundausbildung',
-    en: 'Skywise|SAP|PLM and routing|Production control|Assembly scheduling|REFA foundation training'
+    de: 'Skywise|SAP|PLM und Arbeitsplanung|Google Apps Script|Fertigungssteuerung|Disposition Montage|REFA-Grundausbildung',
+    en: 'Skywise|SAP|PLM and routing|Google Apps Script|Production control|Assembly scheduling|REFA foundation training'
   },
   'tools.2.title': { de: 'Konfiguration und Qualität', en: 'Configuration and quality' },
   'tools.2.items': {
