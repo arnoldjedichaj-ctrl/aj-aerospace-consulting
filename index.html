@@ -327,83 +327,107 @@
       <div class="section-head reveal">
         <span class="eyebrow" data-i18n="flow.eyebrow">Beispiel</span>
         <h2 data-i18n="flow.title">Wie eine Automatisierung im Alltag aussieht</h2>
-        <p data-i18n="flow.lead">Ein Bauteil bekommt im PLM einen neuen Modellstand. Die Bestellung in SAP läuft noch auf dem alten. Ohne Abgleich fällt das oft erst beim Wareneingang auf, mit Abgleich am nächsten Morgen.</p>
+        <p data-i18n="flow.lead">Im PLM wird ein Bauteil durch ein Nachfolgebauteil ersetzt, gültig ab einem bestimmten Fertigungslos. In SAP stehen noch offene Bestellungen für das alte Teil, für das neue gibt es noch keinen Bedarf. Ohne Abgleich fällt das oft erst in der Montage auf, mit Abgleich am nächsten Morgen.</p>
       </div>
 
       <figure class="flow-figure reveal">
         <div class="flow s1 s2 s3 s4 s5 s6 s7" data-stage="7">
+          <div class="flow-progress" aria-hidden="true">
+            <span class="flow-clock">06:03</span>
+            <span class="flow-track"><i></i></span>
+          </div>
+
           <div class="flow-col flow-src">
             <span class="flow-col-label" data-i18n="flow.col.src">Woher die Daten kommen</span>
             <article class="flow-card">
               <span class="flow-tag">PLM</span>
-              <h3 data-i18n="flow.src.1.title">Modellstand und Freigaben</h3>
-              <p data-i18n="flow.src.1.body">Welche Revision eines Bauteils gilt, seit wann und durch welche Änderung.</p>
+              <h3 data-i18n="flow.src.1.title">Nachfolge und Einsatzpunkt</h3>
+              <p data-i18n="flow.src.1.body">Welches Bauteil ersetzt wird, durch welches und ab welchem Fertigungslos.</p>
+              <span class="flow-load" aria-hidden="true"></span>
             </article>
             <article class="flow-card">
               <span class="flow-tag">SAP</span>
-              <h3 data-i18n="flow.src.2.title">Bestellungen und Aufträge</h3>
-              <p data-i18n="flow.src.2.body">Auf welchen Stand beim Lieferanten bestellt wurde und wann geliefert wird.</p>
+              <h3 data-i18n="flow.src.2.title">Bestellungen und Bedarfe</h3>
+              <p data-i18n="flow.src.2.body">Was beim Lieferanten offen ist und für welche Teile ein Bedarf angelegt ist.</p>
+              <span class="flow-load" aria-hidden="true"></span>
             </article>
           </div>
 
-          <div class="flow-link flow-link--in" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="flow-link flow-link--in" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
           <div class="flow-col flow-proc">
             <span class="flow-col-label" data-i18n="flow.col.proc">Wie sie verarbeitet werden</span>
             <ol class="flow-steps">
               <li data-s="1" data-i18n="flow.step.1">Einsammeln</li>
-              <li data-s="2" data-i18n="flow.step.2">Vereinheitlichen</li>
+              <li data-s="2" data-i18n="flow.step.2">Übersetzen</li>
               <li data-s="3" data-i18n="flow.step.3">Verknüpfen</li>
               <li data-s="4" data-i18n="flow.step.4">Prüfen</li>
             </ol>
-            <table class="flow-table">
-              <colgroup><col class="c-part"><col class="c-rev"><col class="c-rev"><col class="c-st"></colgroup>
-              <thead>
-                <tr><th data-i18n="flow.th.part">Bauteil</th><th>PLM</th><th>SAP</th><th data-i18n="flow.th.status">Status</th></tr>
-              </thead>
-              <tbody>
-                <tr class="r-ok"><td data-i18n="flow.part.1">Halter</td><td><span class="raw">Rev. C</span><span class="norm">C</span></td><td><span class="raw">03</span><span class="norm">C</span></td><td><span class="st" data-i18n="flow.st.ok">passt</span></td></tr>
-                <tr class="r-warn"><td data-i18n="flow.part.2">Winkel</td><td><span class="raw">rev_c</span><span class="norm">C</span></td><td><span class="raw">02</span><span class="norm">B</span></td><td><span class="st" data-i18n="flow.st.warn">Warnung</span></td></tr>
-                <tr class="r-watch"><td data-i18n="flow.part.3">Abdeckung</td><td><span class="raw">B*</span><span class="norm">B</span></td><td><span class="raw">Rev-B</span><span class="norm">B</span></td><td><span class="st" data-i18n="flow.st.watch">Änderung offen</span></td></tr>
-              </tbody>
-            </table>
+            <div class="flow-tablewrap">
+              <span class="flow-pair" aria-hidden="true"></span>
+              <span class="flow-scan" aria-hidden="true"></span>
+              <table class="flow-table">
+                <colgroup><col class="c-part"><col class="c-plm"><col class="c-sap"><col class="c-st"></colgroup>
+                <thead>
+                  <tr><th data-i18n="flow.th.part">Bauteil</th><th>PLM</th><th>SAP</th><th data-i18n="flow.th.status">Status</th></tr>
+                </thead>
+                <tbody>
+                  <tr class="r-ok"><td><b>H-310</b><small data-i18n="flow.part.1">Halter</small></td><td><span class="raw">REL</span><span class="norm" data-i18n="flow.plm.1">gültig</span></td><td><span class="raw">OB 12 ST</span><span class="norm" data-i18n="flow.sap.1">12 bestellt</span></td><td><span class="st" data-i18n="flow.st.1">passt</span></td></tr>
+                  <tr class="r-warn"><td><b>W-100</b><small data-i18n="flow.part.2">Winkel</small></td><td><span class="raw">SUPS&gt;W-200</span><span class="norm" data-i18n="flow.plm.2">ersetzt ab Los 12</span></td><td><span class="raw">OB 40 ST</span><span class="norm" data-i18n="flow.sap.2">40 offen</span></td><td><span class="st" data-i18n="flow.st.2">Warnung</span></td></tr>
+                  <tr class="r-trig"><td><b>W-200</b><small data-i18n="flow.part.3">Winkel, neu</small></td><td><span class="raw">REL L12</span><span class="norm" data-i18n="flow.plm.3">neu ab Los 12</span></td><td><span class="raw">n/a</span><span class="norm" data-i18n="flow.sap.3">kein Bedarf</span></td><td><span class="st" data-i18n="flow.st.3">Trigger</span></td></tr>
+                </tbody>
+              </table>
+            </div>
             <div class="flow-rule">
-              <span class="flow-col-label" data-i18n="flow.rule.label">Regel</span>
-              <p data-i18n="flow.rule.body">Bestellter Stand ungleich freigegebener Stand: Warnung an den Einkauf und Folgeaufgabe mit Frist.</p>
-              <p class="flow-log" data-i18n="flow.log">Lauf heute 06:00 · 3 Bauteile geprüft · 1 Abweichung</p>
+              <span class="flow-col-label" data-i18n="flow.rule.label">Regeln</span>
+              <ol>
+                <li data-i18n="flow.rule.1">Altteil ersetzt und noch Bestellungen offen: Warnung an den Einkauf.</li>
+                <li data-i18n="flow.rule.2">Nachfolger freigegeben, aber kein Bedarf in SAP: Folgeaufgaben anlegen.</li>
+              </ol>
+              <p class="flow-log" data-i18n="flow.log">Lauf 06:00 · 3 Bauteile geprüft · 1 Warnung · 1 Trigger</p>
             </div>
           </div>
 
-          <div class="flow-link flow-link--out" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="flow-link flow-link--out" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
           <div class="flow-col flow-use">
             <span class="flow-col-label" data-i18n="flow.col.use">Wie sie genutzt werden</span>
             <article class="flow-card flow-card--model">
               <span class="flow-tag">MBD</span>
-              <h3 data-i18n="flow.use.1.title">Status direkt am Modell</h3>
-              <p data-i18n="flow.use.1.body">Jedes Bauteil zeigt in der MBD-Lösung, ob Modell und Bestellung zusammenpassen.</p>
-              <ul class="flow-parts">
-                <li class="p-ok" data-i18n="flow.part.1">Halter</li>
-                <li class="p-warn" data-i18n="flow.part.2">Winkel</li>
-                <li class="p-watch" data-i18n="flow.part.3">Abdeckung</li>
-              </ul>
+              <h3 data-i18n="flow.use.1.title">Wechsel direkt am Modell</h3>
+              <p data-i18n="flow.use.1.body">In der MBD-Lösung sieht jeder, welches Teil ab welchem Los verbaut wird.</p>
+              <svg class="mbd" viewBox="0 0 260 112" aria-hidden="true" focusable="false">
+                <line class="mbd-skin" x1="8" y1="88" x2="252" y2="88"/>
+                <g class="mbd-rivets"><circle cx="28" cy="88" r="2"/><circle cx="104" cy="88" r="2"/><circle cx="118" cy="88" r="2"/><circle cx="206" cy="88" r="2"/><circle cx="232" cy="88" r="2"/></g>
+                <g class="mbd-part mbd-keep"><path d="M50 88 V54 H84"/><text x="50" y="106">H-310</text></g>
+                <g class="mbd-part mbd-old"><path d="M140 88 V52 H174"/><text x="140" y="106">W-100</text></g>
+                <g class="mbd-part mbd-new"><path d="M140 88 V42 H184 M140 64 L162 88"/><text x="140" y="106">W-200</text></g>
+                <g class="mbd-note"><path class="mbd-leader" d="M184 42 L204 22 H252"/><text x="252" y="16" text-anchor="end" data-i18n="flow.mbd.note">ab Los 12</text></g>
+              </svg>
             </article>
             <article class="flow-card flow-card--warn">
-              <span class="flow-tag" data-i18n="flow.use.2.tag">Warnung</span>
+              <div class="flow-card-head">
+                <span class="flow-tag" data-i18n="flow.use.2.tag">Warnung</span>
+                <svg class="flow-bell" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>
+              </div>
               <h3 data-i18n="flow.use.2.title">Hinweis an den Einkauf</h3>
-              <p data-i18n="flow.use.2.body">Winkel: Bestellt ist Stand B, freigegeben ist Stand C.</p>
+              <p data-i18n="flow.use.2.body">W-100: 40 Stück offen, ab Los 12 nicht mehr verbaut. Restmenge mit dem Lieferanten klären.</p>
             </article>
             <article class="flow-card flow-card--trigger">
               <span class="flow-tag" data-i18n="flow.use.3.tag">Trigger</span>
-              <h3 data-i18n="flow.use.3.title">Folgeaufgabe angelegt</h3>
-              <p data-i18n="flow.use.3.body">Lieferant über Stand C informieren. Verantwortlich: Einkauf, Frist fünf Arbeitstage.</p>
+              <h3 data-i18n="flow.use.3.title">Folgeaufgaben angelegt</h3>
+              <ul class="flow-checks">
+                <li><span class="box" aria-hidden="true"></span><span data-i18n="flow.use.3.c1">Bedarf für W-200 anlegen</span></li>
+                <li><span class="box" aria-hidden="true"></span><span data-i18n="flow.use.3.c2">Lieferant für W-200 anfragen</span></li>
+                <li><span class="box" aria-hidden="true"></span><span data-i18n="flow.use.3.c3">Verantwortlich: Einkauf, Frist fünf Tage</span></li>
+              </ul>
             </article>
           </div>
         </div>
 
         <figcaption class="flow-bar">
           <button class="flow-play" type="button" hidden data-i18n="flow.pause">Anhalten</button>
-          <p class="flow-cap" data-i18n="flow.cap.7">Der Trigger legt die Folgeaufgabe an. Niemand musste zwei Listen vergleichen.</p>
+          <p class="flow-cap" data-i18n="flow.cap.7">Der Trigger legt die Folgeaufgaben für das Nachfolgebauteil an. Niemand musste zwei Listen vergleichen.</p>
         </figcaption>
         <p class="flow-note" data-i18n="flow.note">Vereinfachtes Beispiel mit erfundenen Daten. Gebaut wird mit Werkzeugen, die bei Ihnen bereits freigegeben sind.</p>
       </figure>

@@ -250,8 +250,8 @@ window.SITE_I18N = {
     en: 'What automation looks like in daily work'
   },
   'flow.lead': {
-    de: 'Ein Bauteil bekommt im PLM einen neuen Modellstand. Die Bestellung in SAP läuft noch auf dem alten. Ohne Abgleich fällt das oft erst beim Wareneingang auf, mit Abgleich am nächsten Morgen.',
-    en: 'A part receives a new model revision in PLM. The purchase order in SAP still refers to the old one. Without a check, this often surfaces at goods receipt. With one, it surfaces the next morning.'
+    de: 'Im PLM wird ein Bauteil durch ein Nachfolgebauteil ersetzt, gültig ab einem bestimmten Fertigungslos. In SAP stehen noch offene Bestellungen für das alte Teil, für das neue gibt es noch keinen Bedarf. Ohne Abgleich fällt das oft erst in der Montage auf, mit Abgleich am nächsten Morgen.',
+    en: 'In PLM, a part is replaced by a successor part, effective from a given production lot. SAP still holds open orders for the old part, and there is no demand yet for the new one. Without a check, this often surfaces on the assembly line. With one, it surfaces the next morning.'
   },
   'flow.col.src': {
     de: 'Woher die Daten kommen',
@@ -266,28 +266,28 @@ window.SITE_I18N = {
     en: 'How it is used'
   },
   'flow.src.1.title': {
-    de: 'Modellstand und Freigaben',
-    en: 'Model revision and releases'
+    de: 'Nachfolge und Einsatzpunkt',
+    en: 'Succession and effectivity'
   },
   'flow.src.1.body': {
-    de: 'Welche Revision eines Bauteils gilt, seit wann und durch welche Änderung.',
-    en: 'Which revision of a part is valid, since when and through which change.'
+    de: 'Welches Bauteil ersetzt wird, durch welches und ab welchem Fertigungslos.',
+    en: 'Which part is replaced, by which, and from which production lot.'
   },
   'flow.src.2.title': {
-    de: 'Bestellungen und Aufträge',
-    en: 'Purchase and work orders'
+    de: 'Bestellungen und Bedarfe',
+    en: 'Orders and demand'
   },
   'flow.src.2.body': {
-    de: 'Auf welchen Stand beim Lieferanten bestellt wurde und wann geliefert wird.',
-    en: 'Which revision was ordered from the supplier and when it will be delivered.'
+    de: 'Was beim Lieferanten offen ist und für welche Teile ein Bedarf angelegt ist.',
+    en: 'What is open with the supplier and which parts have demand created.'
   },
   'flow.step.1': {
     de: 'Einsammeln',
     en: 'Collect'
   },
   'flow.step.2': {
-    de: 'Vereinheitlichen',
-    en: 'Normalise'
+    de: 'Übersetzen',
+    en: 'Translate'
   },
   'flow.step.3': {
     de: 'Verknüpfen',
@@ -314,28 +314,72 @@ window.SITE_I18N = {
     en: 'Angle'
   },
   'flow.part.3': {
-    de: 'Abdeckung',
-    en: 'Cover'
+    de: 'Winkel, neu',
+    en: 'Angle, new'
   },
-  'flow.st.ok': {
+  'flow.plm.1': {
+    de: 'gültig',
+    en: 'valid'
+  },
+  'flow.plm.2': {
+    de: 'ersetzt ab Los 12',
+    en: 'replaced from lot 12'
+  },
+  'flow.plm.3': {
+    de: 'neu ab Los 12',
+    en: 'new from lot 12'
+  },
+  'flow.sap.1': {
+    de: '12 bestellt',
+    en: '12 ordered'
+  },
+  'flow.sap.2': {
+    de: '40 offen',
+    en: '40 open'
+  },
+  'flow.sap.3': {
+    de: 'kein Bedarf',
+    en: 'no demand'
+  },
+  'flow.st.1': {
     de: 'passt',
     en: 'match'
   },
-  'flow.st.warn': {
+  'flow.st.2': {
     de: 'Warnung',
-    en: 'warning'
+    en: 'Warning'
   },
-  'flow.st.watch': {
-    de: 'Änderung offen',
-    en: 'change pending'
+  'flow.st.3': {
+    de: 'Trigger',
+    en: 'Trigger'
+  },
+  'flow.rule.label': {
+    de: 'Regeln',
+    en: 'Rules'
+  },
+  'flow.rule.1': {
+    de: 'Altteil ersetzt und noch Bestellungen offen: Warnung an den Einkauf.',
+    en: 'Old part replaced and orders still open: alert to purchasing.'
+  },
+  'flow.rule.2': {
+    de: 'Nachfolger freigegeben, aber kein Bedarf in SAP: Folgeaufgaben anlegen.',
+    en: 'Successor released but no demand in SAP: create follow-up tasks.'
+  },
+  'flow.log': {
+    de: 'Lauf 06:00 · 3 Bauteile geprüft · 1 Warnung · 1 Trigger',
+    en: 'Run 06:00 · 3 parts checked · 1 warning · 1 trigger'
   },
   'flow.use.1.title': {
-    de: 'Status direkt am Modell',
-    en: 'Status right on the model'
+    de: 'Wechsel direkt am Modell',
+    en: 'Change shown on the model'
   },
   'flow.use.1.body': {
-    de: 'Jedes Bauteil zeigt in der MBD-Lösung, ob Modell und Bestellung zusammenpassen.',
-    en: 'In the MBD solution, every part shows whether model and order match.'
+    de: 'In der MBD-Lösung sieht jeder, welches Teil ab welchem Los verbaut wird.',
+    en: 'In the MBD solution, everyone sees which part is fitted from which lot.'
+  },
+  'flow.mbd.note': {
+    de: 'ab Los 12',
+    en: 'from lot 12'
   },
   'flow.use.2.tag': {
     de: 'Warnung',
@@ -346,20 +390,28 @@ window.SITE_I18N = {
     en: 'Alert to purchasing'
   },
   'flow.use.2.body': {
-    de: 'Winkel: Bestellt ist Stand B, freigegeben ist Stand C.',
-    en: 'Angle: revision B is on order, revision C is released.'
+    de: 'W-100: 40 Stück offen, ab Los 12 nicht mehr verbaut. Restmenge mit dem Lieferanten klären.',
+    en: 'W-100: 40 pieces open, no longer fitted from lot 12. Settle the remaining quantity with the supplier.'
   },
   'flow.use.3.tag': {
     de: 'Trigger',
     en: 'Trigger'
   },
   'flow.use.3.title': {
-    de: 'Folgeaufgabe angelegt',
-    en: 'Follow-up task created'
+    de: 'Folgeaufgaben angelegt',
+    en: 'Follow-up tasks created'
   },
-  'flow.use.3.body': {
-    de: 'Lieferant über Stand C informieren. Verantwortlich: Einkauf, Frist fünf Arbeitstage.',
-    en: 'Inform the supplier about revision C. Owner: purchasing, due in five working days.'
+  'flow.use.3.c1': {
+    de: 'Bedarf für W-200 anlegen',
+    en: 'Create demand for W-200'
+  },
+  'flow.use.3.c2': {
+    de: 'Lieferant für W-200 anfragen',
+    en: 'Request quote for W-200'
+  },
+  'flow.use.3.c3': {
+    de: 'Verantwortlich: Einkauf, Frist fünf Tage',
+    en: 'Owner: purchasing, due in five days'
   },
   'flow.cap.0': {
     de: 'Jeden Morgen um sechs startet der Abgleich, bevor das Team anfängt.',
@@ -370,40 +422,28 @@ window.SITE_I18N = {
     en: 'The exports from PLM and SAP are collected.'
   },
   'flow.cap.2': {
-    de: 'Schreibweisen werden vereinheitlicht: Aus „rev_c“, „Rev. C“ und „03“ wird überall C.',
-    en: 'Notations are normalised: “rev_c”, “Rev. C” and “03” all become C.'
+    de: 'Kürzel und Codes aus beiden Systemen werden in einheitliche, lesbare Angaben übersetzt.',
+    en: 'Codes and abbreviations from both systems are translated into uniform, readable values.'
   },
   'flow.cap.3': {
-    de: 'Modellstand und Bestellung werden über das Bauteil miteinander verknüpft.',
-    en: 'Model revision and order are linked through the part.'
+    de: 'Das PLM kennt die Nachfolge: W-100 wird ab Los 12 durch W-200 ersetzt. Beide werden verknüpft.',
+    en: 'PLM knows the succession: W-100 is replaced by W-200 from lot 12. Both are linked.'
   },
   'flow.cap.4': {
-    de: 'Die Regel prüft: Passt der bestellte Stand zum freigegebenen Modell?',
-    en: 'The rule checks: does the ordered revision match the released model?'
+    de: 'Die Regeln prüfen: Ist für das alte Teil noch etwas offen? Ist für das neue schon ein Bedarf da?',
+    en: 'The rules check: is anything still open for the old part? Is there demand for the new one yet?'
   },
   'flow.cap.5': {
-    de: 'Das Ergebnis erscheint direkt am Modell in der MBD-Lösung.',
-    en: 'The result appears right on the model in the MBD solution.'
+    de: 'Am Modell in der MBD-Lösung ist der Wechsel sofort sichtbar.',
+    en: 'The change is immediately visible on the model in the MBD solution.'
   },
   'flow.cap.6': {
-    de: 'Nur die Abweichung erzeugt eine Warnung. Die anderen Bauteile bleiben still.',
-    en: 'Only the deviation raises a warning. The other parts stay quiet.'
+    de: 'Der Einkauf bekommt eine Warnung zur offenen Restmenge des alten Teils.',
+    en: 'Purchasing receives an alert about the open quantity of the old part.'
   },
   'flow.cap.7': {
-    de: 'Der Trigger legt die Folgeaufgabe an. Niemand musste zwei Listen vergleichen.',
-    en: 'The trigger creates the follow-up task. Nobody had to compare two lists.'
-  },
-  'flow.rule.label': {
-    de: 'Regel',
-    en: 'Rule'
-  },
-  'flow.rule.body': {
-    de: 'Bestellter Stand ungleich freigegebener Stand: Warnung an den Einkauf und Folgeaufgabe mit Frist.',
-    en: 'Ordered revision differs from released revision: alert to purchasing and a follow-up task with a due date.'
-  },
-  'flow.log': {
-    de: 'Lauf heute 06:00 · 3 Bauteile geprüft · 1 Abweichung',
-    en: 'Run today 06:00 · 3 parts checked · 1 deviation'
+    de: 'Der Trigger legt die Folgeaufgaben für das Nachfolgebauteil an. Niemand musste zwei Listen vergleichen.',
+    en: 'The trigger creates the follow-up tasks for the successor part. Nobody had to compare two lists.'
   },
   'flow.play': {
     de: 'Abspielen',

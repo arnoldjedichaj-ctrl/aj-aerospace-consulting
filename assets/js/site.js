@@ -299,11 +299,16 @@
   if (!flow) return;
   var btn = document.querySelector('.flow-play');
   var cap = document.querySelector('.flow-cap');
+  var uhr = flow.querySelector('.flow-clock');
+  var balken = flow.querySelector('.flow-track i');
+  var tabelle = flow.querySelector('.flow-tablewrap');
+  var klammer = flow.querySelector('.flow-pair');
   var steps = flow.querySelectorAll('.flow-steps li');
   var DICT = window.SITE_I18N || {};
   var LAST = 7;
-  var DAUER = [2000, 2200, 2800, 2400, 2800, 2600, 2600, 4800];
-  var stage = LAST, timer = null, sichtbar = false;
+  var DAUER = [2400, 2900, 3200, 3000, 3900, 3600, 3000, 6000];
+  var ZEIT = ['06:00', '06:00', '06:01', '06:01', '06:02', '06:02', '06:03', '06:03'];
+  var stage = LAST, timer = null, sichtbar = false, effekte = [];
   var ruhig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var spielt = !ruhig;
 
@@ -319,7 +324,59 @@
     btn.setAttribute('data-i18n', spielt ? 'flow.pause' : 'flow.play');
     btn.setAttribute('aria-pressed', String(!spielt));
   }
-  function setze(n) {
+  function effekteStoppen() {
+    effekte.forEach(function (f) {
+      clearTimeout(f.t); clearInterval(f.i); cancelAnimationFrame(f.r);
+    });
+    effekte = [];
+    flow.querySelectorAll('.norm, .flow-log').forEach(function (el) {
+      var v = tx(el.getAttribute('data-i18n'));
+      if (v) el.textContent = v;
+    });
+  }
+  // Zeichen wirbeln, bis der lesbare Wert dasteht
+  function wirbeln(el) {
+    var ziel = tx(el.getAttribute('data-i18n')) || el.textContent;
+    var Z = 'ABCDEFGHKLMNPRSTUVWXZ0123456789<>-_';
+    var f = {}, start = null;
+    function schritt(jetzt) {
+      if (start === null) start = jetzt;
+      var p = Math.min(1, (jetzt - start) / 900);
+      var n = Math.floor(ziel.length * p), aus = ziel.slice(0, n);
+      for (var i = n; i < ziel.length; i++) aus += ziel[i] === ' ' ? ' ' : Z.charAt(Math.random() * Z.length | 0);
+      el.textContent = aus;
+      if (p < 1) f.r = requestAnimationFrame(schritt);
+    }
+    f.r = requestAnimationFrame(schritt);
+    // Falls der Tab im Hintergrund liegt, steht der Wert trotzdem
+    f.t = setTimeout(function () { cancelAnimationFrame(f.r); el.textContent = ziel; }, 1100);
+    effekte.push(f);
+  }
+  // Protokollzeile wird getippt
+  function tippen(el, verzug) {
+    var ziel = tx(el.getAttribute('data-i18n')) || el.textContent;
+    var f = {};
+    el.textContent = '';
+    f.t = setTimeout(function () {
+      var n = 0;
+      f.i = setInterval(function () {
+        n++;
+        el.textContent = ziel.slice(0, n);
+        if (n >= ziel.length) clearInterval(f.i);
+      }, 28);
+    }, verzug);
+    effekte.push(f);
+  }
+  function klammerLage() {
+    var a = flow.querySelector('.r-warn'), b = flow.querySelector('.r-trig');
+    if (!a || !b || !klammer) return;
+    var w = tabelle.getBoundingClientRect(), ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+    var oben = ra.top + ra.height / 2 - w.top, unten = rb.top + rb.height / 2 - w.top;
+    klammer.style.top = oben + 'px';
+    klammer.style.height = Math.max(0, unten - oben) + 'px';
+  }
+  function setze(n, mitEffekt) {
+    effekteStoppen();
     stage = n;
     flow.setAttribute('data-stage', String(n));
     for (var i = 1; i <= LAST; i++) flow.classList.toggle('s' + i, i <= n);
@@ -328,13 +385,20 @@
       li.classList.toggle('is-active', s === n);
       li.classList.toggle('is-done', s < n);
     });
+    balken.style.width = (n / LAST * 100) + '%';
+    uhr.textContent = ZEIT[n];
+    klammerLage();
     texte();
+    if (mitEffekt && !ruhig) {
+      if (n === 2) flow.querySelectorAll('.norm').forEach(wirbeln);
+      if (n === 4) tippen(flow.querySelector('.flow-log'), 1500);
+    }
   }
   function weiter() {
     clearTimeout(timer);
     if (!spielt || !sichtbar || document.hidden) return;
     timer = setTimeout(function () {
-      setze(stage >= LAST ? 0 : stage + 1);
+      setze(stage >= LAST ? 0 : stage + 1, true);
       weiter();
     }, DAUER[stage]);
   }
@@ -342,12 +406,12 @@
   btn.hidden = false;
   btn.addEventListener('click', function () {
     spielt = !spielt;
-    if (spielt && stage === LAST) setze(0); else texte();
+    if (spielt && stage === LAST) setze(0, true); else texte();
     weiter();
   });
 
   flow.classList.add('is-instant');
-  setze(ruhig ? LAST : 0);
+  setze(ruhig ? LAST : 0, false);
   void flow.offsetWidth;
   flow.classList.remove('is-instant');
 
@@ -361,6 +425,8 @@
     weiter();
   }
   document.addEventListener('visibilitychange', weiter);
-  // Sprachwechsel: Bildunterschrift und Knopf sofort nachziehen
-  new MutationObserver(texte).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  window.addEventListener('resize', klammerLage);
+  // Sprachwechsel: Texte sofort nachziehen
+  new MutationObserver(function () { effekteStoppen(); texte(); klammerLage(); })
+    .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 })();
