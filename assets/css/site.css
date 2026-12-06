@@ -1089,3 +1089,275 @@ p { margin: 0; }
 @media (max-width: 340px) {
   .brand-logo { width: 6.25rem; }
 }
+
+/* --- Beispiel: animierter Ablauf (PLM + SAP -> MBD) ---------------------
+   Zustaende kommen aus site.js: data-stage = aktueller Schritt,
+   Klassen s1 bis s7 = alle bereits erreichten Schritte. */
+.flow-figure { margin: 0; }
+.flow {
+  --ok: #2e7d50;
+  --warn: #b4530a;
+  --warn-quiet: rgba(180, 83, 10, 0.09);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1.45fr) 44px minmax(0, 1fr);
+  align-items: start;
+  padding-top: clamp(1.5rem, 3vw, 2.25rem);
+  border-top: 1px solid var(--line-strong);
+}
+:root[data-theme='dark'] .flow {
+  --ok: #6cc08f;
+  --warn: #f0a35c;
+  --warn-quiet: rgba(240, 163, 92, 0.12);
+}
+.flow-col { min-width: 0; }
+.flow-col-label {
+  display: block;
+  color: var(--fg-3);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.flow-card {
+  margin-top: 0.75rem;
+  padding: 0.95rem 1.05rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--bg);
+  opacity: 0.4;
+  transition: opacity 0.5s var(--ease), border-color 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}
+.flow-card h3 { margin: 0.5rem 0 0; font-size: 0.9688rem; line-height: 1.3; }
+.flow-card p { margin: 0.35rem 0 0; color: var(--fg-2); font-size: 0.8438rem; line-height: 1.5; }
+.flow-tag {
+  display: inline-block;
+  padding: 0.12rem 0.45rem;
+  border-radius: 2px;
+  background: var(--accent-quiet);
+  color: var(--accent);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Quellen leuchten beim Einsammeln auf und bleiben danach sichtbar */
+.flow.s1 .flow-src .flow-card { opacity: 1; }
+.flow[data-stage='1'] .flow-src .flow-card { border-color: var(--accent); box-shadow: var(--shadow); }
+
+/* Verbindungen: Punkte laufen nur im jeweiligen Schritt */
+.flow-link { position: relative; align-self: stretch; min-height: 2.5rem; }
+.flow-link::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  right: 8px;
+  height: 1px;
+  background: var(--line-strong);
+}
+.flow-link::after {
+  content: '';
+  position: absolute;
+  top: calc(50% - 4px);
+  right: 8px;
+  width: 7px;
+  height: 7px;
+  border-top: 1px solid var(--line-strong);
+  border-right: 1px solid var(--line-strong);
+  transform: rotate(45deg);
+}
+.flow-link i {
+  position: absolute;
+  top: calc(50% - 3px);
+  left: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0;
+}
+.flow[data-stage='1'] .flow-link--in i,
+.flow[data-stage='5'] .flow-link--out i { animation: flow-x 1.2s linear infinite; }
+.flow-link i:nth-child(2) { animation-delay: 0.4s !important; }
+.flow-link i:nth-child(3) { animation-delay: 0.8s !important; }
+@keyframes flow-x {
+  0% { opacity: 0; transform: translateX(0); }
+  20%, 75% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(22px); }
+}
+@keyframes flow-y {
+  0% { opacity: 0; transform: translateY(0); }
+  20%, 75% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(26px); }
+}
+
+/* Verarbeitungsschritte */
+.flow-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: flowstep;
+}
+.flow-steps li {
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--fg-3);
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: background-color 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+.flow-steps li::before { counter-increment: flowstep; content: counter(flowstep) ' '; opacity: 0.7; }
+.flow-steps li.is-done { border-color: var(--accent); color: var(--fg-2); }
+.flow-steps li.is-active { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+
+/* Tabelle im Prozess */
+.flow-table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+.flow-table { table-layout: fixed; }
+.flow-table .c-part { width: 30%; }
+.flow-table .c-rev { width: 17%; }
+.flow-table .c-st { width: 36%; }
+.flow-table th {
+  padding: 0.45rem 0.5rem;
+  border-bottom: 1px solid var(--line-strong);
+  color: var(--fg-3);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-align: left;
+  text-transform: uppercase;
+}
+.flow-table td {
+  padding: 0.55rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+  transition: background-color 0.5s var(--ease);
+}
+.flow-table tbody tr { opacity: 0; transform: translateY(4px); transition: opacity 0.45s var(--ease), transform 0.45s var(--ease); }
+.flow.s1 .flow-table tbody tr { opacity: 1; transform: none; }
+.flow-table tbody tr:nth-child(2) { transition-delay: 0.15s; }
+.flow-table tbody tr:nth-child(3) { transition-delay: 0.3s; }
+.flow-table .raw { color: var(--fg-3); font-family: ui-monospace, Consolas, 'Courier New', monospace; font-size: 0.75rem; }
+.flow-table .norm { display: none; font-weight: 600; }
+.flow.s2 .flow-table .raw { display: none; }
+.flow.s2 .flow-table .norm { display: inline; }
+.flow[data-stage='2'] .flow-table .norm { animation: flow-flash 1s var(--ease); }
+@keyframes flow-flash { from { background: var(--accent-quiet); } to { background: transparent; } }
+.flow[data-stage='3'] .flow-table td:nth-child(2),
+.flow[data-stage='3'] .flow-table td:nth-child(3) { background: var(--accent-quiet); }
+.flow-table .st { opacity: 0; transition: opacity 0.4s var(--ease); white-space: nowrap; }
+.flow.s4 .flow-table .st { opacity: 1; }
+.flow-table .st::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 0.4rem;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: 0.05em;
+}
+.r-ok .st { color: var(--ok); }
+.r-warn .st { color: var(--warn); font-weight: 700; }
+.r-watch .st { color: var(--fg-2); }
+.flow.s4 .r-warn td { background: var(--warn-quiet); }
+
+/* Nutzung: Karten nacheinander */
+.flow.s5 .flow-use .flow-card--model,
+.flow.s6 .flow-use .flow-card--warn,
+.flow.s7 .flow-use .flow-card--trigger { opacity: 1; }
+.flow[data-stage='5'] .flow-card--model { border-color: var(--accent); box-shadow: var(--shadow); }
+.flow.s6 .flow-card--warn { border-color: var(--warn); }
+.flow.s6 .flow-card--warn .flow-tag { background: var(--warn-quiet); color: var(--warn); }
+.flow[data-stage='6'] .flow-card--warn { box-shadow: var(--shadow); }
+.flow[data-stage='7'] .flow-card--trigger { border-color: var(--accent); box-shadow: var(--shadow); }
+
+.flow-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin: 0.7rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8125rem;
+}
+.flow-parts li::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 0.35rem;
+  border-radius: 50%;
+  background: var(--line-strong);
+  transition: background-color 0.5s var(--ease);
+}
+.flow.s5 .p-ok::before { background: var(--ok); }
+.flow.s5 .p-warn::before { background: var(--warn); }
+.flow.s5 .p-watch::before { background: var(--fg-3); }
+
+/* Leiste unter dem Ablauf */
+.flow-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: clamp(1.25rem, 2.5vw, 1.75rem);
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.flow-play {
+  flex: 0 0 auto;
+  min-width: 6.5rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.flow-play:hover { border-color: var(--accent); color: var(--accent); }
+.flow-play:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.flow-cap { margin: 0; color: var(--fg); font-size: 0.9375rem; min-height: 2.9em; display: flex; align-items: center; }
+.flow-rule {
+  margin-top: 1.25rem;
+  padding: 0.8rem 1rem;
+  border-left: 2px solid var(--line-strong);
+  background: var(--bg-2);
+  opacity: 0.4;
+  transition: opacity 0.5s var(--ease), border-color 0.5s var(--ease);
+}
+.flow-rule p { margin: 0.35rem 0 0; color: var(--fg-2); font-size: 0.8438rem; line-height: 1.5; }
+.flow-rule .flow-log { color: var(--fg-3); font-family: ui-monospace, Consolas, 'Courier New', monospace; font-size: 0.75rem; opacity: 0; transition: opacity 0.5s var(--ease); }
+.flow.s4 .flow-rule { opacity: 1; border-left-color: var(--accent); }
+.flow.s4 .flow-rule .flow-log { opacity: 1; }
+.flow.is-instant, .flow.is-instant * { transition: none !important; }
+.flow-note { margin: 0.6rem 0 0; color: var(--fg-3); font-size: 0.8125rem; }
+
+@media (max-width: 860px) {
+  .flow { grid-template-columns: 1fr; }
+  .flow-link { min-height: 2.75rem; margin-top: 0.75rem; }
+  .flow-link::before { top: 6px; bottom: 6px; left: 50%; right: auto; width: 1px; height: auto; }
+  .flow-link::after { top: auto; bottom: 6px; right: auto; left: calc(50% - 3px); transform: rotate(135deg); }
+  .flow-link i { top: 6px; left: calc(50% - 3px); }
+  .flow[data-stage='1'] .flow-link--in i,
+  .flow[data-stage='5'] .flow-link--out i { animation-name: flow-y; }
+  .flow-bar { align-items: flex-start; flex-direction: column; gap: 0.6rem; }
+  .flow-table .st { white-space: normal; }
+  .flow-table .c-part { width: 28%; }
+  .flow-table .c-rev { width: 14%; }
+  .flow-table .c-st { width: 44%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow *, .flow *::before { animation: none !important; transition: none !important; }
+}

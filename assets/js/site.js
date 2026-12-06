@@ -289,3 +289,78 @@
       });
   });
 })();
+
+/* --- Beispiel-Ablauf: Schritte nacheinander abspielen --------------------
+   Laeuft nur, solange der Abschnitt sichtbar ist. Bei reduzierter Bewegung
+   bleibt der Endzustand stehen und laesst sich per Knopf abspielen. */
+(function () {
+  'use strict';
+  var flow = document.querySelector('.flow');
+  if (!flow) return;
+  var btn = document.querySelector('.flow-play');
+  var cap = document.querySelector('.flow-cap');
+  var steps = flow.querySelectorAll('.flow-steps li');
+  var DICT = window.SITE_I18N || {};
+  var LAST = 7;
+  var DAUER = [2000, 2200, 2800, 2400, 2800, 2600, 2600, 4800];
+  var stage = LAST, timer = null, sichtbar = false;
+  var ruhig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var spielt = !ruhig;
+
+  function tx(key) {
+    var e = DICT[key];
+    if (!e) return '';
+    return document.documentElement.lang === 'en' ? (e.en || e.de) : e.de;
+  }
+  function texte() {
+    cap.textContent = tx('flow.cap.' + stage);
+    cap.setAttribute('data-i18n', 'flow.cap.' + stage);
+    btn.textContent = tx(spielt ? 'flow.pause' : 'flow.play');
+    btn.setAttribute('data-i18n', spielt ? 'flow.pause' : 'flow.play');
+    btn.setAttribute('aria-pressed', String(!spielt));
+  }
+  function setze(n) {
+    stage = n;
+    flow.setAttribute('data-stage', String(n));
+    for (var i = 1; i <= LAST; i++) flow.classList.toggle('s' + i, i <= n);
+    steps.forEach(function (li) {
+      var s = Number(li.getAttribute('data-s'));
+      li.classList.toggle('is-active', s === n);
+      li.classList.toggle('is-done', s < n);
+    });
+    texte();
+  }
+  function weiter() {
+    clearTimeout(timer);
+    if (!spielt || !sichtbar || document.hidden) return;
+    timer = setTimeout(function () {
+      setze(stage >= LAST ? 0 : stage + 1);
+      weiter();
+    }, DAUER[stage]);
+  }
+
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    spielt = !spielt;
+    if (spielt && stage === LAST) setze(0); else texte();
+    weiter();
+  });
+
+  flow.classList.add('is-instant');
+  setze(ruhig ? LAST : 0);
+  void flow.offsetWidth;
+  flow.classList.remove('is-instant');
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (eintraege) {
+      sichtbar = eintraege[0].isIntersecting;
+      weiter();
+    }, { threshold: 0.3 }).observe(flow);
+  } else {
+    sichtbar = true;
+    weiter();
+  }
+  document.addEventListener('visibilitychange', weiter);
+  // Sprachwechsel: Bildunterschrift und Knopf sofort nachziehen
+  new MutationObserver(texte).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+})();

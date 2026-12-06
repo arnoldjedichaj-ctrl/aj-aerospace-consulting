@@ -319,6 +319,97 @@
     </div>
   </section>
 
+  <!-- Beispiel: animierter Ablauf einer Automatisierung (PLM + SAP -> MBD).
+       Gesteuert von site.js ueber data-stage und Klassen s1 bis s7.
+       Ohne JavaScript und bei reduzierter Bewegung steht der Endzustand. -->
+  <section class="section" id="beispiel">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="flow.eyebrow">Beispiel</span>
+        <h2 data-i18n="flow.title">Wie eine Automatisierung im Alltag aussieht</h2>
+        <p data-i18n="flow.lead">Ein Bauteil bekommt im PLM einen neuen Modellstand. Die Bestellung in SAP läuft noch auf dem alten. Ohne Abgleich fällt das oft erst beim Wareneingang auf, mit Abgleich am nächsten Morgen.</p>
+      </div>
+
+      <figure class="flow-figure reveal">
+        <div class="flow s1 s2 s3 s4 s5 s6 s7" data-stage="7">
+          <div class="flow-col flow-src">
+            <span class="flow-col-label" data-i18n="flow.col.src">Woher die Daten kommen</span>
+            <article class="flow-card">
+              <span class="flow-tag">PLM</span>
+              <h3 data-i18n="flow.src.1.title">Modellstand und Freigaben</h3>
+              <p data-i18n="flow.src.1.body">Welche Revision eines Bauteils gilt, seit wann und durch welche Änderung.</p>
+            </article>
+            <article class="flow-card">
+              <span class="flow-tag">SAP</span>
+              <h3 data-i18n="flow.src.2.title">Bestellungen und Aufträge</h3>
+              <p data-i18n="flow.src.2.body">Auf welchen Stand beim Lieferanten bestellt wurde und wann geliefert wird.</p>
+            </article>
+          </div>
+
+          <div class="flow-link flow-link--in" aria-hidden="true"><i></i><i></i><i></i></div>
+
+          <div class="flow-col flow-proc">
+            <span class="flow-col-label" data-i18n="flow.col.proc">Wie sie verarbeitet werden</span>
+            <ol class="flow-steps">
+              <li data-s="1" data-i18n="flow.step.1">Einsammeln</li>
+              <li data-s="2" data-i18n="flow.step.2">Vereinheitlichen</li>
+              <li data-s="3" data-i18n="flow.step.3">Verknüpfen</li>
+              <li data-s="4" data-i18n="flow.step.4">Prüfen</li>
+            </ol>
+            <table class="flow-table">
+              <colgroup><col class="c-part"><col class="c-rev"><col class="c-rev"><col class="c-st"></colgroup>
+              <thead>
+                <tr><th data-i18n="flow.th.part">Bauteil</th><th>PLM</th><th>SAP</th><th data-i18n="flow.th.status">Status</th></tr>
+              </thead>
+              <tbody>
+                <tr class="r-ok"><td data-i18n="flow.part.1">Halter</td><td><span class="raw">Rev. C</span><span class="norm">C</span></td><td><span class="raw">03</span><span class="norm">C</span></td><td><span class="st" data-i18n="flow.st.ok">passt</span></td></tr>
+                <tr class="r-warn"><td data-i18n="flow.part.2">Winkel</td><td><span class="raw">rev_c</span><span class="norm">C</span></td><td><span class="raw">02</span><span class="norm">B</span></td><td><span class="st" data-i18n="flow.st.warn">Warnung</span></td></tr>
+                <tr class="r-watch"><td data-i18n="flow.part.3">Abdeckung</td><td><span class="raw">B*</span><span class="norm">B</span></td><td><span class="raw">Rev-B</span><span class="norm">B</span></td><td><span class="st" data-i18n="flow.st.watch">Änderung offen</span></td></tr>
+              </tbody>
+            </table>
+            <div class="flow-rule">
+              <span class="flow-col-label" data-i18n="flow.rule.label">Regel</span>
+              <p data-i18n="flow.rule.body">Bestellter Stand ungleich freigegebener Stand: Warnung an den Einkauf und Folgeaufgabe mit Frist.</p>
+              <p class="flow-log" data-i18n="flow.log">Lauf heute 06:00 · 3 Bauteile geprüft · 1 Abweichung</p>
+            </div>
+          </div>
+
+          <div class="flow-link flow-link--out" aria-hidden="true"><i></i><i></i><i></i></div>
+
+          <div class="flow-col flow-use">
+            <span class="flow-col-label" data-i18n="flow.col.use">Wie sie genutzt werden</span>
+            <article class="flow-card flow-card--model">
+              <span class="flow-tag">MBD</span>
+              <h3 data-i18n="flow.use.1.title">Status direkt am Modell</h3>
+              <p data-i18n="flow.use.1.body">Jedes Bauteil zeigt in der MBD-Lösung, ob Modell und Bestellung zusammenpassen.</p>
+              <ul class="flow-parts">
+                <li class="p-ok" data-i18n="flow.part.1">Halter</li>
+                <li class="p-warn" data-i18n="flow.part.2">Winkel</li>
+                <li class="p-watch" data-i18n="flow.part.3">Abdeckung</li>
+              </ul>
+            </article>
+            <article class="flow-card flow-card--warn">
+              <span class="flow-tag" data-i18n="flow.use.2.tag">Warnung</span>
+              <h3 data-i18n="flow.use.2.title">Hinweis an den Einkauf</h3>
+              <p data-i18n="flow.use.2.body">Winkel: Bestellt ist Stand B, freigegeben ist Stand C.</p>
+            </article>
+            <article class="flow-card flow-card--trigger">
+              <span class="flow-tag" data-i18n="flow.use.3.tag">Trigger</span>
+              <h3 data-i18n="flow.use.3.title">Folgeaufgabe angelegt</h3>
+              <p data-i18n="flow.use.3.body">Lieferant über Stand C informieren. Verantwortlich: Einkauf, Frist fünf Arbeitstage.</p>
+            </article>
+          </div>
+        </div>
+
+        <figcaption class="flow-bar">
+          <button class="flow-play" type="button" hidden data-i18n="flow.pause">Anhalten</button>
+          <p class="flow-cap" data-i18n="flow.cap.7">Der Trigger legt die Folgeaufgabe an. Niemand musste zwei Listen vergleichen.</p>
+        </figcaption>
+        <p class="flow-note" data-i18n="flow.note">Vereinfachtes Beispiel mit erfundenen Daten. Gebaut wird mit Werkzeugen, die bei Ihnen bereits freigegeben sind.</p>
+      </figure>
+    </div>
+  </section>
+
   <!-- Breitbild als Zaesur zwischen Leistungen und Vorgehen -->
   <section class="section band">
     <figure class="media media--fade">
