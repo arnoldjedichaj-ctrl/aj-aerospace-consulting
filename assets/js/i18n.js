@@ -155,8 +155,8 @@ window.SITE_I18N = {
     en: 'Where I can support you directly'
   },
   'services.lead': {
-    de: 'Projektleitung auf Zeit und belastbare Auswertungen aus Ihren bestehenden Systemen. Ergänzend bringe ich Erfahrung aus Anlauf, Änderung und Make-or-Buy ein.',
-    en: 'Time-boxed project leadership and reliable analyses from your existing systems. I also bring experience in ramp-up, change and make-or-buy.'
+    de: 'Projektleitung auf Zeit, belastbare Auswertungen und automatisierte Abläufe in Ihren bestehenden Systemen. Ergänzend bringe ich Erfahrung aus Anlauf, Änderung und Make-or-Buy ein.',
+    en: 'Time-boxed project leadership, reliable analyses and automated routines inside your existing systems. I also bring experience in ramp-up, change and make-or-buy.'
   },
 
   'services.1.title': {
@@ -223,6 +223,19 @@ window.SITE_I18N = {
     de: 'SAP|PLM|Skywise|Projekt- und Ressourcenübersicht',
     en: 'SAP|PLM|Skywise|Project and resource overview'
   },
+  'services.6.title': {
+    de: 'Wiederkehrende Abläufe automatisieren',
+    en: 'Automating recurring work'
+  },
+  'services.6.body': {
+    de: 'Ein Bericht, der sich jede Woche selbst zusammenstellt. Ein Abgleich, der die verschobene Lieferung meldet, statt dass jemand zwei Listen nebeneinanderlegt. Eine kleine Anwendung, die genau einen Ablauf abdeckt. Gebaut mit dem, was bei Ihnen bereits freigegeben ist, und dort angesetzt, wo die Daten ohnehin entstehen.',
+    en: 'A report that assembles itself every week. A comparison that flags the delayed delivery instead of someone lining up two lists by hand. A small application covering exactly one process. Built with what is already approved at your site, starting where the data already exists.'
+  },
+  'services.6.tags': {
+    de: 'Automatisiertes Reporting|Datenabgleich|Kleine Anwendungen',
+    en: 'Automated reporting|Data reconciliation|Small applications'
+  },
+
   'services.primary.label': {
     de: 'Ihr konkreter Nutzen',
     en: 'Your concrete outcome'
@@ -287,6 +300,10 @@ window.SITE_I18N = {
   'profile.p3': {
     de: 'Meine Erfahrung verbindet Werkstatt, Engineering und Einkauf. Deshalb bewerte ich nicht nur, was auf dem Plan steht, sondern auch, ob es sich fertigen, terminieren und verantworten lässt.',
     en: 'My experience connects the shop floor, engineering and procurement. So I do not only assess what is on the plan, but whether it can be manufactured, scheduled and responsibly delivered.'
+  },
+  'profile.p4': {
+    de: 'Dazu kommt eine Rolle, die in solchen Projekten oft fehlt: jemand, der zwischen Fachbereich und IT übersetzt. Wer eine Auswertung bestellt, muss benennen können, welche Felder fachlich zusammengehören. Wer sie baut, muss wissen, wofür sie im Alltag gebraucht wird. Ich kenne beide Seiten gut genug, um dieses Gespräch zu führen.',
+    en: 'There is also a role that is often missing in such projects: someone who translates between the business side and IT. Whoever orders an analysis has to be able to name which fields belong together. Whoever builds it needs to know what it is used for day to day. I know both sides well enough to lead that conversation.'
   },
   'profile.quote': {
     de: '„Ich liefere keine Folien. Ich sorge dafür, dass die nächste Entscheidung leichter fällt und die Lösung danach ohne mich weiterläuft.“',
@@ -412,8 +429,8 @@ window.SITE_I18N = {
 
   'faq.4.q': { de: 'Führen Sie ein weiteres Werkzeug ein?', en: 'Are you introducing another tool?' },
   'faq.4.a': {
-    de: 'Nein. Ich verkaufe keine Software, keine Lizenzen und keine Plattform. Ich arbeite mit dem, was bei Ihnen bereits läuft und bezahlt ist. Wenn nach meinem Einsatz mehr Pflegeaufwand entsteht als vorher, habe ich meine Arbeit nicht gemacht.',
-    en: 'No. I sell no software, no licences and no platform. I work with what is already running and already paid for. If my work leaves you with more maintenance effort than before, I have not done my job.'
+    de: 'Nein. Ich verkaufe keine Software, keine Lizenzen und keine Plattform. Ich arbeite mit dem, was bei Ihnen bereits läuft und bezahlt ist. Auch Automatisierungen entstehen in Ihrer Umgebung, mit Werkzeugen, die bei Ihnen bereits freigegeben sind. Sie gehören Ihnen und laufen ohne Lizenz von mir weiter. Wenn nach meinem Einsatz mehr Pflegeaufwand entsteht als vorher, habe ich meine Arbeit nicht gemacht.',
+    en: 'No. I sell no software, no licences and no platform. I work with what is already running and already paid for. Automation is built inside your own environment too, with tools already approved at your site. It belongs to you and keeps running without any licence from me. If my work leaves you with more maintenance effort than before, I have not done my job.'
   },
 
   'faq.5.q': { de: 'Sind wir danach von Ihnen abhängig?', en: 'Will we depend on you afterwards?' },
